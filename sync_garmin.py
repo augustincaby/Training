@@ -278,15 +278,53 @@ def fetch_resting_hr(
         data = client.get_daily_summaries(start_date, end_date)
     except GarminPersonalApiError:
         data = None
-    items = data if isinstance(data, list) else (data or {}).get("dailySummaries", [])
+    if isinstance(data, list):
+        items = data
+    elif isinstance(data, dict):
+        items = (
+            data.get("data")
+            or data.get("dailySummaries")
+            or data.get("userDailySummaries")
+            or []
+        )
+    else:
+        items = []
+
     for item in items:
+        if not isinstance(item, dict):
+            continue
         d = _extract_date(item)
         if not d:
             continue
         RECOVERY_RAW.setdefault(d, {})["dailySummary"] = item
-        rhr = item.get("restingHeartRate") or item.get("restingHeartRateValue")
+        rhr = (
+            item.get("restingHeartRate")
+            or item.get("restingHeartRateValue")
+            or item.get("restingHeartRateInBeatsPerMinute")
+        )
         if rhr is not None:
             rhr_map[d] = int(round(rhr))
+
+    cur = dt.date.fromisoformat(start_date)
+    end = dt.date.fromisoformat(end_date)
+    while cur <= end:
+        d = cur.isoformat()
+        if d not in rhr_map:
+            try:
+                hr_data = client.get_daily_heart_rate(d)
+            except GarminPersonalApiError:
+                hr_data = None
+            if isinstance(hr_data, dict):
+                RECOVERY_RAW.setdefault(d, {})["dailyHeartRate"] = {
+                    k: v
+                    for k, v in hr_data.items()
+                    if k not in ("heartRateValues", "heartRateValueDescriptors")
+                }
+                rhr = hr_data.get("restingHeartRate") or hr_data.get("restingHeartRateValue")
+                if rhr is not None:
+                    rhr_map[d] = int(round(rhr))
+        cur += dt.timedelta(days=1)
+
     return rhr_map
 
 
