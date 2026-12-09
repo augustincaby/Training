@@ -230,6 +230,7 @@ def fetch_sleep_scores(
         d = _extract_date(item)
         if not d:
             continue
+        RECOVERY_RAW.setdefault(d, {})["sleep"] = item
         score = (
             (item.get("sleepScores") or {}).get("overall", {}).get("value")
             if isinstance(item.get("sleepScores"), dict)
@@ -259,6 +260,7 @@ def fetch_hrv(
         d = _extract_date(item)
         if not d:
             continue
+        RECOVERY_RAW.setdefault(d, {})["hrv"] = item
         last_night = item.get("lastNightAvg") or item.get("lastNight")
         weekly = item.get("weeklyAvg")
         hrv_map[d] = (
@@ -281,15 +283,32 @@ def fetch_resting_hr(
         d = _extract_date(item)
         if not d:
             continue
-        rhr = item.get("restingHeartRate") or item.get("minAvgHeartRate")
+        RECOVERY_RAW.setdefault(d, {})["dailySummary"] = item
+        rhr = item.get("restingHeartRate") or item.get("restingHeartRateValue")
         if rhr is not None:
             rhr_map[d] = int(round(rhr))
     return rhr_map
 
 
+def _bb_level_index(item: dict[str, Any]) -> int:
+    """Index of the Body Battery level inside each bodyBatteryValuesArray entry."""
+    for desc in item.get("bodyBatteryValueDescriptorDTOList") or item.get("bodyBatteryValueDescriptorsDTOList") or []:
+        key = str(desc.get("bodyBatteryValueDescriptorKey") or desc.get("key") or "").lower()
+        if "level" in key:
+            idx = desc.get("bodyBatteryValueDescriptorIndex", desc.get("index"))
+            if isinstance(idx, int):
+                return idx
+    return 1
+
+
 def fetch_body_battery(
     client: GarminPersonalApiClient, start_date: str, end_date: str
 ) -> dict[str, int]:
+    """Daily Body Battery PEAK (highest level reached).
+
+    Note: Garmin's `charged` field is how much was recharged (e.g. overnight), not the peak.
+    It is stored in garmin-recovery.json for reference but never used as the peak.
+    """
     bb_map: dict[str, int] = {}
     try:
         data = client.get_daily_body_battery(start_date, end_date)
@@ -300,21 +319,41 @@ def fetch_body_battery(
         d = _extract_date(item)
         if not d:
             continue
-        peak = item.get("charged") or item.get("bodyBatteryHighestValue")
+        peak = item.get("bodyBatteryHighestValue") or item.get("highestValue") or item.get("highest")
         vals = item.get("bodyBatteryValuesArray")
         if peak is None and isinstance(vals, list):
+            idx = _bb_level_index(item)
             nums = [
-                v[1]
+                v[idx]
                 for v in vals
-                if isinstance(v, (list, tuple)) and len(v) >= 2 and v[1] is not None
+                if isinstance(v, (list, tuple)) and len(v) > idx and isinstance(v[idx], (int, float))
             ]
             if nums:
                 peak = max(nums)
-        if item.get("bodyBatteryHighestValue") is not None:
-            peak = item["bodyBatteryHighestValue"]
+        RECOVERY_RAW.setdefault(d, {})["bodyBattery"] = {
+            k: v for k, v in item.items() if k != "bodyBatteryValuesArray"
+        } | {"peakComputed": peak}
         if peak is not None:
             bb_map[d] = int(round(peak))
     return bb_map
+
+
+RECOVERY_RAW: dict[str, dict[str, Any]] = {}
+RECOVERY_JSON_PATH = REPO_DIR / "garmin-recovery.json"
+
+
+def save_recovery_raw() -> None:
+    store: dict[str, Any] = {}
+    if RECOVERY_JSON_PATH.exists():
+        try:
+            store = json.loads(RECOVERY_JSON_PATH.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            store = {}
+    for d, parts in RECOVERY_RAW.items():
+        store.setdefault(d, {}).update(parts)
+    RECOVERY_JSON_PATH.write_text(
+        json.dumps(dict(sorted(store.items())), ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
 
 
 def build_row(
@@ -365,7 +404,7 @@ def build_row(
 
 
 def git_commit_and_push(last_date: str) -> None:
-    paths = [HTML_PATH.name, ACTIVITIES_JSON_PATH.name, ACTIVITIES_DIR.name]
+    paths = [HTML_PATH.name, ACTIVITIES_JSON_PATH.name, ACTIVITIES_DIR.name, RECOVERY_JSON_PATH.name]
     existing_paths = [p for p in paths if (REPO_DIR / p).exists()]
     subprocess.run(["git", "add", *existing_paths], cwd=REPO_DIR, check=True)
     status = subprocess.run(
@@ -453,6 +492,7 @@ def main() -> int:
         return 0
 
     HTML_PATH.write_text(new_html, encoding="utf-8")
+    save_recovery_raw()
     print(f"Updated {HTML_PATH.name}: {len(rows)} -> {len(updated_rows)} rows, ASOF={asof_str}")
 
     if not args.no_push:

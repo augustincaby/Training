@@ -12,6 +12,7 @@ const SPORT = {
   brick: { label: "Brick",    color: "#3B5F3B", soft: "#DFEADF" },
   rest:  { label: "Rest",     color: "#8A949C", soft: "#EDF0F2" },
   race:  { label: "Race",     color: "#16232E", soft: "#D8DEE3" },
+  ski:   { label: "Ski",      color: "#4A6FA5", soft: "#E1E8F2" },
 };
 
 const DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
@@ -101,14 +102,18 @@ const FTP_TEST = (label) =>
 
 const FTP_TEST_WEEKS = {
   11: "Baseline test — moved from week 9 after a heavy run week. First proper number of this block, taken fresh.",
-  17: "Post-base test — this is where the winter's aerobic work should start showing up as watts.",
+  12: "Rescheduled from Sat 5 Dec (not done). Last bike session before three weeks of skiing, and a down week so you test fresh. It replaces the September number behind January's threshold targets.",
+  17: "Post-holiday test, on Saturday so it doesn't collide with Wednesday's key run. After three weeks off the bike, expect a few watts lost; this number sets the bike targets for February onwards.",
   25: "Post-threshold test — the number that tells you whether the 40 km bike split is on track.",
 };
+/* FTP tests in these weeks go on Saturday instead of Tuesday. */
+const FTP_SATURDAY = [11, 12, 17];
 
-const BIKE_FOCUS_WEEKS = {
-  13: "First of two dedicated bike weeks. Running drops to a single easy maintenance touch so the bike gets three real sessions instead of two — the discipline that needs the work gets the room to do it.",
-  14: "Second bike-focus week, straight after the first — one overload week rarely moves anything on its own, backing it up while the adaptation is still forming is what makes it count.",
-};
+/* Bike-focus weeks 13–14 cancelled: they fall on the ski holiday (16 Dec – 3 Jan), where only running and skiing are possible. */
+const BIKE_FOCUS_WEEKS = {};
+
+/* Ski holiday: Wed 16 Dec 2026 – Sun 3 Jan 2027 (weeks 13 from Wednesday, 14 and 15). */
+const HOLIDAY_FROM = { 13: 2, 14: 0, 15: 0 };
 
 const RUN_Q = (title, set, floor, purpose, dur) =>
   S("run", title, dur, "10 km pace work",
@@ -118,28 +123,30 @@ const RUN_Q = (title, set, floor, purpose, dur) =>
      `Cap: no rep faster than ${floor}/km. Hold back the first 200 m of each rep. On the track use lap pace, not instant pace.`],
     purpose);
 
-/* 10 km on Sun 7 Feb 2027 (Champs-Élysées), goal under 40:00 (4:00/km). One real run session per week, weeks 11–20. */
+/* 10 km on Sun 7 Feb 2027 (Champs-Élysées), goal under 40:00 (4:00/km).
+   Revised 9 Dec: goal-pace work starts earlier (it was 4:05–4:08 before), key sessions sit midweek
+   rather than the day after the long ride, and the ski holiday (weeks 13–15) carries extra running volume. */
+const ALT = "If you're staying above about 1,500 m, add 5–10″/km to the rep pace and run by effort (HR 180–187 on the reps). If the roads are icy, use a treadmill at 1% incline or move the session to a clear road; don't run reps on snow.";
+const SKI = "Do it in the morning before skiing, or on a light ski day. Legs heavy from the day before? Do one rep fewer rather than slowing every rep.";
 const TENK2 = {
   11: [2, RUN_Q("Threshold re-entry", "4 × 1000 m @ 4:15/km · r 90″", "4:12",
       "Purpose: reopen threshold running after a heavy, tired week. Expect HR of 180–185. If the 7-day HRV average is below 80 that morning, do 3 reps.", 60)],
-  12: [2, RUN_Q("Leg speed (down week)", "8 × 400 m @ 3:55/km · r 60″", "3:50",
-      "Purpose: keep the legs quick in a down week with very little volume. Easy jog between reps.", 45)],
-  13: [6, S("run", "Long run with steady blocks", 75, "Z2 + steady blocks",
-      ["15 min easy", "3 × 8 min @ 4:15–4:20/km · r 3 min easy jog", "10–15 min easy"],
-      "Purpose: this is the week's only run, so it carries the quality. Everything else this week stays easy.")],
-  14: [6, S("run", "Fartlek long run", 60, "Z2 + short surges",
-      ["15 min easy", "8 × 1 min @ 3:55/km · r 90″ easy", "15 min easy"],
-      "Purpose: leg speed during the second bike-focus week, at almost no cost in fatigue.")],
-  15: [2, RUN_Q("Race-pace rehearsal", "5 × 1000 m @ 4:08/km · r 90″", "4:05",
-      "Purpose: a first taste of the pace you'll need on 7 Feb. Controlled, not heroic.", 60)],
-  16: [2, RUN_Q("Leg speed (down week)", "6 × 600 m @ 3:57/km · r 90″", "3:53",
-      "Purpose: leg speed at low volume in a down week.", 50)],
-  17: [6, RUN_Q("Race-pace endurance", "3 × 2000 m @ 4:08/km · r 2:00", "4:05",
-      "Purpose: hold race rhythm over longer reps. It follows the long ride, so keep the warm-up honest.", 65)],
-  18: [6, RUN_Q("Big session", "3 × 3000 m @ 4:05/km · r 2:30", "4:02",
-      "Purpose: the biggest run session before the 10 km, two weeks out. If it goes well, it tells us whether 4:00/km is in range.", 75)],
-  19: [6, RUN_Q("Race-pace touch", "3 × 1000 m @ 4:00/km · r 2:30", "3:57",
-      "Purpose: a short taste of goal pace one week out. Stop at 3 reps even if you feel great.", 55)],
+  12: [2, RUN_Q("Leg speed (down week)", "8 × 400 m @ 3:45/km (89–91″ per lap) · r 90″ jog", "3:40",
+      "Purpose: leg speed in a down week. Slightly quicker than your recent 600s and 1000s (3:51–3:57), which suits the shorter reps. Recoveries are 90″, not 60″, because Tuesday's ride was hard. Stop at 6 reps if a lap drifts past 93″ or HR goes above 190 before rep 6.", 45)],
+  13: [1, RUN_Q("Race-pace rehearsal", "5 × 1000 m @ 4:02–4:05/km · r 90″", "3:58",
+      "Purpose: the last structured session at home before the holiday, and the first time the reps sit close to goal pace. Controlled, not heroic. Expect HR 182–187.", 60)],
+  14: [1, RUN_Q("Race-pace endurance (holiday)", "3 × 2000 m @ 4:03–4:05/km · r 2:00", "4:00",
+      `Purpose: longer reps at close to goal pace. ${ALT} ${SKI}`, 65)],
+  15: [1, RUN_Q("Goal-pace intervals (holiday)", "6 × 1000 m @ 4:00–4:03/km · r 90″", "3:57",
+      `Purpose: 6 km at goal pace. ${ALT} ${SKI}`, 65)],
+  16: [2, RUN_Q("Leg speed (down week)", "6 × 600 m @ 3:50–3:52/km · r 90″", "3:47",
+      "Purpose: leg speed at low volume while you get back on the bike and in the pool.", 50)],
+  17: [2, RUN_Q("Goal-pace endurance", "3 × 2000 m @ 4:00–4:03/km · r 2:00", "3:57",
+      "Purpose: 6 km at goal pace in long reps. Now on Wednesday, so it no longer follows the long ride.", 65)],
+  18: [2, RUN_Q("Big session", "3 × 3000 m @ 4:00–4:03/km · r 2:30", "3:57",
+      "Purpose: the key test, 2.5 weeks out. If all three reps hold 4:03 or faster with HR 188 or lower, start the race at 4:00. If they fade to 4:05–4:08, start at 4:03–4:05 and aim for about 40:20. Stop rule: if rep 1 averages above 189 bpm, do 2 reps.", 75)],
+  19: [2, RUN_Q("Goal-pace touch", "4 × 1000 m @ 3:57–4:00/km · r 2:00", "3:54",
+      "Purpose: feel goal pace one week out without tiring yourself. Stop at 4 reps even if you feel great.", 55)],
 };
 
 /* ------------------------------------------------------------------ */
@@ -434,8 +441,8 @@ function buildWeek(w) {
   }
 
   if (FTP_TEST_WEEKS[w]) {
-    /* Week 11: baseline test on Saturday (moved from week 9). Other test weeks stay on Tuesday. */
-    const testDay = w === 11 ? 5 : 1;
+    /* Weeks 11, 12, 17: test on Saturday. Other test weeks stay on Tuesday. */
+    const testDay = FTP_SATURDAY.includes(w) ? 5 : 1;
     days[testDay] = [FTP_TEST(FTP_TEST_WEEKS[w])];
     flag = "FTP test";
   }
@@ -514,10 +521,90 @@ function buildWeek(w) {
     focus = `${focus} · 10 km run quality`;
   }
 
+  /* ---------- Revised 9 Dec: weeks 12–19 toward the 10 km, ski holiday 16 Dec – 3 Jan ---------- */
+  const EASY = (dur, note) => S("run", "Easy run", dur, "Z2 · cap HR 150",
+    [`${dur} min easy, HR 150 or lower`, "4 × 20″ strides @ 178–182 spm"],
+    note || "Easy means HR 150 or lower, even if the pace looks slow. On 6 Dec several km went to 5:31–5:33 at HR 156–171; that's steady, not easy.");
+  const LONG = (dur, extra, note) => S("run", "Long run", dur, "Z2 · cap HR 150",
+    [`${dur} min easy, HR 150 or lower`, extra || "6 × 20″ strides at the end @ 178–182 spm"],
+    note || "The aerobic backbone of the 10 km build. Running volume is the biggest lever you have left for sub-40.");
+  const SKIDAY = (txt) => S("ski", "Ski", 0, "Free",
+    ["Ski as you like"], txt || "Skiing counts as training load, especially for the quads. If tomorrow is a key run, finish early and skip the last hard runs.");
+
+  if (w === 12) {
+    days[4] = [EASY(30, "Extra easy run: this down week had no running before Wednesday."), LIFT("C")];
+    days[6] = [LONG(60)];
+    focus = "Down week · 400s Wednesday · FTP test Saturday";
+  }
+
+  if (HOLIDAY_FROM[w] !== undefined) {
+    const holiday = {
+      13: [
+        null, null,
+        [SKIDAY("Travel / first ski day. No run today.")],
+        [EASY(40, "First run at the resort. Easy, by HR; at altitude the same pace costs more."), SKIDAY()],
+        [SKIDAY()],
+        [SKIDAY(), S("run", "Optional easy run", 30, "Z2 · cap HR 150", ["30 min easy"], "Only if legs and HRV are fine (7-day average 80 or above). Skip it after a big ski day.")],
+        [LONG(70, null, "Make it a light ski day, or run first and ski after."), SKIDAY("Light ski day after the long run, if any.")],
+      ],
+      14: [
+        [SKIDAY()],
+        [TENK2[14][1], SKIDAY("Light afternoon on the slopes at most.")],
+        [SKIDAY()],
+        [EASY(40), SKIDAY()],
+        [S("rest", "Rest", 0, "—", [], "Christmas. Ski if you want; no run.")],
+        [SKIDAY(), S("run", "Optional easy run", 35, "Z2 · cap HR 150", ["35 min easy", "4 × 20″ strides"], "Skip it if HRV is below 80 or your legs are sore from skiing.")],
+        [LONG(80, "Final 10 min at steady effort (about 4:30/km, or by feel at altitude)"), SKIDAY("Light ski day, if any.")],
+      ],
+      15: [
+        [SKIDAY()],
+        [TENK2[15][1], SKIDAY("Light afternoon on the slopes at most.")],
+        [SKIDAY()],
+        [EASY(40), SKIDAY()],
+        [S("rest", "Rest", 0, "—", [], "New Year's Day. Ski if you want; no run.")],
+        [S("run", "Easy run (travel day)", 30, "Z2 · cap HR 150", ["30 min easy"], "Skip it if travel gets in the way.")],
+        [LONG(80, "Final 12 min at steady effort (4:20–4:30/km)", "Back home: flat roads, the steady finish can sit at true pace.")],
+      ],
+    }[w];
+    for (let d = HOLIDAY_FROM[w]; d < 7; d++) days[d] = holiday[d];
+    if (w === 13) {
+      days[0] = [LIFT("A"), S("swim", "Quality swim", 45, "Aerobic · 1:45–1:50/100 m",
+        ["400 m warm-up", "4 × 250 m @ 1:45–1:48 · r 30″", "6 × 100 m @ 1:42–1:45 · r 15″", "200 m easy"],
+        "Last swim for three weeks. Your 250s on 8 Dec were 1:45–1:48 with steady strokes; repeat that.")];
+    }
+    focus = w === 13 ? "Race-pace 1000s Tuesday, then ski holiday from Wednesday · running only"
+                     : "Ski holiday · running and skiing only";
+    flag = "Ski holiday";
+  }
+
+  if (w === 16) {
+    days[1] = [S("bike", "Easy spin (back on the bike)", 50, "Z2 · 120–140 W · cadence 88–92",
+      ["50 min steady on the trainer"], "First ride after three weeks off the bike. Easy, no efforts.")];
+    days[4] = [LIFT("C"), EASY(30)];
+    days[6] = [LONG(60)];
+    focus = "Down week · back on the bike and in the pool";
+  }
+
+  if (w >= 17 && w <= 19) {
+    /* During the last three weeks before the 10 km, Tuesday's ride stays aerobic so Wednesday's key run starts fresh. */
+    days[1] = [S("bike", "Aerobic ride + cadence", 60, "Z2 · 125–145 W · cap HR 135",
+      ["15 min easy", "6 × 1 min high cadence (100–110 rpm) · r 1 min", "Remainder steady at 88–92 rpm"],
+      "Held at Z2 until the 10 km: the key run is tomorrow. Bike threshold work comes back in week 21–22.")];
+    days[4] = [LIFT("C"), EASY(30)];
+    days[6] = [LONG([75, 75, 60][w - 17], w === 19 ? "4 × 20″ strides at 4:00/km pace" : "Final 10 min at steady effort")];
+    if (w === 19) {
+      days[5] = [S("bike", "Aerobic ride", 75, "Z2 · 125–145 W", ["75 min steady, no race blocks"],
+        "The brick planned here moves out: a week before the 10 km, the legs need to stay fresh.")];
+      focus = "Last week before the 10 km · volume down, goal-pace touch Wednesday";
+    } else {
+      focus = w === 17 ? "Goal-pace 2000s Wednesday · FTP test Saturday" : "Big session Wednesday: 3 × 3000 at goal pace";
+    }
+  }
+
   /* Race week: 10 km on Sun 7 Feb 2027 */
   if (w === 20) {
     days[1] = [S("bike", "Easy spin", 40, "Z2 · 135 W max · cap HR 125", ["40 min steady on the trainer"], "Purpose: keep the legs turning. Not a fitness session.")];
-    days[2] = [RUN_Q("Sharpener", "5 × 400 m @ 3:55/km · r 75″", "3:50",
+    days[2] = [RUN_Q("Sharpener", "5 × 400 m @ 3:50/km (92″ per lap) · r 75″", "3:45",
       "Purpose: stay sharp four days out, nothing more. About 2 km of quality in total.", 45)];
     days[4] = [S("run", "Shakeout run", 20, "Z2 · cap HR 150",
       ["20 min easy, slower than 5:50/km", "4 × 20″ strides @ 4:00–4:05/km pace, not faster", "Stop at 20 min"],
