@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""Sync new Garmin Connect activities and recovery metrics into training-log.html."""
+"""Sync Garmin Connect activities (.fit + JSON) and recovery metrics into training-log.html."""
 
 from __future__ import annotations
 
 import argparse
 import datetime as dt
+import io
 import json
 import re
 import subprocess
 import sys
+import zipfile
 from pathlib import Path
 from typing import Any
 
@@ -21,6 +23,8 @@ from garmin_personal_api import (
 
 REPO_DIR = Path(__file__).resolve().parent
 HTML_PATH = REPO_DIR / "training-log.html"
+ACTIVITIES_JSON_PATH = REPO_DIR / "garmin-activities.json"
+ACTIVITIES_DIR = REPO_DIR / "activities"
 
 RAW_RE = re.compile(r"(const RAW=\[\n)(.*?)(\n\];)", re.DOTALL)
 ASOF_RE = re.compile(r'const ASOF="[^"]*";')
@@ -98,10 +102,10 @@ def map_sport(activity: dict[str, Any]) -> str | None:
     return None
 
 
-def fetch_activities(
+def fetch_activity_list(
     client: GarminPersonalApiClient, start_date: str, end_date: str
-) -> dict[str, dict[str, list[float]]]:
-    by_date: dict[str, dict[str, list[float]]] = {}
+) -> list[dict[str, Any]]:
+    activities: list[dict[str, Any]] = []
     start = 0
     limit = 100
     while True:
@@ -113,28 +117,96 @@ def fetch_activities(
         items = batch if isinstance(batch, list) else batch.get("activities", [])
         if not items:
             break
-        for act in items:
-            sport = map_sport(act)
-            if not sport:
-                continue
-            local_start = act.get("startTimeLocal") or act.get("beginTimestamp") or ""
-            date_str = str(local_start)[:10]
-            if not re.match(r"^\d{4}-\d{2}-\d{2}$", date_str):
-                continue
-            km = (act.get("distance") or 0.0) / 1000.0
-            minutes = (act.get("duration") or act.get("elapsedDuration") or 0.0) / 60.0
-            load = act.get("activityTrainingLoad") or 0.0
-            day_sports = by_date.setdefault(date_str, {})
-            prev = day_sports.get(sport, [0.0, 0.0, 0.0])
-            day_sports[sport] = [
-                round(prev[0] + km, 2),
-                round(prev[1] + minutes, 1),
-                round(prev[2] + load, 1),
-            ]
+        activities.extend(items)
         if len(items) < limit:
             break
         start += limit
+    return activities
+
+
+def aggregate_activities_by_date(
+    items: list[dict[str, Any]],
+) -> dict[str, dict[str, list[float]]]:
+    by_date: dict[str, dict[str, list[float]]] = {}
+    for act in items:
+        sport = map_sport(act)
+        if not sport:
+            continue
+        local_start = act.get("startTimeLocal") or act.get("beginTimestamp") or ""
+        date_str = str(local_start)[:10]
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", date_str):
+            continue
+        km = (act.get("distance") or 0.0) / 1000.0
+        minutes = (act.get("duration") or act.get("elapsedDuration") or 0.0) / 60.0
+        load = act.get("activityTrainingLoad") or 0.0
+        day_sports = by_date.setdefault(date_str, {})
+        prev = day_sports.get(sport, [0.0, 0.0, 0.0])
+        day_sports[sport] = [
+            round(prev[0] + km, 2),
+            round(prev[1] + minutes, 1),
+            round(prev[2] + load, 1),
+        ]
     return by_date
+
+
+def sync_activity_files(
+    client: GarminPersonalApiClient, items: list[dict[str, Any]]
+) -> tuple[int, int]:
+    """Save detailed activity JSON to garmin-activities.json and .fit files to activities/."""
+    ACTIVITIES_DIR.mkdir(parents=True, exist_ok=True)
+    existing_store: dict[str, Any] = {}
+    if ACTIVITIES_JSON_PATH.exists():
+        try:
+            loaded = json.loads(ACTIVITIES_JSON_PATH.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                existing_store = loaded
+        except json.JSONDecodeError:
+            existing_store = {}
+
+    new_json = 0
+    new_fits = 0
+
+    for act in items:
+        act_id = act.get("activityId")
+        if not act_id:
+            continue
+        act_key = str(act_id)
+
+        if act_key not in existing_store:
+            detail: dict[str, Any] | None = None
+            try:
+                detail = client.get_activity(int(act_id))
+            except GarminPersonalApiError as exc:
+                print(f"Warning: get_activity({act_id}) failed: {exc}", file=sys.stderr)
+            existing_store[act_key] = {
+                "summary": act,
+                "detail": detail,
+            }
+            new_json += 1
+
+        fit_path = ACTIVITIES_DIR / f"{act_key}.fit"
+        if not fit_path.exists():
+            try:
+                zip_bytes = client.download_activity(int(act_id))
+                with zipfile.ZipFile(io.BytesIO(zip_bytes)) as zf:
+                    fit_names = [n for n in zf.namelist() if n.lower().endswith(".fit")]
+                    if fit_names:
+                        fit_path.write_bytes(zf.read(fit_names[0]))
+                        new_fits += 1
+                    else:
+                        (ACTIVITIES_DIR / f"{act_key}.zip").write_bytes(zip_bytes)
+            except (GarminPersonalApiError, zipfile.BadZipFile) as exc:
+                print(f"Warning: download_activity({act_id}) failed: {exc}", file=sys.stderr)
+
+    # Sort newest first by activityId descending
+    sorted_store = dict(
+        sorted(existing_store.items(), key=lambda kv: int(kv[0]) if kv[0].isdigit() else 0, reverse=True)
+    )
+    ACTIVITIES_JSON_PATH.write_text(
+        json.dumps(sorted_store, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    return new_json, new_fits
 
 
 def _extract_date(obj: dict[str, Any]) -> str | None:
@@ -293,7 +365,9 @@ def build_row(
 
 
 def git_commit_and_push(last_date: str) -> None:
-    subprocess.run(["git", "add", str(HTML_PATH.name)], cwd=REPO_DIR, check=True)
+    paths = [HTML_PATH.name, ACTIVITIES_JSON_PATH.name, ACTIVITIES_DIR.name]
+    existing_paths = [p for p in paths if (REPO_DIR / p).exists()]
+    subprocess.run(["git", "add", *existing_paths], cwd=REPO_DIR, check=True)
     status = subprocess.run(
         ["git", "diff", "--cached", "--quiet"], cwd=REPO_DIR, check=False
     )
@@ -308,6 +382,7 @@ def git_commit_and_push(last_date: str) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--since", help="Override start date (YYYY-MM-DD) for fetching activities/metrics.")
     parser.add_argument("--dry-run", action="store_true", help="Do not write or push changes.")
     parser.add_argument("--no-push", action="store_true", help="Write changes without git commit/push.")
     args = parser.parse_args()
@@ -324,44 +399,57 @@ def main() -> int:
         print(f"Last date in RAW ({last_date_str}) is in the future relative to {today}.")
         return 0
 
+    fetch_start_str = args.since.strip() if args.since else last_date_str
+    fetch_start = dt.date.fromisoformat(fetch_start_str)
+    if fetch_start > today:
+        fetch_start = today
+        fetch_start_str = today.isoformat()
+
     end_date_str = today.isoformat()
     api_key = resolve_api_key()
     with PersonalApiAuthenticator() as auth:
         token = auth.obtain_token(api_key)
 
     with GarminPersonalApiClient(token.access_token) as client:
-        activities = fetch_activities(client, last_date_str, end_date_str)
-        sleep_scores = fetch_sleep_scores(client, last_date_str, end_date_str)
-        hrv_map = fetch_hrv(client, last_date_str, end_date_str)
-        rhr_map = fetch_resting_hr(client, last_date_str, end_date_str)
-        bb_map = fetch_body_battery(client, last_date_str, end_date_str)
+        activity_items = fetch_activity_list(client, fetch_start_str, end_date_str)
+        activities = aggregate_activities_by_date(activity_items)
+        sleep_scores = fetch_sleep_scores(client, fetch_start_str, end_date_str)
+        hrv_map = fetch_hrv(client, fetch_start_str, end_date_str)
+        rhr_map = fetch_resting_hr(client, fetch_start_str, end_date_str)
+        bb_map = fetch_body_battery(client, fetch_start_str, end_date_str)
 
-    updated_rows = list(rows)
-    updated_rows[-1] = build_row(
-        last_date_str,
-        activities,
-        sleep_scores,
-        hrv_map,
-        rhr_map,
-        bb_map,
-        existing=updated_rows[-1],
-    )
+        if not args.dry_run:
+            new_json, new_fits = sync_activity_files(client, activity_items)
+            print(f"Activities synced: {len(activity_items)} fetched, {new_json} new JSON, {new_fits} new .fit files")
 
-    cur = last_date + dt.timedelta(days=1)
+    row_by_date = {r[0]: r for r in rows}
+    cur = fetch_start
     while cur <= today:
         d_str = cur.isoformat()
-        updated_rows.append(
-            build_row(d_str, activities, sleep_scores, hrv_map, rhr_map, bb_map)
-        )
+        existing = row_by_date.get(d_str)
+        if existing is not None or cur > last_date:
+            row_by_date[d_str] = build_row(
+                d_str,
+                activities,
+                sleep_scores,
+                hrv_map,
+                rhr_map,
+                bb_map,
+                existing=existing,
+            )
         cur += dt.timedelta(days=1)
 
+    updated_rows = [row_by_date[d] for d in sorted(row_by_date)]
     new_raw_block = format_raw_rows(updated_rows)
     new_html = RAW_RE.sub(rf"\g<1>{new_raw_block}\g<3>", html, count=1)
     asof_str = format_asof(dt.datetime.now())
     new_html = ASOF_RE.sub(f'const ASOF="{asof_str}";', new_html, count=1)
 
     if args.dry_run:
-        print(f"Dry run complete. Rows: {len(rows)} -> {len(updated_rows)}, ASOF={asof_str}")
+        print(
+            f"Dry run complete. Activities found: {len(activity_items)}, "
+            f"Rows: {len(rows)} -> {len(updated_rows)}, ASOF={asof_str}"
+        )
         return 0
 
     HTML_PATH.write_text(new_html, encoding="utf-8")

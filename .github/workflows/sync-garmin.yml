@@ -2,6 +2,11 @@ name: Sync Garmin
 
 on:
   workflow_dispatch:
+    inputs:
+      since_date:
+        description: "Optional start date (YYYY-MM-DD) to backfill activities and .fit files"
+        required: false
+        default: ""
   schedule:
     - cron: "0 7 * * *"
 
@@ -31,4 +36,10 @@ jobs:
       - name: Sync Garmin data
         env:
           GARMIN_PERSONAL_API_KEY: ${{ secrets.GARMIN_PERSONAL_API_KEY }}
-        run: python3 sync_garmin.py
+          SINCE_DATE: ${{ github.event.inputs.since_date }}
+        run: |
+          if [ -n "$SINCE_DATE" ]; then
+            python3 sync_garmin.py --since "$SINCE_DATE"
+          else
+            python3 sync_garmin.py
+          fi
