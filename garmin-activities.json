@@ -1,4 +1,195 @@
 {
+  "25354731829": {
+    "summary": {
+      "activityId": 25354731829,
+      "activityName": "Nat. piscine",
+      "startTimeLocal": "2026-12-10 17:34:45",
+      "startTimeGMT": "2026-12-10 16:34:45",
+      "activityType": {
+        "typeId": 27,
+        "typeKey": "lap_swimming",
+        "parentTypeId": 26
+      },
+      "eventType": {
+        "typeId": 9,
+        "typeKey": "uncategorized"
+      },
+      "isFavorite": false,
+      "isPR": false,
+      "isAutoCalcCalories": false,
+      "isParent": false,
+      "distance": 2150.0,
+      "duration": 3347.087890625,
+      "elapsedDuration": 3456.618896484375,
+      "movingDuration": 2312.583984375,
+      "averageSpeed": 0.9300000071525574,
+      "maxSpeed": 1.503000020980835,
+      "hasImages": false,
+      "ownerId": 106550011,
+      "ownerDisplayName": "c2221124-5de9-458a-b8a4-b33dd7683f28",
+      "ownerFullName": "Gus",
+      "ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/1660e9b0-1c26-48d8-8e01-bab28fd12f77-106550011.png",
+      "ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9766289d-1b6c-4b6f-b210-1814d3b3cd48-106550011.png",
+      "ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/51037071-882b-401b-a65e-645235dd1ba5-106550011.png",
+      "calories": 495.0,
+      "bmrCalories": 80.0,
+      "averageHR": 133.0,
+      "maxHR": 172.0,
+      "averageSwimCadenceInStrokesPerMinute": 23.0,
+      "averageSwolf": 37.0,
+      "activeLengths": 86,
+      "privacy": {
+        "typeId": 3,
+        "typeKey": "subscribers"
+      },
+      "poolLength": 2500.0,
+      "unitOfPoolLength": {
+        "unitKey": "meter"
+      },
+      "hasVideo": false,
+      "beginTimestamp": 1796920485000,
+      "sportTypeId": 5,
+      "aerobicTrainingEffect": 2.5999999046325684,
+      "anaerobicTrainingEffect": 0.6000000238418579,
+      "strokes": 905.0,
+      "avgStrokeDistance": 0.0,
+      "avgStrokes": 10.5,
+      "isElevationCorrected": false,
+      "isDecoDive": false,
+      "summarizedDiveInfo": {
+        "summarizedDiveGases": []
+      },
+      "manufacturer": "GARMIN",
+      "lapCount": 52,
+      "trainingEffectLabel": "AEROBIC_BASE",
+      "activityTrainingLoad": 70.5047607421875,
+      "minActivityLapDuration": 3.6589999198913574,
+      "aerobicTrainingEffectMessage": "MAINTAINING_AEROBIC_BASE_7",
+      "anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+      "splitSummaries": [],
+      "isManualActivity": false,
+      "moderateIntensityMinutes": 22,
+      "vigorousIntensityMinutes": 33,
+      "fastestSplit_100": 104.0,
+      "fastestSplit_400": 450.0,
+      "hrTimeInZone_1": 1101.323,
+      "hrTimeInZone_2": 1119.011,
+      "hrTimeInZone_3": 602.55,
+      "hrTimeInZone_4": 90.871,
+      "hrTimeInZone_5": 33.129,
+      "endTimeGMT": "2026-12-10 17:32:21",
+      "qualifyingDive": false,
+      "activityUUID": "5aeeeba8-279c-4d0c-83f3-6456c442cb53",
+      "autoCalcCalories": false,
+      "elevationCorrected": false,
+      "favorite": false,
+      "pr": false,
+      "parent": false,
+      "decoDive": false,
+      "manualActivity": false
+    },
+    "detail": {
+      "activityId": 25354731829,
+      "activityUUID": {
+        "uuid": "5aeeeba8-279c-4d0c-83f3-6456c442cb53"
+      },
+      "activityName": "Nat. piscine",
+      "userProfileId": 106550011,
+      "isMultiSportParent": false,
+      "activityTypeDTO": {
+        "typeId": 27,
+        "typeKey": "lap_swimming",
+        "parentTypeId": 26
+      },
+      "eventTypeDTO": {
+        "typeId": 9,
+        "typeKey": "uncategorized"
+      },
+      "accessControlRuleDTO": {
+        "typeId": 3,
+        "typeKey": "subscribers"
+      },
+      "timeZoneUnitDTO": {
+        "timeZone": "Europe/Paris"
+      },
+      "metadataDTO": {
+        "isOriginal": true,
+        "fileFormat": {
+          "formatId": 7,
+          "formatKey": "fit"
+        },
+        "lastUpdateDate": "2026-12-10T17:33:09.0",
+        "uploadedDate": "2026-12-10T17:33:09.0",
+        "videoUrl": null,
+        "userInfoDto": {
+          "userProfilePk": 106550011,
+          "displayname": "c2221124-5de9-458a-b8a4-b33dd7683f28",
+          "fullname": "Gus",
+          "profileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/51037071-882b-401b-a65e-645235dd1ba5-106550011.png",
+          "profileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9766289d-1b6c-4b6f-b210-1814d3b3cd48-106550011.png",
+          "profileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/1660e9b0-1c26-48d8-8e01-bab28fd12f77-106550011.png",
+          "userPro": false
+        },
+        "childIds": [],
+        "childActivityTypes": [],
+        "sensors": null,
+        "activityImages": [],
+        "manufacturer": "GARMIN",
+        "lapCount": 52,
+        "eBikeMaxAssistModes": null,
+        "eBikeBatteryUsage": null,
+        "eBikeBatteryRemaining": null,
+        "eBikeAssistModeInfoDTOList": null,
+        "hasRunPowerWindData": null,
+        "calendarEventInfo": null,
+        "hasMultiDayActivities": false,
+        "manualActivity": false,
+        "trimmed": false,
+        "elevationCorrected": false,
+        "autoCalcCalories": false,
+        "favorite": false,
+        "runPowerWindDataEnabled": null,
+        "personalRecord": false,
+        "gcj02": false
+      },
+      "summaryDTO": {
+        "startTimeLocal": "2026-12-10T17:34:45.0",
+        "startTimeGMT": "2026-12-10T16:34:45.0",
+        "distance": 2150.0,
+        "duration": 3347.088,
+        "movingDuration": 2312.584,
+        "elapsedDuration": 3456.619,
+        "averageSpeed": 0.9300000071525574,
+        "maxSpeed": 1.503000020980835,
+        "calories": 495.0,
+        "bmrCalories": 80.0,
+        "averageHR": 133.0,
+        "maxHR": 172.0,
+        "minHR": 78.0,
+        "averageSwimCadence": 23.0,
+        "trainingEffect": 2.5999999046325684,
+        "anaerobicTrainingEffect": 0.6000000238418579,
+        "aerobicTrainingEffectMessage": "MAINTAINING_AEROBIC_BASE_7",
+        "anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+        "poolLength": 25.0,
+        "numberOfActiveLengths": 86,
+        "unitOfPoolLength": {
+          "unitId": 1,
+          "unitKey": "meter",
+          "factor": 100.0
+        },
+        "totalNumberOfStrokes": 905,
+        "averageStrokes": 10.5,
+        "averageSWOLF": 37.0,
+        "averageStrokeDistance": 0.0,
+        "trainingEffectLabel": "AEROBIC_BASE",
+        "activityTrainingLoad": 70.5047607421875,
+        "minActivityLapDuration": 3.659,
+        "moderateIntensityMinutes": 22,
+        "vigorousIntensityMinutes": 33
+      }
+    }
+  },
   "25343200220": {
     "summary": {
       "activityId": 25343200220,
