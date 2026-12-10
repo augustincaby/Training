@@ -13,15 +13,6 @@ const ICS_OUT_PATH = path.join(__dirname, "olympic-tri-2027-plan.ics");
 
 const EXCLUDED_SPORTS = new Set(["lift", "rest"]);
 
-const SPORT_EMOJI = {
-  swim: "🏊",
-  bike: "🚴",
-  run: "🏃",
-  brick: "🔁",
-  race: "🏁",
-  ski: "⛷️",
-};
-
 const graphemeSegmenter = new Intl.Segmenter("en", { granularity: "grapheme" });
 
 function escapeIcsText(str) {
@@ -182,8 +173,7 @@ function main() {
 
         const uid = `tri2027-${dateStr}-${s.sport}-${count}@augustincaby.github.io`;
         const sportLabel = SPORT[s.sport]?.label || s.sport;
-        const emoji = SPORT_EMOJI[s.sport] || "";
-        const summary = `${emoji ? `${emoji} ` : ""}${s.title}${s.dur > 0 ? ` (${s.dur} min)` : ""}`;
+        const summary = `${s.title}${s.dur > 0 ? ` (${s.dur} min)` : ""}`;
 
         const descParts = [
           `Week ${w.num} · ${w.phase.name}${w.flag ? ` (${w.flag})` : ""}`,

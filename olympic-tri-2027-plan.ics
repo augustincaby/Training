@@ -11,10 +11,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tri2027-20260922-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
-SUMMARY:🚴 Easy spin (40 min)
+SUMMARY:Easy spin (40 min)
 DESCRIPTION:Week 1 · Reset (Sprint tri · 27 Sep)\nBike · 40 min · Z2 ·
   110–130 W\n\nWorkout:\n• 40 min continuous\, conversational\n\nNotes:
  \nFlush the legs out. If it feels like work\, it's too hard.\n\nWeek focus
@@ -22,28 +22,28 @@ DESCRIPTION:Week 1 · Reset (Sprint tri · 27 Sep)\nBike · 40 min · Z2 ·
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20260923-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
-SUMMARY:🏃 Easy run (30 min)
+SUMMARY:Easy run (30 min)
 DESCRIPTION:Week 1 · Reset (Sprint tri · 27 Sep)\nRun · 30 min · Z2 · 
  6:00–6:20/km\n\nWorkout:\n• 30 min easy\n\nNotes:\nKeep it genuinely s
  low.\n\nWeek focus: Recovery\, then a sprint for fun on Sunday
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20260924-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
-SUMMARY:🏊 Technique swim (35 min)
+SUMMARY:Technique swim (35 min)
 DESCRIPTION:Week 1 · Reset (Sprint tri · 27 Sep)\nSwim · 35 min · Aerob
  ic\n\nWorkout:\n• 300 m warm-up\n• 6 × 50 m drill (25 drill / 25 swim
  )\n• 200 m easy\n\nNotes:\nFirst quality swim of the season. Feel and ca
@@ -51,14 +51,14 @@ DESCRIPTION:Week 1 · Reset (Sprint tri · 27 Sep)\nSwim · 35 min · Aerob
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20260926-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
-SUMMARY:🏃 Shakeout (25 min)
+SUMMARY:Shakeout (25 min)
 DESCRIPTION:Week 1 · Reset (Sprint tri · 27 Sep)\nRun · 25 min · Z1–Z
  2 + strides\n\nWorkout:\n• 20 min very easy\n• 4 × 20″ strides @ 17
  8–182 spm\n\nNotes:\nShort and genuinely easy — you race tomorrow\, ev
@@ -67,14 +67,14 @@ DESCRIPTION:Week 1 · Reset (Sprint tri · 27 Sep)\nRun · 25 min · Z1–Z
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20260927-race-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
-SUMMARY:🏁 Sprint triathlon with your cousin (90 min)
+SUMMARY:Sprint triathlon with your cousin (90 min)
 DESCRIPTION:Week 1 · Reset (Sprint tri · 27 Sep)\nRace · 90 min · Fun 
  — deliberately not raced\n\nWorkout:\n• Swim\, bike and run at a comfo
  rtable\, social effort\n• No pacing targets\, no power targets\, no spli
@@ -87,14 +87,14 @@ DESCRIPTION:Week 1 · Reset (Sprint tri · 27 Sep)\nRace · 90 min · Fun
 CATEGORIES:Race,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20260929-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
-SUMMARY:🚴 Easy spin (60 min)
+SUMMARY:Easy spin (60 min)
 DESCRIPTION:Week 2 · Reset (5 km · 4 Oct)\nBike · 60 min · Z2 · 110–
  130 W\n\nWorkout:\n• 60 min continuous\, conversational\n\nNotes:\nLonge
  r than usual on purpose: this carries the aerobic ride that would normally
@@ -104,28 +104,28 @@ DESCRIPTION:Week 2 · Reset (5 km · 4 Oct)\nBike · 60 min · Z2 · 110–
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20260930-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
-SUMMARY:🏃 Easy run (35 min)
+SUMMARY:Easy run (35 min)
 DESCRIPTION:Week 2 · Reset (5 km · 4 Oct)\nRun · 35 min · Z2 · 6:00–
  6:20/km\n\nWorkout:\n• 35 min easy\n\nNotes:\nKeep it genuinely slow.\n\
  nWeek focus: 5 km sharpener on Sunday · no bike this weekend
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261001-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
-SUMMARY:🏊 Technique swim (45 min)
+SUMMARY:Technique swim (45 min)
 DESCRIPTION:Week 2 · Reset (5 km · 4 Oct)\nSwim · 45 min · Aerobic\n\nW
  orkout:\n• 300 m warm-up\n• 6 × 50 m drill (25 drill / 25 swim)\n• 
  6 × 100 m @ 1:55 · r20″\n• 200 m easy\n\nNotes:\nFirst quality swim 
@@ -134,14 +134,14 @@ DESCRIPTION:Week 2 · Reset (5 km · 4 Oct)\nSwim · 45 min · Aerobic\n\nW
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261003-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
-SUMMARY:🏃 Shakeout (25 min)
+SUMMARY:Shakeout (25 min)
 DESCRIPTION:Week 2 · Reset (5 km · 4 Oct)\nRun · 25 min · Z1–Z2 + str
  ides\n\nWorkout:\n• 20 min very easy\n• 4 × 20″ strides @ 178–182
   spm\n\nNotes:\nShort and genuinely easy — you race tomorrow. Leave the 
@@ -150,14 +150,14 @@ DESCRIPTION:Week 2 · Reset (5 km · 4 Oct)\nRun · 25 min · Z1–Z2 + str
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261004-race-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
-SUMMARY:🏁 5 km race (45 min)
+SUMMARY:5 km race (45 min)
 DESCRIPTION:Week 2 · Reset (5 km · 4 Oct)\nRace · 45 min · Hard — sha
  rpener\n\nWorkout:\n• 15 min warm-up with 4 strides\n• 5 km hard\n• 
  10 min easy jog down\n\nNotes:\nRun it honestly but don't build a week aro
@@ -168,14 +168,14 @@ DESCRIPTION:Week 2 · Reset (5 km · 4 Oct)\nRace · 45 min · Hard — sha
 CATEGORIES:Race,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261005-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
-SUMMARY:🏃 Long run (70 min)
+SUMMARY:Long run (70 min)
 DESCRIPTION:Week 3 · 10 km block\nRun · 70 min · Z2\n\nWorkout:\n• 70 
  min easy\n• 6 × 20″ strides at the end\, aiming 178–182 spm\n\nNote
  s:\nMoved from Sunday — you're away this weekend\, so the aerobic backbo
@@ -184,14 +184,14 @@ DESCRIPTION:Week 3 · 10 km block\nRun · 70 min · Z2\n\nWorkout:\n• 70
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261006-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
-SUMMARY:🏃 Threshold intervals (60 min)
+SUMMARY:Threshold intervals (60 min)
 DESCRIPTION:Week 3 · 10 km block\nRun · 60 min · 10 km pace − 5″/km\
  n\nWorkout:\n• 15 min warm-up\n• 5 × 800 m @ 10 km pace − 5″ · r
   2:00 jog\n• 10 min cool-down\n\nNotes:\nFirst hard session of the block
@@ -201,14 +201,14 @@ DESCRIPTION:Week 3 · 10 km block\nRun · 60 min · 10 km pace − 5″/km\
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261007-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
-SUMMARY:🚴 Easy spin (50 min)
+SUMMARY:Easy spin (50 min)
 DESCRIPTION:Week 3 · 10 km block\nBike · 50 min · Z2 · 115–135 W\n\nW
  orkout:\n• 50 min steady\n\nNotes:\nMaintenance only. The bike is not be
  ing developed in this block — it's being kept alive.\n\nWeek focus: Pack
@@ -216,14 +216,14 @@ DESCRIPTION:Week 3 · 10 km block\nBike · 50 min · Z2 · 115–135 W\n\nW
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261008-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
-SUMMARY:🏊 Quality swim (45 min)
+SUMMARY:Quality swim (45 min)
 DESCRIPTION:Week 3 · 10 km block\nSwim · 45 min · Aerobic / threshold\n\
  nWorkout:\n• 400 m warm-up\n• 8 × 100 m @ 1:50 · r15″\n• 4 × 50
   m fast\n• 200 m easy\n\nNotes:\nYour one protected swim. Volume stays m
@@ -232,14 +232,14 @@ DESCRIPTION:Week 3 · 10 km block\nSwim · 45 min · Aerobic / threshold\n\
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261009-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
-SUMMARY:🚴 Aerobic ride (75 min)
+SUMMARY:Aerobic ride (75 min)
 DESCRIPTION:Week 3 · 10 km block\nBike · 75 min · Z2 · 120–145 W\n\nW
  orkout:\n• 75 min steady\n\nNotes:\nMoved from Saturday for the same rea
  son. Still meant to be easy relative to Tuesday's threshold session — do
@@ -249,14 +249,14 @@ DESCRIPTION:Week 3 · 10 km block\nBike · 75 min · Z2 · 120–145 W\n\nW
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261013-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
-SUMMARY:🏃 Threshold intervals (62 min)
+SUMMARY:Threshold intervals (62 min)
 DESCRIPTION:Week 4 · 10 km block\nRun · 62 min · 10 km pace\n\nWorkout:\
  n• 15 min warm-up\n• 4 × 1200 m @ 10 km pace · r 2:30 jog\n• 10 mi
  n cool-down\n\nNotes:\nLonger reps\, same pace. The rep length is the prog
@@ -264,14 +264,14 @@ DESCRIPTION:Week 4 · 10 km block\nRun · 62 min · 10 km pace\n\nWorkout:\
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261014-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
-SUMMARY:🚴 Easy spin (50 min)
+SUMMARY:Easy spin (50 min)
 DESCRIPTION:Week 4 · 10 km block\nBike · 50 min · Z2 · 115–135 W\n\nW
  orkout:\n• 50 min steady\n\nNotes:\nMaintenance only. The bike is not be
  ing developed in this block — it's being kept alive.\n\nWeek focus: Rep 
@@ -279,14 +279,14 @@ DESCRIPTION:Week 4 · 10 km block\nBike · 50 min · Z2 · 115–135 W\n\nW
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261015-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
-SUMMARY:🏊 Quality swim (45 min)
+SUMMARY:Quality swim (45 min)
 DESCRIPTION:Week 4 · 10 km block\nSwim · 45 min · Aerobic / threshold\n\
  nWorkout:\n• 400 m warm-up\n• 10 × 100 m @ 1:50 · r15″\n• 4 × 5
  0 m fast\n• 200 m easy\n\nNotes:\nYour one protected swim. Volume stays 
@@ -294,28 +294,28 @@ DESCRIPTION:Week 4 · 10 km block\nSwim · 45 min · Aerobic / threshold\n\
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261016-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
-SUMMARY:🏃 Easy run (35 min)
+SUMMARY:Easy run (35 min)
 DESCRIPTION:Week 4 · 10 km block\nRun · 35 min · Z2\n\nWorkout:\n• 35 
  min easy\n\nNotes:\nRecovery pace\, no exceptions.\n\nWeek focus: Rep leng
  th builds
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261017-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:🚴 Aerobic ride (75 min)
+SUMMARY:Aerobic ride (75 min)
 DESCRIPTION:Week 4 · 10 km block\nBike · 75 min · Z2 · 120–145 W\n\nW
  orkout:\n• 75 min steady\n\nNotes:\nLongest ride of the block. Keep it a
  erobic — it's active recovery for the legs between run sessions.\n\nWeek
@@ -323,14 +323,14 @@ DESCRIPTION:Week 4 · 10 km block\nBike · 75 min · Z2 · 120–145 W\n\nW
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261018-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:🏃 Long run (75 min)
+SUMMARY:Long run (75 min)
 DESCRIPTION:Week 4 · 10 km block\nRun · 75 min · Z2 + strides\n\nWorkout
  :\n• 75 min easy\n• 6 × 20″ strides at the end\, aiming 178–182 s
  pm\n\nNotes:\nAerobic backbone of the block. Easy enough to hold a convers
@@ -338,14 +338,14 @@ DESCRIPTION:Week 4 · 10 km block\nRun · 75 min · Z2 + strides\n\nWorkout
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261020-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:🏃 Threshold intervals (65 min)
+SUMMARY:Threshold intervals (65 min)
 DESCRIPTION:Week 5 · 10 km block\nRun · 65 min · 10 km pace\n\nWorkout:\
  n• 15 min warm-up\n• 6 × 1000 m @ 10 km pace · r 2:00 jog\n• 10 mi
  n cool-down\n\nNotes:\nThe signature session of this block. If the last tw
@@ -354,14 +354,14 @@ DESCRIPTION:Week 5 · 10 km block\nRun · 65 min · 10 km pace\n\nWorkout:\
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261021-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
-SUMMARY:🚴 Easy spin (50 min)
+SUMMARY:Easy spin (50 min)
 DESCRIPTION:Week 5 · 10 km block\nBike · 50 min · Z2 · 115–135 W\n\nW
  orkout:\n• 50 min steady\n\nNotes:\nMaintenance only. The bike is not be
  ing developed in this block — it's being kept alive.\n\nWeek focus: Key 
@@ -369,14 +369,14 @@ DESCRIPTION:Week 5 · 10 km block\nBike · 50 min · Z2 · 115–135 W\n\nW
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261022-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
-SUMMARY:🏊 Quality swim (45 min)
+SUMMARY:Quality swim (45 min)
 DESCRIPTION:Week 5 · 10 km block\nSwim · 45 min · Aerobic / threshold\n\
  nWorkout:\n• 400 m warm-up\n• 12 × 100 m @ 1:50 · r15″\n• 4 × 5
  0 m fast\n• 200 m easy\n\nNotes:\nYour one protected swim. Volume stays 
@@ -384,28 +384,28 @@ DESCRIPTION:Week 5 · 10 km block\nSwim · 45 min · Aerobic / threshold\n\
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261023-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
-SUMMARY:🏃 Easy run (35 min)
+SUMMARY:Easy run (35 min)
 DESCRIPTION:Week 5 · 10 km block\nRun · 35 min · Z2\n\nWorkout:\n• 35 
  min easy\n\nNotes:\nRecovery pace\, no exceptions.\n\nWeek focus: Key sess
  ion week
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261024-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:🚴 Aerobic ride (75 min)
+SUMMARY:Aerobic ride (75 min)
 DESCRIPTION:Week 5 · 10 km block\nBike · 75 min · Z2 · 120–145 W\n\nW
  orkout:\n• 75 min steady\n\nNotes:\nLongest ride of the block. Keep it a
  erobic — it's active recovery for the legs between run sessions.\n\nWeek
@@ -413,14 +413,14 @@ DESCRIPTION:Week 5 · 10 km block\nBike · 75 min · Z2 · 120–145 W\n\nW
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261025-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:🏃 Long run (80 min)
+SUMMARY:Long run (80 min)
 DESCRIPTION:Week 5 · 10 km block\nRun · 80 min · Z2 + strides\n\nWorkout
  :\n• 80 min easy\n• Final 10 min at marathon effort\n\nNotes:\nAerobic
   backbone of the block. Easy enough to hold a conversation throughout.\n\n
@@ -428,14 +428,14 @@ DESCRIPTION:Week 5 · 10 km block\nRun · 80 min · Z2 + strides\n\nWorkout
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261027-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
-SUMMARY:🚴 Easy spin (45 min)
+SUMMARY:Easy spin (45 min)
 DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nBike · 45 
  min · Z2 · 115–135 W · cap HR 125\n\nWorkout:\n• 45 min steady on t
  he trainer\n\nNotes:\nMaintenance only. Keep it easy so Wednesday's sessio
@@ -444,14 +444,14 @@ DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nBike · 45
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261028-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
-SUMMARY:🏃 3 × 3000 m (70 min)
+SUMMARY:3 × 3000 m (70 min)
 DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nRun · 70 m
  in · 10 km pace + 0–4″/km\n\nWorkout:\n• 20 min warm-up with 4 stri
  des\n• 3 × 3000 m @ 4:20–4:24/km · r 3:00 jog\n• 10 min cool-down\
@@ -464,14 +464,14 @@ DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nRun · 70 m
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261029-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
-SUMMARY:🏊 Quality swim (45 min)
+SUMMARY:Quality swim (45 min)
 DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nSwim · 45 
  min · Aerobic / threshold\n\nWorkout:\n• 400 m warm-up\n• 14 × 100 m
   @ 1:50 · r15″\n• 4 × 50 m fast\n• 200 m easy\n\nNotes:\nYour one 
@@ -480,14 +480,14 @@ DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nSwim · 45
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261030-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
-SUMMARY:🏃 Easy run (30 min)
+SUMMARY:Easy run (30 min)
 DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nRun · 30 m
  in · Z2 · cap HR 150\n\nWorkout:\n• 30 min easy\, about 5:50–6:15/km
  \n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nEasy means HR 150 or b
@@ -496,14 +496,14 @@ DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nRun · 30 m
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261031-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:🚴 Aerobic ride (60 min)
+SUMMARY:Aerobic ride (60 min)
 DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nBike · 60 
  min · Z2 · 115–135 W · cap HR 125\n\nWorkout:\n• 60 min steady on t
  he trainer\, no longer\n\nNotes:\nCapped at 60 min so the legs arrive fres
@@ -512,14 +512,14 @@ DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nBike · 60
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261101-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:🏃 Easy long run (60 min)
+SUMMARY:Easy long run (60 min)
 DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nRun · 60 m
  in · Z2 · cap HR 150\n\nWorkout:\n• 60 min easy\n• 6 × 20″ stride
  s at the end @ 178–182 spm\n\nNotes:\nReplaces the 80-min run with a mar
@@ -528,14 +528,14 @@ DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nRun · 60 m
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261103-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
-SUMMARY:🏊 Quality swim (40 min)
+SUMMARY:Quality swim (40 min)
 DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nSwim · 40 min · Easy-
  steady · 1:48–1:52/100 m\n\nWorkout:\n• 300 m easy\n• 4 × 50 m dri
  ll\n• 8 × 100 m @ 1:48–1:52 · r 15″\, never faster than 1:46\n• 
@@ -545,14 +545,14 @@ DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nSwim · 40 min · Easy-
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261103-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
-SUMMARY:🚴 Easy spin (40 min)
+SUMMARY:Easy spin (40 min)
 DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nBike · 40 min · Z2 ·
   135 W max · cap HR 125\n\nWorkout:\n• 40 min steady on the trainer\n
  • Hold 135 W or less\n\nNotes:\nPurpose: keep the legs turning before We
@@ -560,14 +560,14 @@ DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nBike · 40 min · Z2 ·
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261104-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
-SUMMARY:🏃 Sharpener (50 min)
+SUMMARY:Sharpener (50 min)
 DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nRun · 50 min · 4:15/k
  m · floor 4:12\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 
  4 strides\n• 4 × 1000 m @ 4:15/km · r 2:30–3:00 jog\n• 10 min cool
@@ -579,14 +579,14 @@ DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nRun · 50 min · 4:15/k
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261106-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
-SUMMARY:🏊 Easy swim (35 min)
+SUMMARY:Easy swim (35 min)
 DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nSwim · 35 min · Aerob
  ic · 1:48–1:52/100 m\, never faster than 1:46\n\nWorkout:\n• 300 m ea
  sy\n• 4 × 50 m drill\n• 6 × 100 m @ 1:48–1:52 · r 20″\n• 200 
@@ -596,14 +596,14 @@ DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nSwim · 35 min · Aerob
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261107-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:🏃 Shakeout run (20 min)
+SUMMARY:Shakeout run (20 min)
 DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nRun · 20 min · Z2 · 
  cap HR 150\n\nWorkout:\n• 20 min easy\, slower than 5:50/km (about 3.3 k
  m)\n• 4 × 20″ strides at 4:15–4:20/km pace\, not faster\n• Stop a
@@ -612,14 +612,14 @@ DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nRun · 20 min · Z2 ·
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261108-race-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-SUMMARY:🏁 10 km · Plateau de Saclay (70 min)
+SUMMARY:10 km · Plateau de Saclay (70 min)
 DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nRace · 70 min · Race\
  n\nWorkout:\n• 20 min warm-up with 4 strides\n• 10 km race\n• 10 min
   easy jog down\n\nNotes:\nGo out at goal pace\, not faster. The first kilo
@@ -628,69 +628,69 @@ DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nRace · 70 min · Race\
 CATEGORIES:Race,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261111-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
-SUMMARY:🏃 Easy run (30 min)
+SUMMARY:Easy run (30 min)
 DESCRIPTION:Week 8 · Break\nRun · 30 min · Z1–Z2\n\nWorkout:\n• 30 m
  in very easy\n\nNotes:\nOnly if the legs want it. Skipping this costs noth
  ing.\n\nWeek focus: Absorb the 10 km
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261112-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
-SUMMARY:🏊 Easy swim (30 min)
+SUMMARY:Easy swim (30 min)
 DESCRIPTION:Week 8 · Break\nSwim · 30 min · Aerobic\n\nWorkout:\n• Con
  tinuous easy swimming\, technique focus\n\nNotes:\nNo sets\, no clock.\n\n
  Week focus: Absorb the 10 km
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261114-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:🚴 Easy spin (50 min)
+SUMMARY:Easy spin (50 min)
 DESCRIPTION:Week 8 · Break\nBike · 50 min · Z1–Z2\n\nWorkout:\n• 50 
  min easy\n\nNotes:\nSpin\, don't push.\n\nWeek focus: Absorb the 10 km
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261115-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
-SUMMARY:🏃 Easy run (40 min)
+SUMMARY:Easy run (40 min)
 DESCRIPTION:Week 8 · Break\nRun · 40 min · Z2\n\nWorkout:\n• 40 min ea
  sy\n\nNotes:\nFinish the week feeling like you could do much more. That's 
  the point.\n\nWeek focus: Absorb the 10 km
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261117-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
-SUMMARY:🚴 Cadence and torque (60 min)
+SUMMARY:Cadence and torque (60 min)
 DESCRIPTION:Week 9 · Aerobic base\nBike · 60 min · Z2 with neuromuscular
   work\n\nWorkout:\n• 15 min easy warm-up\n• 6 × 1 min high cadence (1
  00–110 rpm) @ Z2 power · r 1 min\n• 4 × 3 min low cadence (55–60 r
@@ -705,14 +705,14 @@ DESCRIPTION:Week 9 · Aerobic base\nBike · 60 min · Z2 with neuromuscular
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261118-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:🏃 Easy run + cadence drills (40 min)
+SUMMARY:Easy run + cadence drills (40 min)
 DESCRIPTION:Week 9 · Aerobic base\nRun · 40 min · Z2\n\nWorkout:\n• St
  eady easy running\n• 6 × 20″ quick\, light-footed strides @ 178–182
   spm · r 40″ walk\n• Try running the easy portion at 172–176 spm ra
@@ -725,14 +725,14 @@ DESCRIPTION:Week 9 · Aerobic base\nRun · 40 min · Z2\n\nWorkout:\n• St
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261119-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
-SUMMARY:🏊 Quality swim (50 min)
+SUMMARY:Quality swim (50 min)
 DESCRIPTION:Week 9 · Aerobic base\nSwim · 50 min · Aerobic\n\nWorkout:\n
  • 400 m warm-up\n• 8 × 50 m drill / technique\n• 4 × 100 m countin
  g strokes per length — note the number\, this is your stroke-rate baseli
@@ -746,28 +746,28 @@ DESCRIPTION:Week 9 · Aerobic base\nSwim · 50 min · Aerobic\n\nWorkout:\n
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261120-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:🏊 Optional easy swim (25 min)
+SUMMARY:Optional easy swim (25 min)
 DESCRIPTION:Week 9 · Aerobic base\nSwim · 25 min · Recovery\n\nWorkout:\
  n• Continuous easy\, technique only\n\nNotes:\nGenuinely optional. Skip 
  it whenever the week has been heavy.\n\nWeek focus: Rebuild structure
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261121-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:🚴 Long aerobic ride (90 min)
+SUMMARY:Long aerobic ride (90 min)
 DESCRIPTION:Week 9 · Aerobic base\nBike · 90 min · Z2 · 125–145 W\n\n
  Workout:\n• 90 min steady\n• Hold 85–90 rpm rather than your usual 7
  8–84 — spin it\, don't mash it\n• Entirely steady\n\nNotes:\nThe sin
@@ -778,14 +778,14 @@ DESCRIPTION:Week 9 · Aerobic base\nBike · 90 min · Z2 · 125–145 W\n\n
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261122-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-SUMMARY:🏃 Long run (60 min)
+SUMMARY:Long run (60 min)
 DESCRIPTION:Week 9 · Aerobic base\nRun · 60 min · Z2\n\nWorkout:\n• 60
   min easy\n• 6 × 20″ strides at the end\, aiming 178–182 spm\n\nNot
  es:\nBuild by feel. If you're forcing the pace to stay in Z2\, you're not 
@@ -793,14 +793,14 @@ DESCRIPTION:Week 9 · Aerobic base\nRun · 60 min · Z2\n\nWorkout:\n• 60
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261124-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:🚴 Cadence and torque (65 min)
+SUMMARY:Cadence and torque (65 min)
 DESCRIPTION:Week 10 · Aerobic base\nBike · 65 min · Z2 with neuromuscula
  r work\n\nWorkout:\n• 15 min easy warm-up\n• 6 × 1 min high cadence (
  100–110 rpm) @ Z2 power · r 1 min\n• 4 × 3 min low cadence (55–60 
@@ -815,14 +815,14 @@ DESCRIPTION:Week 10 · Aerobic base\nBike · 65 min · Z2 with neuromuscula
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261125-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-SUMMARY:🏃 Easy run + cadence drills (40 min)
+SUMMARY:Easy run + cadence drills (40 min)
 DESCRIPTION:Week 10 · Aerobic base\nRun · 40 min · Z2\n\nWorkout:\n• S
  teady easy running\n• 6 × 20″ quick\, light-footed strides @ 178–18
  2 spm · r 40″ walk\n• Try running the easy portion at 172–176 spm r
@@ -835,14 +835,14 @@ DESCRIPTION:Week 10 · Aerobic base\nRun · 40 min · Z2\n\nWorkout:\n• S
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261126-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
-SUMMARY:🏊 Quality swim (50 min)
+SUMMARY:Quality swim (50 min)
 DESCRIPTION:Week 10 · Aerobic base\nSwim · 50 min · Aerobic\n\nWorkout:\
  n• 400 m warm-up\n• 8 × 50 m drill / technique\n• 4 × 100 m counti
  ng strokes per length — note the number\, this is your stroke-rate basel
@@ -856,28 +856,28 @@ DESCRIPTION:Week 10 · Aerobic base\nSwim · 50 min · Aerobic\n\nWorkout:\
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261127-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-SUMMARY:🏊 Optional easy swim (25 min)
+SUMMARY:Optional easy swim (25 min)
 DESCRIPTION:Week 10 · Aerobic base\nSwim · 25 min · Recovery\n\nWorkout:
  \n• Continuous easy\, technique only\n\nNotes:\nGenuinely optional. Skip
   it whenever the week has been heavy.\n\nWeek focus: Volume climbs
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261128-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:🚴 Long aerobic ride (95 min)
+SUMMARY:Long aerobic ride (95 min)
 DESCRIPTION:Week 10 · Aerobic base\nBike · 95 min · Z2 · 125–145 W\n\
  nWorkout:\n• 95 min steady\n• Hold 85–90 rpm rather than your usual 
  78–84 — spin it\, don't mash it\n• Entirely steady\n\nNotes:\nThe si
@@ -888,14 +888,14 @@ DESCRIPTION:Week 10 · Aerobic base\nBike · 95 min · Z2 · 125–145 W\n\
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261129-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:🏃 Long run (65 min)
+SUMMARY:Long run (65 min)
 DESCRIPTION:Week 10 · Aerobic base\nRun · 65 min · Z2\n\nWorkout:\n• 6
  5 min easy\n• 6 × 20″ strides at the end\, aiming 178–182 spm\n\nNo
  tes:\nBuild by feel. If you're forcing the pace to stay in Z2\, you're not
@@ -903,14 +903,14 @@ DESCRIPTION:Week 10 · Aerobic base\nRun · 65 min · Z2\n\nWorkout:\n• 6
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261201-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:🚴 Cadence and torque (70 min)
+SUMMARY:Cadence and torque (70 min)
 DESCRIPTION:Week 11 · Aerobic base (FTP test)\nBike · 70 min · Z2 with n
  euromuscular work\n\nWorkout:\n• 15 min easy warm-up\n• 6 × 1 min hig
  h cadence (100–110 rpm) @ Z2 power · r 1 min\n• 5 × 3 min low cadenc
@@ -925,14 +925,14 @@ DESCRIPTION:Week 11 · Aerobic base (FTP test)\nBike · 70 min · Z2 with n
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261202-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:🏃 Threshold re-entry (60 min)
+SUMMARY:Threshold re-entry (60 min)
 DESCRIPTION:Week 11 · Aerobic base (FTP test)\nRun · 60 min · 10 km pace
   work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strides\
  n• 4 × 1000 m @ 4:15/km · r 90″\n• 10 min cool-down (do the full 1
@@ -944,14 +944,14 @@ DESCRIPTION:Week 11 · Aerobic base (FTP test)\nRun · 60 min · 10 km pace
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261203-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:🏊 Quality swim (55 min)
+SUMMARY:Quality swim (55 min)
 DESCRIPTION:Week 11 · Aerobic base (FTP test)\nSwim · 55 min · Aerobic\n
  \nWorkout:\n• 400 m warm-up\n• 8 × 50 m drill / technique\n• 4 × 1
  00 m counting strokes per length — note the number\, this is your stroke
@@ -966,14 +966,14 @@ DESCRIPTION:Week 11 · Aerobic base (FTP test)\nSwim · 55 min · Aerobic\n
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261204-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:🏊 Optional easy swim (25 min)
+SUMMARY:Optional easy swim (25 min)
 DESCRIPTION:Week 11 · Aerobic base (FTP test)\nSwim · 25 min · Recovery\
  n\nWorkout:\n• Continuous easy\, technique only\n\nNotes:\nGenuinely opt
  ional. Skip it whenever the week has been heavy.\n\nWeek focus: Consistenc
@@ -981,14 +981,14 @@ DESCRIPTION:Week 11 · Aerobic base (FTP test)\nSwim · 25 min · Recovery\
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261205-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:🚴 FTP test (60 min)
+SUMMARY:FTP test (60 min)
 DESCRIPTION:Week 11 · Aerobic base (FTP test)\nBike · 60 min · Max susta
  inable effort\n\nWorkout:\n• Go/no-go: test only if the 7-day HRV averag
  e is 80 or above and you slept 7.5 h or more the night before. Otherwise m
@@ -1006,14 +1006,14 @@ DESCRIPTION:Week 11 · Aerobic base (FTP test)\nBike · 60 min · Max susta
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261206-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:🏃 Long run (70 min)
+SUMMARY:Long run (70 min)
 DESCRIPTION:Week 11 · Aerobic base (FTP test)\nRun · 70 min · Z2\n\nWork
  out:\n• 70 min easy\n• Final 12 min at steady effort\n\nNotes:\nBuild 
  by feel. If you're forcing the pace to stay in Z2\, you're not in Z2.\n\nW
@@ -1021,14 +1021,14 @@ DESCRIPTION:Week 11 · Aerobic base (FTP test)\nRun · 70 min · Z2\n\nWork
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261208-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:🚴 Cadence and torque (49 min)
+SUMMARY:Cadence and torque (49 min)
 DESCRIPTION:Week 12 · Aerobic base (FTP test)\nBike · 49 min · Z2 with n
  euromuscular work\n\nWorkout:\n• 15 min easy warm-up\n• 6 × 1 min hig
  h cadence (100–110 rpm) @ Z2 power · r 1 min\n• 5 × 3 min low cadenc
@@ -1044,14 +1044,14 @@ DESCRIPTION:Week 12 · Aerobic base (FTP test)\nBike · 49 min · Z2 with n
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261209-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:🏃 Leg speed (down week) (45 min)
+SUMMARY:Leg speed (down week) (45 min)
 DESCRIPTION:Week 12 · Aerobic base (FTP test)\nRun · 45 min · 10 km pace
   work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strides\
  n• 8 × 400 m @ 3:45/km (89–91″ per lap) · r 90″ jog\n• 10 min 
@@ -1065,14 +1065,14 @@ DESCRIPTION:Week 12 · Aerobic base (FTP test)\nRun · 45 min · 10 km pace
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261210-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:🏊 Quality swim (31 min)
+SUMMARY:Quality swim (31 min)
 DESCRIPTION:Week 12 · Aerobic base (FTP test)\nSwim · 31 min · Aerobic\n
  \nWorkout:\n• 400 m warm-up\n• 8 × 50 m drill / technique\n• 4 × 1
  00 m counting strokes per length — note the number\, this is your stroke
@@ -1087,14 +1087,14 @@ DESCRIPTION:Week 12 · Aerobic base (FTP test)\nSwim · 31 min · Aerobic\n
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261211-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:🏃 Easy run (30 min)
+SUMMARY:Easy run (30 min)
 DESCRIPTION:Week 12 · Aerobic base (FTP test)\nRun · 30 min · Z2 · cap 
  HR 150\n\nWorkout:\n• 30 min easy\, HR 150 or lower\n• 4 × 20″ stri
  des @ 178–182 spm\n\nNotes:\nExtra easy run: this down week had no runni
@@ -1103,14 +1103,14 @@ DESCRIPTION:Week 12 · Aerobic base (FTP test)\nRun · 30 min · Z2 · cap
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261212-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:🚴 FTP test (60 min)
+SUMMARY:FTP test (60 min)
 DESCRIPTION:Week 12 · Aerobic base (FTP test)\nBike · 60 min · Max susta
  inable effort\n\nWorkout:\n• Go/no-go: test only if the 7-day HRV averag
  e is 80 or above and you slept 7.5 h or more the night before. Otherwise m
@@ -1129,14 +1129,14 @@ DESCRIPTION:Week 12 · Aerobic base (FTP test)\nBike · 60 min · Max susta
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261213-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:🏃 Long run (60 min)
+SUMMARY:Long run (60 min)
 DESCRIPTION:Week 12 · Aerobic base (FTP test)\nRun · 60 min · Z2 · cap 
  HR 150\n\nWorkout:\n• 60 min easy\, HR 150 or lower\n• 6 × 20″ stri
  des at the end @ 178–182 spm\n\nNotes:\nThe aerobic backbone of the 10 k
@@ -1145,14 +1145,14 @@ DESCRIPTION:Week 12 · Aerobic base (FTP test)\nRun · 60 min · Z2 · cap
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261214-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:🏊 Quality swim (45 min)
+SUMMARY:Quality swim (45 min)
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSwim · 45 min · Aerobi
  c · 1:45–1:50/100 m\n\nWorkout:\n• 400 m warm-up\n• 4 × 250 m @ 1:
  45–1:48 · r 30″\n• 6 × 100 m @ 1:42–1:45 · r 15″\n• 200 m e
@@ -1162,14 +1162,14 @@ DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSwim · 45 min · Aerobi
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261215-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:🏃 Race-pace rehearsal (60 min)
+SUMMARY:Race-pace rehearsal (60 min)
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 60 min · 10 km p
  ace work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strid
  es\n• 5 × 1000 m @ 4:02–4:05/km · r 90″\n• 10 min cool-down (do 
@@ -1182,14 +1182,14 @@ DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 60 min · 10 km p
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261216-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nTravel / first ski day. No run today.\n\nW
  eek focus: Race-pace 1000s Tuesday\, then ski holiday from Wednesday · ru
@@ -1197,14 +1197,14 @@ DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261217-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:🏃 Easy run (40 min)
+SUMMARY:Easy run (40 min)
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 40 min · Z2 · c
  ap HR 150\n\nWorkout:\n• 40 min easy\, HR 150 or lower\n• 4 × 20″ s
  trides @ 178–182 spm\n\nNotes:\nFirst run at the resort. Easy\, by HR\; 
@@ -1213,14 +1213,14 @@ DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 40 min · Z2 · c
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261217-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
  y for the quads. If tomorrow is a key run\, finish early and skip the last
@@ -1229,14 +1229,14 @@ DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261218-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
  y for the quads. If tomorrow is a key run\, finish early and skip the last
@@ -1245,14 +1245,14 @@ DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261219-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
  y for the quads. If tomorrow is a key run\, finish early and skip the last
@@ -1261,14 +1261,14 @@ DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261219-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:🏃 Optional easy run (30 min)
+SUMMARY:Optional easy run (30 min)
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 30 min · Z2 · c
  ap HR 150\n\nWorkout:\n• 30 min easy\n\nNotes:\nOnly if legs and HRV are
   fine (7-day average 80 or above). Skip it after a big ski day.\n\nWeek fo
@@ -1277,14 +1277,14 @@ DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 30 min · Z2 · c
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261220-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:🏃 Long run (70 min)
+SUMMARY:Long run (70 min)
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 70 min · Z2 · c
  ap HR 150\n\nWorkout:\n• 70 min easy\, HR 150 or lower\n• 6 × 20″ s
  trides at the end @ 178–182 spm\n\nNotes:\nMake it a light ski day\, or 
@@ -1293,14 +1293,14 @@ DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 70 min · Z2 · c
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261220-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nLight ski day after the long run\, if any.
  \n\nWeek focus: Race-pace 1000s Tuesday\, then ski holiday from Wednesday 
@@ -1308,14 +1308,14 @@ DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261221-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
  y for the quads. If tomorrow is a key run\, finish early and skip the last
@@ -1323,14 +1323,14 @@ DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261222-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:🏃 Race-pace endurance (holiday) (65 min)
+SUMMARY:Race-pace endurance (holiday) (65 min)
 DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nRun · 65 min · 10 km p
  ace work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strid
  es\n• 3 × 2000 m @ 4:03–4:05/km · r 2:00\n• 10 min cool-down (do t
@@ -1346,28 +1346,28 @@ DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nRun · 65 min · 10 km p
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261222-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nLight afternoon on the slopes at most.\n\n
  Week focus: Ski holiday · running and skiing only
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261223-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
  y for the quads. If tomorrow is a key run\, finish early and skip the last
@@ -1375,14 +1375,14 @@ DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261224-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:🏃 Easy run (40 min)
+SUMMARY:Easy run (40 min)
 DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nRun · 40 min · Z2 · c
  ap HR 150\n\nWorkout:\n• 40 min easy\, HR 150 or lower\n• 4 × 20″ s
  trides @ 178–182 spm\n\nNotes:\nEasy means HR 150 or lower\, even if the
@@ -1392,14 +1392,14 @@ DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nRun · 40 min · Z2 · c
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261224-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
  y for the quads. If tomorrow is a key run\, finish early and skip the last
@@ -1407,14 +1407,14 @@ DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261226-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
  y for the quads. If tomorrow is a key run\, finish early and skip the last
@@ -1422,14 +1422,14 @@ DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261226-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:🏃 Optional easy run (35 min)
+SUMMARY:Optional easy run (35 min)
 DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nRun · 35 min · Z2 · c
  ap HR 150\n\nWorkout:\n• 35 min easy\n• 4 × 20″ strides\n\nNotes:\n
  Skip it if HRV is below 80 or your legs are sore from skiing.\n\nWeek focu
@@ -1437,14 +1437,14 @@ DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nRun · 35 min · Z2 · c
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261227-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:🏃 Long run (80 min)
+SUMMARY:Long run (80 min)
 DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nRun · 80 min · Z2 · c
  ap HR 150\n\nWorkout:\n• 80 min easy\, HR 150 or lower\n• Final 10 min
   at steady effort (about 4:30/km\, or by feel at altitude)\n\nNotes:\nThe 
@@ -1454,28 +1454,28 @@ DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nRun · 80 min · Z2 · c
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261227-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nLight ski day\, if any.\n\nWeek focus: Ski
   holiday · running and skiing only
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261228-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
  y for the quads. If tomorrow is a key run\, finish early and skip the last
@@ -1483,14 +1483,14 @@ DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261229-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:🏃 Goal-pace intervals (holiday) (65 min)
+SUMMARY:Goal-pace intervals (holiday) (65 min)
 DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nRun · 65 min · 10 km p
  ace work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strid
  es\n• 6 × 1000 m @ 4:00–4:03/km · r 90″\n• 10 min cool-down (do 
@@ -1506,28 +1506,28 @@ DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nRun · 65 min · 10 km p
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261229-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nLight afternoon on the slopes at most.\n\n
  Week focus: Ski holiday · running and skiing only
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261230-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
  y for the quads. If tomorrow is a key run\, finish early and skip the last
@@ -1535,14 +1535,14 @@ DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261231-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:🏃 Easy run (40 min)
+SUMMARY:Easy run (40 min)
 DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nRun · 40 min · Z2 · c
  ap HR 150\n\nWorkout:\n• 40 min easy\, HR 150 or lower\n• 4 × 20″ s
  trides @ 178–182 spm\n\nNotes:\nEasy means HR 150 or lower\, even if the
@@ -1552,14 +1552,14 @@ DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nRun · 40 min · Z2 · c
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261231-ski-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:⛷️ Ski
+SUMMARY:Ski
 DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
  y for the quads. If tomorrow is a key run\, finish early and skip the last
@@ -1567,28 +1567,28 @@ DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270102-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:🏃 Easy run (travel day) (30 min)
+SUMMARY:Easy run (travel day) (30 min)
 DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nRun · 30 min · Z2 · c
  ap HR 150\n\nWorkout:\n• 30 min easy\n\nNotes:\nSkip it if travel gets i
  n the way.\n\nWeek focus: Ski holiday · running and skiing only
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270103-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:🏃 Long run (80 min)
+SUMMARY:Long run (80 min)
 DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nRun · 80 min · Z2 · c
  ap HR 150\n\nWorkout:\n• 80 min easy\, HR 150 or lower\n• Final 12 min
   at steady effort (4:20–4:30/km)\n\nNotes:\nBack home: flat roads\, the 
@@ -1597,14 +1597,14 @@ DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nRun · 80 min · Z2 · c
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270105-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:🚴 Easy spin (back on the bike) (50 min)
+SUMMARY:Easy spin (back on the bike) (50 min)
 DESCRIPTION:Week 16 · Aerobic base\nBike · 50 min · Z2 · 120–140 W ·
   cadence 88–92\n\nWorkout:\n• 50 min steady on the trainer\n\nNotes:\n
  First ride after three weeks off the bike. Easy\, no efforts.\n\nWeek focu
@@ -1612,14 +1612,14 @@ DESCRIPTION:Week 16 · Aerobic base\nBike · 50 min · Z2 · 120–140 W ·
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270106-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:🏃 Leg speed (down week) (50 min)
+SUMMARY:Leg speed (down week) (50 min)
 DESCRIPTION:Week 16 · Aerobic base\nRun · 50 min · 10 km pace work\n\nWo
  rkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strides\n• 6 × 6
  00 m @ 3:50–3:52/km · r 90″\n• 10 min cool-down (do the full 10)\n
@@ -1630,14 +1630,14 @@ DESCRIPTION:Week 16 · Aerobic base\nRun · 50 min · 10 km pace work\n\nWo
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270107-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:🏊 Quality swim (35 min)
+SUMMARY:Quality swim (35 min)
 DESCRIPTION:Week 16 · Aerobic base\nSwim · 35 min · Aerobic\n\nWorkout:\
  n• 400 m warm-up\n• 8 × 50 m drill / technique\n• 4 × 100 m counti
  ng strokes per length — note the number\, this is your stroke-rate basel
@@ -1652,14 +1652,14 @@ DESCRIPTION:Week 16 · Aerobic base\nSwim · 35 min · Aerobic\n\nWorkout:\
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270108-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:🏃 Easy run (30 min)
+SUMMARY:Easy run (30 min)
 DESCRIPTION:Week 16 · Aerobic base\nRun · 30 min · Z2 · cap HR 150\n\nW
  orkout:\n• 30 min easy\, HR 150 or lower\n• 4 × 20″ strides @ 178
  –182 spm\n\nNotes:\nEasy means HR 150 or lower\, even if the pace looks 
@@ -1669,14 +1669,14 @@ DESCRIPTION:Week 16 · Aerobic base\nRun · 30 min · Z2 · cap HR 150\n\nW
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270109-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:🚴 Long aerobic ride (77 min)
+SUMMARY:Long aerobic ride (77 min)
 DESCRIPTION:Week 16 · Aerobic base\nBike · 77 min · Z2 · 125–145 W\n\
  nWorkout:\n• 77 min steady\n• Hold 85–90 rpm rather than your usual 
  78–84 — spin it\, don't mash it\n• Include 2 × 10 min at 155–165 
@@ -1688,14 +1688,14 @@ DESCRIPTION:Week 16 · Aerobic base\nBike · 77 min · Z2 · 125–145 W\n\
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270110-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:🏃 Long run (60 min)
+SUMMARY:Long run (60 min)
 DESCRIPTION:Week 16 · Aerobic base\nRun · 60 min · Z2 · cap HR 150\n\nW
  orkout:\n• 60 min easy\, HR 150 or lower\n• 6 × 20″ strides at the 
  end @ 178–182 spm\n\nNotes:\nThe aerobic backbone of the 10 km build. Ru
@@ -1704,14 +1704,14 @@ DESCRIPTION:Week 16 · Aerobic base\nRun · 60 min · Z2 · cap HR 150\n\nW
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270112-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:🚴 Aerobic ride + cadence (60 min)
+SUMMARY:Aerobic ride + cadence (60 min)
 DESCRIPTION:Week 17 · Threshold build (FTP test)\nBike · 60 min · Z2 · 
  125–145 W · cap HR 135\n\nWorkout:\n• 15 min easy\n• 6 × 1 min hig
  h cadence (100–110 rpm) · r 1 min\n• Remainder steady at 88–92 rpm\
@@ -1721,14 +1721,14 @@ DESCRIPTION:Week 17 · Threshold build (FTP test)\nBike · 60 min · Z2 ·
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270113-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:🏃 Goal-pace endurance (65 min)
+SUMMARY:Goal-pace endurance (65 min)
 DESCRIPTION:Week 17 · Threshold build (FTP test)\nRun · 65 min · 10 km p
  ace work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strid
  es\n• 3 × 2000 m @ 4:00–4:03/km · r 2:00\n• 10 min cool-down (do t
@@ -1740,14 +1740,14 @@ DESCRIPTION:Week 17 · Threshold build (FTP test)\nRun · 65 min · 10 km p
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270114-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:🏊 Swim threshold (50 min)
+SUMMARY:Swim threshold (50 min)
 DESCRIPTION:Week 17 · Threshold build (FTP test)\nSwim · 50 min · CSS pa
  ce\n\nWorkout:\n• 400 m warm-up\n• 6 × 50 m build\n• 10 × 100 m @ 
  1:48 · r15″\n• 200 m easy\n\nNotes:\nThe set lengths climb from 100s 
@@ -1757,14 +1757,14 @@ DESCRIPTION:Week 17 · Threshold build (FTP test)\nSwim · 50 min · CSS pa
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270115-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:🏃 Easy run (30 min)
+SUMMARY:Easy run (30 min)
 DESCRIPTION:Week 17 · Threshold build (FTP test)\nRun · 30 min · Z2 · c
  ap HR 150\n\nWorkout:\n• 30 min easy\, HR 150 or lower\n• 4 × 20″ s
  trides @ 178–182 spm\n\nNotes:\nEasy means HR 150 or lower\, even if the
@@ -1774,14 +1774,14 @@ DESCRIPTION:Week 17 · Threshold build (FTP test)\nRun · 30 min · Z2 · c
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270116-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:🚴 FTP test (60 min)
+SUMMARY:FTP test (60 min)
 DESCRIPTION:Week 17 · Threshold build (FTP test)\nBike · 60 min · Max su
  stainable effort\n\nWorkout:\n• Go/no-go: test only if the 7-day HRV ave
  rage is 80 or above and you slept 7.5 h or more the night before. Otherwis
@@ -1800,14 +1800,14 @@ DESCRIPTION:Week 17 · Threshold build (FTP test)\nBike · 60 min · Max su
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270117-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:🏃 Long run (75 min)
+SUMMARY:Long run (75 min)
 DESCRIPTION:Week 17 · Threshold build (FTP test)\nRun · 75 min · Z2 · c
  ap HR 150\n\nWorkout:\n• 75 min easy\, HR 150 or lower\n• Final 10 min
   at steady effort\n\nNotes:\nThe aerobic backbone of the 10 km build. Runn
@@ -1816,14 +1816,14 @@ DESCRIPTION:Week 17 · Threshold build (FTP test)\nRun · 75 min · Z2 · c
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270119-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:🚴 Aerobic ride + cadence (60 min)
+SUMMARY:Aerobic ride + cadence (60 min)
 DESCRIPTION:Week 18 · Threshold build\nBike · 60 min · Z2 · 125–145 W
   · cap HR 135\n\nWorkout:\n• 15 min easy\n• 6 × 1 min high cadence (
  100–110 rpm) · r 1 min\n• Remainder steady at 88–92 rpm\n\nNotes:\n
@@ -1833,14 +1833,14 @@ DESCRIPTION:Week 18 · Threshold build\nBike · 60 min · Z2 · 125–145 W
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270120-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:🏃 Big session (75 min)
+SUMMARY:Big session (75 min)
 DESCRIPTION:Week 18 · Threshold build\nRun · 75 min · 10 km pace work\n\
  nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strides\n• 3 
  × 3000 m @ 4:00–4:03/km · r 2:30\n• 10 min cool-down (do the full 10
@@ -1854,14 +1854,14 @@ DESCRIPTION:Week 18 · Threshold build\nRun · 75 min · 10 km pace work\n\
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270121-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:🏊 Swim threshold (55 min)
+SUMMARY:Swim threshold (55 min)
 DESCRIPTION:Week 18 · Threshold build\nSwim · 55 min · CSS pace\n\nWorko
  ut:\n• 400 m warm-up\n• 6 × 50 m build\n• 12 × 100 m @ 1:48 · r15
  ″\n• 200 m easy\n\nNotes:\nThe set lengths climb from 100s toward cont
@@ -1871,14 +1871,14 @@ DESCRIPTION:Week 18 · Threshold build\nSwim · 55 min · CSS pace\n\nWorko
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270122-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-SUMMARY:🏃 Easy run (30 min)
+SUMMARY:Easy run (30 min)
 DESCRIPTION:Week 18 · Threshold build\nRun · 30 min · Z2 · cap HR 150\n
  \nWorkout:\n• 30 min easy\, HR 150 or lower\n• 4 × 20″ strides @ 17
  8–182 spm\n\nNotes:\nEasy means HR 150 or lower\, even if the pace looks
@@ -1888,14 +1888,14 @@ DESCRIPTION:Week 18 · Threshold build\nRun · 30 min · Z2 · cap HR 150\n
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270123-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:🚴 Long ride with race blocks (95 min)
+SUMMARY:Long ride with race blocks (95 min)
 DESCRIPTION:Week 18 · Threshold build\nBike · 95 min · Z2 + race power\n
  \nWorkout:\n• 95 min total\n• Steady portions at 85–90 rpm\n• Incl
  ude 2 × 20 min @ 158–168 W\n• Rest steady Z2\n\nNotes:\nRace-power bl
@@ -1906,14 +1906,14 @@ DESCRIPTION:Week 18 · Threshold build\nBike · 95 min · Z2 + race power\n
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270124-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:🏃 Long run (75 min)
+SUMMARY:Long run (75 min)
 DESCRIPTION:Week 18 · Threshold build\nRun · 75 min · Z2 · cap HR 150\n
  \nWorkout:\n• 75 min easy\, HR 150 or lower\n• Final 10 min at steady 
  effort\n\nNotes:\nThe aerobic backbone of the 10 km build. Running volume 
@@ -1922,14 +1922,14 @@ DESCRIPTION:Week 18 · Threshold build\nRun · 75 min · Z2 · cap HR 150\n
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270126-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-SUMMARY:🚴 Aerobic ride + cadence (60 min)
+SUMMARY:Aerobic ride + cadence (60 min)
 DESCRIPTION:Week 19 · Threshold build\nBike · 60 min · Z2 · 125–145 W
   · cap HR 135\n\nWorkout:\n• 15 min easy\n• 6 × 1 min high cadence (
  100–110 rpm) · r 1 min\n• Remainder steady at 88–92 rpm\n\nNotes:\n
@@ -1939,14 +1939,14 @@ DESCRIPTION:Week 19 · Threshold build\nBike · 60 min · Z2 · 125–145 W
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270127-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:🏃 Goal-pace touch (55 min)
+SUMMARY:Goal-pace touch (55 min)
 DESCRIPTION:Week 19 · Threshold build\nRun · 55 min · 10 km pace work\n\
  nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strides\n• 4 
  × 1000 m @ 3:57–4:00/km · r 2:00\n• 10 min cool-down (do the full 10
@@ -1958,14 +1958,14 @@ DESCRIPTION:Week 19 · Threshold build\nRun · 55 min · 10 km pace work\n\
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270128-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:🏊 Swim threshold (55 min)
+SUMMARY:Swim threshold (55 min)
 DESCRIPTION:Week 19 · Threshold build\nSwim · 55 min · CSS pace\n\nWorko
  ut:\n• 400 m warm-up\n• 6 × 50 m build\n• 6 × 200 m @ 1:50 · r20
  ″\n• 200 m easy\n\nNotes:\nThe set lengths climb from 100s toward cont
@@ -1975,14 +1975,14 @@ DESCRIPTION:Week 19 · Threshold build\nSwim · 55 min · CSS pace\n\nWorko
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270129-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:🏃 Easy run (30 min)
+SUMMARY:Easy run (30 min)
 DESCRIPTION:Week 19 · Threshold build\nRun · 30 min · Z2 · cap HR 150\n
  \nWorkout:\n• 30 min easy\, HR 150 or lower\n• 4 × 20″ strides @ 17
  8–182 spm\n\nNotes:\nEasy means HR 150 or lower\, even if the pace looks
@@ -1992,14 +1992,14 @@ DESCRIPTION:Week 19 · Threshold build\nRun · 30 min · Z2 · cap HR 150\n
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270130-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:🚴 Aerobic ride (75 min)
+SUMMARY:Aerobic ride (75 min)
 DESCRIPTION:Week 19 · Threshold build\nBike · 75 min · Z2 · 125–145 W
  \n\nWorkout:\n• 75 min steady\, no race blocks\n\nNotes:\nThe brick plan
  ned here moves out: a week before the 10 km\, the legs need to stay fresh.
@@ -2008,14 +2008,14 @@ DESCRIPTION:Week 19 · Threshold build\nBike · 75 min · Z2 · 125–145 W
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270131-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:🏃 Long run (60 min)
+SUMMARY:Long run (60 min)
 DESCRIPTION:Week 19 · Threshold build\nRun · 60 min · Z2 · cap HR 150\n
  \nWorkout:\n• 60 min easy\, HR 150 or lower\n• 4 × 20″ strides at 4
  :00/km pace\n\nNotes:\nThe aerobic backbone of the 10 km build. Running vo
@@ -2024,14 +2024,14 @@ DESCRIPTION:Week 19 · Threshold build\nRun · 60 min · Z2 · cap HR 150\n
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270202-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-SUMMARY:🚴 Easy spin (40 min)
+SUMMARY:Easy spin (40 min)
 DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nBike · 40 min · 
  Z2 · 135 W max · cap HR 125\n\nWorkout:\n• 40 min steady on the traine
  r\n\nNotes:\nPurpose: keep the legs turning. Not a fitness session.\n\nWee
@@ -2039,14 +2039,14 @@ DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nBike · 40 min ·
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270203-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-SUMMARY:🏃 Sharpener (45 min)
+SUMMARY:Sharpener (45 min)
 DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nRun · 45 min · 1
  0 km pace work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4
   strides\n• 5 × 400 m @ 3:50/km (92″ per lap) · r 75″\n• 10 min 
@@ -2057,14 +2057,14 @@ DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nRun · 45 min · 1
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270204-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-SUMMARY:🏊 Swim threshold (31 min)
+SUMMARY:Swim threshold (31 min)
 DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nSwim · 31 min · 
  CSS pace\n\nWorkout:\n• 400 m warm-up\n• 6 × 50 m build\n• 8 × 100
   m @ 1:48 · r15″\n• 200 m easy\n\nNotes:\nThe set lengths climb from 
@@ -2074,14 +2074,14 @@ DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nSwim · 31 min ·
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270205-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-SUMMARY:🏃 Shakeout run (20 min)
+SUMMARY:Shakeout run (20 min)
 DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nRun · 20 min · Z
  2 · cap HR 150\n\nWorkout:\n• 20 min easy\, slower than 5:50/km\n• 4 
  × 20″ strides @ 4:00–4:05/km pace\, not faster\n• Stop at 20 min\n\
@@ -2090,14 +2090,14 @@ DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nRun · 20 min · Z
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270207-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:🏃 10 km race — Champs-Élysées (60 min)
+SUMMARY:10 km race — Champs-Élysées (60 min)
 DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nRun · 60 min · G
  oal: under 40:00 (4:00/km)\n\nWorkout:\n• 12 min warm-up\, slower than 5
  :45/km\, then 4 strides\n• Km 1: 4:03–4:05\, never faster than 4:00\n
@@ -2110,14 +2110,14 @@ DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nRun · 60 min · G
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270209-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-SUMMARY:🚴 Easy spin (45 min)
+SUMMARY:Easy spin (45 min)
 DESCRIPTION:Week 21 · Threshold build\nBike · 45 min · Z2 · 135 W max 
  · cap HR 125\n\nWorkout:\n• 45 min steady on the trainer\n\nNotes:\nRec
  overing from the 10 km. No threshold work this week.\n\nWeek focus: 20 min
@@ -2125,28 +2125,28 @@ DESCRIPTION:Week 21 · Threshold build\nBike · 45 min · Z2 · 135 W max
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270210-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:🏃 Easy run (40 min)
+SUMMARY:Easy run (40 min)
 DESCRIPTION:Week 21 · Threshold build\nRun · 40 min · Z2\n\nWorkout:\n
  • 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nStrictl
  y recovery between the two hard days.\n\nWeek focus: 20 min blocks
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270211-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-SUMMARY:🏊 Swim threshold (60 min)
+SUMMARY:Swim threshold (60 min)
 DESCRIPTION:Week 21 · Threshold build\nSwim · 60 min · CSS pace\n\nWorko
  ut:\n• 400 m warm-up\n• 6 × 50 m build\n• 4 × 400 m @ 1:52 · r30
  ″\n• 200 m easy\n\nNotes:\nThe set lengths climb from 100s toward cont
@@ -2156,14 +2156,14 @@ DESCRIPTION:Week 21 · Threshold build\nSwim · 60 min · CSS pace\n\nWorko
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270213-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:🚴 Long ride with race blocks (100 min)
+SUMMARY:Long ride with race blocks (100 min)
 DESCRIPTION:Week 21 · Threshold build\nBike · 100 min · Z2 + race power\
  n\nWorkout:\n• 100 min total\n• Steady portions at 85–90 rpm\n• In
  clude 2 × 20 min @ 158–168 W\n• Rest steady Z2\n\nNotes:\nRace-power 
@@ -2174,28 +2174,28 @@ DESCRIPTION:Week 21 · Threshold build\nBike · 100 min · Z2 + race power\
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270214-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:🏃 Easy long run (60 min)
+SUMMARY:Easy long run (60 min)
 DESCRIPTION:Week 21 · Threshold build\nRun · 60 min · Z2 · cap HR 150\n
  \nWorkout:\n• 60 min easy\, HR 150 or lower\n\nNotes:\nRecovery from the
   10 km. Easy only.\n\nWeek focus: 20 min blocks
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270216-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-SUMMARY:🚴 Bike threshold (70 min)
+SUMMARY:Bike threshold (70 min)
 DESCRIPTION:Week 22 · Threshold build\nBike · 70 min · 88–97% FTP\n\nW
  orkout:\n• 15 min progressive warm-up\n• 4 × 12 min @ 175–185 W · 
  r 4 min\n• 10 min cool-down\n\nNotes:\nThis is the highest-leverage sess
@@ -2205,28 +2205,28 @@ DESCRIPTION:Week 22 · Threshold build\nBike · 70 min · 88–97% FTP\n\nW
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270217-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:🏃 Easy run (40 min)
+SUMMARY:Easy run (40 min)
 DESCRIPTION:Week 22 · Threshold build\nRun · 40 min · Z2\n\nWorkout:\n
  • 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nStrictl
  y recovery between the two hard days.\n\nWeek focus: Brick week
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270218-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-SUMMARY:🏊 Swim threshold (60 min)
+SUMMARY:Swim threshold (60 min)
 DESCRIPTION:Week 22 · Threshold build\nSwim · 60 min · CSS pace\n\nWorko
  ut:\n• 400 m warm-up\n• 6 × 50 m build\n• 3 × 500 m @ 1:52 · r30
  ″\n• 200 m easy\n\nNotes:\nThe set lengths climb from 100s toward cont
@@ -2236,14 +2236,14 @@ DESCRIPTION:Week 22 · Threshold build\nSwim · 60 min · CSS pace\n\nWorko
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270220-brick-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:🔁 Brick — bike into run (100 min)
+SUMMARY:Brick — bike into run (100 min)
 DESCRIPTION:Week 22 · Threshold build\nBrick · 100 min · Race effort\n\n
  Workout:\n• 70 min bike: 20 min easy\, then 2 × 20 min @ 160–170 W\n
  • T2 as fast as you can manage\n• 20 min run @ 5:15–5:25/km\n\nNotes
@@ -2253,14 +2253,14 @@ DESCRIPTION:Week 22 · Threshold build\nBrick · 100 min · Race effort\n\n
 CATEGORIES:Brick,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270221-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:🏃 Run threshold (60 min)
+SUMMARY:Run threshold (60 min)
 DESCRIPTION:Week 22 · Threshold build\nRun · 60 min · 10 km pace\n\nWork
  out:\n• 15 min warm-up\n• 6 × 1000 m @ 10 km pace · r 2:00\n• 10 m
  in cool-down\n\nNotes:\nYour run fitness is already your strongest asset. 
@@ -2269,14 +2269,14 @@ DESCRIPTION:Week 22 · Threshold build\nRun · 60 min · 10 km pace\n\nWork
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270223-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
-SUMMARY:🚴 Bike threshold (80 min)
+SUMMARY:Bike threshold (80 min)
 DESCRIPTION:Week 23 · Threshold build\nBike · 80 min · 88–97% FTP\n\nW
  orkout:\n• 15 min progressive warm-up\n• 2 × 25 min @ 172–182 W · 
  r 6 min\n• 10 min cool-down\n\nNotes:\nThis is the highest-leverage sess
@@ -2286,28 +2286,28 @@ DESCRIPTION:Week 23 · Threshold build\nBike · 80 min · 88–97% FTP\n\nW
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270224-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:🏃 Easy run (40 min)
+SUMMARY:Easy run (40 min)
 DESCRIPTION:Week 23 · Threshold build\nRun · 40 min · Z2\n\nWorkout:\n
  • 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nStrictl
  y recovery between the two hard days.\n\nWeek focus: Build peak
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270225-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-SUMMARY:🏊 Swim threshold (60 min)
+SUMMARY:Swim threshold (60 min)
 DESCRIPTION:Week 23 · Threshold build\nSwim · 60 min · CSS pace\n\nWorko
  ut:\n• 400 m warm-up\n• 6 × 50 m build\n• 1200 m continuous @ 1:53\
  , then 4 × 50 m fast\n• 200 m easy\n\nNotes:\nThe set lengths climb fro
@@ -2317,14 +2317,14 @@ DESCRIPTION:Week 23 · Threshold build\nSwim · 60 min · CSS pace\n\nWorko
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270227-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:🚴 Long ride with race blocks (110 min)
+SUMMARY:Long ride with race blocks (110 min)
 DESCRIPTION:Week 23 · Threshold build\nBike · 110 min · Z2 + race power\
  n\nWorkout:\n• 110 min total\n• Steady portions at 85–90 rpm\n• In
  clude 2 × 20 min @ 158–168 W\n• Rest steady Z2\n\nNotes:\nRace-power 
@@ -2335,14 +2335,14 @@ DESCRIPTION:Week 23 · Threshold build\nBike · 110 min · Z2 + race power\
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270228-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:🏃 Long run (85 min)
+SUMMARY:Long run (85 min)
 DESCRIPTION:Week 23 · Threshold build\nRun · 85 min · Z2\n\nWorkout:\n
  • 85 min easy\n• Final 15 min at steady effort\n\nNotes:\nKeep the lon
  g run genuinely easy — the hard running is on Sunday of alternate weeks.
@@ -2350,14 +2350,14 @@ DESCRIPTION:Week 23 · Threshold build\nRun · 85 min · Z2\n\nWorkout:\n
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270302-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-SUMMARY:🚴 Bike threshold (42 min)
+SUMMARY:Bike threshold (42 min)
 DESCRIPTION:Week 24 · Threshold build\nBike · 42 min · 88–97% FTP\n\nW
  orkout:\n• 15 min progressive warm-up\n• 3 × 10 min @ 170–180 W · 
  r 5 min\n• 10 min cool-down\n\nNotes:\nThis is the highest-leverage sess
@@ -2368,14 +2368,14 @@ DESCRIPTION:Week 24 · Threshold build\nBike · 42 min · 88–97% FTP\n\nW
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270303-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:🏃 Easy run (28 min)
+SUMMARY:Easy run (28 min)
 DESCRIPTION:Week 24 · Threshold build\nRun · 28 min · Z2\n\nWorkout:\n
  • 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nStrictl
  y recovery between the two hard days.\n\nWeek focus: Recovery week — vol
@@ -2383,14 +2383,14 @@ DESCRIPTION:Week 24 · Threshold build\nRun · 28 min · Z2\n\nWorkout:\n
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270304-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:🏊 Swim threshold (35 min)
+SUMMARY:Swim threshold (35 min)
 DESCRIPTION:Week 24 · Threshold build\nSwim · 35 min · CSS pace\n\nWorko
  ut:\n• 400 m warm-up\n• 6 × 50 m build\n• 8 × 100 m @ 1:48 · r15
  ″\n• 200 m easy\n\nNotes:\nThe set lengths climb from 100s toward cont
@@ -2400,14 +2400,14 @@ DESCRIPTION:Week 24 · Threshold build\nSwim · 35 min · CSS pace\n\nWorko
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270306-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-SUMMARY:🚴 Long ride with race blocks (56 min)
+SUMMARY:Long ride with race blocks (56 min)
 DESCRIPTION:Week 24 · Threshold build\nBike · 56 min · Z2 + race power\n
  \nWorkout:\n• 56 min total\n• Steady portions at 85–90 rpm\n• Incl
  ude 2 × 20 min @ 158–168 W\n• Rest steady Z2\n\nNotes:\nRace-power bl
@@ -2418,14 +2418,14 @@ DESCRIPTION:Week 24 · Threshold build\nBike · 56 min · Z2 + race power\n
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270307-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:🏃 Run threshold (42 min)
+SUMMARY:Run threshold (42 min)
 DESCRIPTION:Week 24 · Threshold build\nRun · 42 min · 10 km pace\n\nWork
  out:\n• 15 min warm-up\n• 7 × 1000 m @ 10 km pace · r 2:00\n• 10 m
  in cool-down\n\nNotes:\nYour run fitness is already your strongest asset. 
@@ -2434,14 +2434,14 @@ DESCRIPTION:Week 24 · Threshold build\nRun · 42 min · 10 km pace\n\nWork
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270309-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:🚴 FTP test (60 min)
+SUMMARY:FTP test (60 min)
 DESCRIPTION:Week 25 · Race specific (FTP test)\nBike · 60 min · Max sust
  ainable effort\n\nWorkout:\n• Go/no-go: test only if the 7-day HRV avera
  ge is 80 or above and you slept 7.5 h or more the night before. Otherwise 
@@ -2458,14 +2458,14 @@ DESCRIPTION:Week 25 · Race specific (FTP test)\nBike · 60 min · Max sust
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270310-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-SUMMARY:🏃 Easy run (40 min)
+SUMMARY:Easy run (40 min)
 DESCRIPTION:Week 25 · Race specific (FTP test)\nRun · 40 min · Z2\n\nWor
  kout:\n• 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\n
  Protect this as an easy day — there are two hard sessions either side of
@@ -2473,14 +2473,14 @@ DESCRIPTION:Week 25 · Race specific (FTP test)\nRun · 40 min · Z2\n\nWor
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270311-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-SUMMARY:🏊 Swim — race specific (55 min)
+SUMMARY:Swim — race specific (55 min)
 DESCRIPTION:Week 25 · Race specific (FTP test)\nSwim · 55 min · Race pac
  e\n\nWorkout:\n• 400 m warm-up\n• 6 × 50 m build\n• 1500 m continuo
  us\, steady — time it\n• 200 m easy\n\nNotes:\nContinuous 1500 is now 
@@ -2489,14 +2489,14 @@ DESCRIPTION:Week 25 · Race specific (FTP test)\nSwim · 55 min · Race pac
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270313-brick-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:🔁 Brick — race simulation (95 min)
+SUMMARY:Brick — race simulation (95 min)
 DESCRIPTION:Week 25 · Race specific (FTP test)\nBrick · 95 min · Race ef
  fort\n\nWorkout:\n• 70 min bike: 15 min easy then race power 160–170 W
  \n• T2 rehearsed properly\n• 20 min run @ 4:55–5:10/km\n\nNotes:\nTh
@@ -2505,14 +2505,14 @@ DESCRIPTION:Week 25 · Race specific (FTP test)\nBrick · 95 min · Race ef
 CATEGORIES:Brick,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270314-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:🏃 Long run or race pace (75 min)
+SUMMARY:Long run or race pace (75 min)
 DESCRIPTION:Week 25 · Race specific (FTP test)\nRun · 75 min · Z2 / race
   pace\n\nWorkout:\n• Easy long run\n• Final 20 min at 5:10/km\n\nNotes
  :\nRace-pace running on already-tired legs. This is the specific adaptatio
@@ -2521,14 +2521,14 @@ DESCRIPTION:Week 25 · Race specific (FTP test)\nRun · 75 min · Z2 / race
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270316-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
-SUMMARY:🚴 Bike — race specific (70 min)
+SUMMARY:Bike — race specific (70 min)
 DESCRIPTION:Week 26 · Race specific\nBike · 70 min · Race power / VO2\n\
  nWorkout:\n• 15 min warm-up\n• 3 × 12 min @ 175–185 W · r 4 min\n
  • 10 min cool-down\n\nNotes:\nAlternating VO2 work and sustained race po
@@ -2537,14 +2537,14 @@ DESCRIPTION:Week 26 · Race specific\nBike · 70 min · Race power / VO2\n\
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270317-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-SUMMARY:🏃 Easy run (40 min)
+SUMMARY:Easy run (40 min)
 DESCRIPTION:Week 26 · Race specific\nRun · 40 min · Z2\n\nWorkout:\n• 
  40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nProtect thi
  s as an easy day — there are two hard sessions either side of it.\n\nWee
@@ -2552,14 +2552,14 @@ DESCRIPTION:Week 26 · Race specific\nRun · 40 min · Z2\n\nWorkout:\n•
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270318-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-SUMMARY:🏊 Swim — race specific (55 min)
+SUMMARY:Swim — race specific (55 min)
 DESCRIPTION:Week 26 · Race specific\nSwim · 55 min · Race pace\n\nWorkou
  t:\n• 400 m warm-up\n• 6 × 50 m build\n• 3 × 500 m @ race pace · 
  r30″\n• 200 m easy\n\nNotes:\nContinuous 1500 is now the benchmark. Ge
@@ -2568,14 +2568,14 @@ DESCRIPTION:Week 26 · Race specific\nSwim · 55 min · Race pace\n\nWorkou
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270320-brick-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:🔁 Brick — race simulation (100 min)
+SUMMARY:Brick — race simulation (100 min)
 DESCRIPTION:Week 26 · Race specific\nBrick · 100 min · Race effort\n\nWo
  rkout:\n• 75 min bike: 15 min easy then race power 160–170 W\n• T2 r
  ehearsed properly\n• 25 min run @ 4:55–5:10/km\n\nNotes:\nThe most rac
@@ -2584,14 +2584,14 @@ DESCRIPTION:Week 26 · Race specific\nBrick · 100 min · Race effort\n\nWo
 CATEGORIES:Brick,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270321-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:🏃 Long run or race pace (70 min)
+SUMMARY:Long run or race pace (70 min)
 DESCRIPTION:Week 26 · Race specific\nRun · 70 min · Z2 / race pace\n\nWo
  rkout:\n• 15 min warm-up\n• 5 × 1200 m @ 4:50/km · r 2:00\n• 10 mi
  n cool-down\n\nNotes:\nRace-pace running on already-tired legs. This is th
@@ -2600,14 +2600,14 @@ DESCRIPTION:Week 26 · Race specific\nRun · 70 min · Z2 / race pace\n\nWo
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270323-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
-SUMMARY:🚴 Bike — race specific (70 min)
+SUMMARY:Bike — race specific (70 min)
 DESCRIPTION:Week 27 · Race specific\nBike · 70 min · Race power / VO2\n\
  nWorkout:\n• 15 min warm-up\n• 6 × 4 min @ 205–215 W · r 3 min\n
  • 10 min cool-down\n\nNotes:\nAlternating VO2 work and sustained race po
@@ -2616,14 +2616,14 @@ DESCRIPTION:Week 27 · Race specific\nBike · 70 min · Race power / VO2\n\
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270324-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:🏃 Easy run (40 min)
+SUMMARY:Easy run (40 min)
 DESCRIPTION:Week 27 · Race specific\nRun · 40 min · Z2\n\nWorkout:\n• 
  40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nProtect thi
  s as an easy day — there are two hard sessions either side of it.\n\nWee
@@ -2631,14 +2631,14 @@ DESCRIPTION:Week 27 · Race specific\nRun · 40 min · Z2\n\nWorkout:\n•
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270325-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-SUMMARY:🏊 Swim — race specific (60 min)
+SUMMARY:Swim — race specific (60 min)
 DESCRIPTION:Week 27 · Race specific\nSwim · 60 min · Race pace\n\nWorkou
  t:\n• 400 m warm-up\n• 6 × 50 m build\n• 1500 m continuous\, negati
  ve split\n• 200 m easy\n\nNotes:\nOnce the water is warm enough\, move t
@@ -2648,14 +2648,14 @@ DESCRIPTION:Week 27 · Race specific\nSwim · 60 min · Race pace\n\nWorkou
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270327-brick-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:🔁 Brick — race simulation (105 min)
+SUMMARY:Brick — race simulation (105 min)
 DESCRIPTION:Week 27 · Race specific\nBrick · 105 min · Race effort\n\nWo
  rkout:\n• 75 min bike: 15 min easy then race power 160–170 W\n• T2 r
  ehearsed properly\n• 25 min run @ 4:55–5:10/km\n\nNotes:\nThe most rac
@@ -2664,14 +2664,14 @@ DESCRIPTION:Week 27 · Race specific\nBrick · 105 min · Race effort\n\nWo
 CATEGORIES:Brick,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270328-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:🏃 Long run or race pace (80 min)
+SUMMARY:Long run or race pace (80 min)
 DESCRIPTION:Week 27 · Race specific\nRun · 80 min · Z2 / race pace\n\nWo
  rkout:\n• Easy long run\n• Final 20 min at 5:10/km\n\nNotes:\nRace-pac
  e running on already-tired legs. This is the specific adaptation that make
@@ -2680,14 +2680,14 @@ DESCRIPTION:Week 27 · Race specific\nRun · 80 min · Z2 / race pace\n\nWo
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270330-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
-SUMMARY:🚴 Bike — race specific (41 min)
+SUMMARY:Bike — race specific (41 min)
 DESCRIPTION:Week 28 · Race specific\nBike · 41 min · Race power / VO2\n\
  nWorkout:\n• 15 min warm-up\n• 3 × 8 min @ 175–185 W · r 4 min\n
  • 10 min cool-down\n\nNotes:\nAlternating VO2 work and sustained race po
@@ -2697,14 +2697,14 @@ DESCRIPTION:Week 28 · Race specific\nBike · 41 min · Race power / VO2\n\
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270331-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:🏃 Easy run (30 min)
+SUMMARY:Easy run (30 min)
 DESCRIPTION:Week 28 · Race specific\nRun · 30 min · Z2\n\nWorkout:\n• 
  40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nProtect thi
  s as an easy day — there are two hard sessions either side of it.\n\nWee
@@ -2712,14 +2712,14 @@ DESCRIPTION:Week 28 · Race specific\nRun · 30 min · Z2\n\nWorkout:\n•
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270401-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
-SUMMARY:🏊 Swim — race specific (34 min)
+SUMMARY:Swim — race specific (34 min)
 DESCRIPTION:Week 28 · Race specific\nSwim · 34 min · Race pace\n\nWorkou
  t:\n• 400 m warm-up\n• 6 × 50 m build\n• 10 × 100 m @ 1:45 · r15
  ″\n• 200 m easy\n\nNotes:\nOnce the water is warm enough\, move this s
@@ -2729,14 +2729,14 @@ DESCRIPTION:Week 28 · Race specific\nSwim · 34 min · Race pace\n\nWorkou
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270403-brick-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:🔁 Brick — race simulation (56 min)
+SUMMARY:Brick — race simulation (56 min)
 DESCRIPTION:Week 28 · Race specific\nBrick · 56 min · Race effort\n\nWor
  kout:\n• 41 min bike: 15 min easy then race power 160–170 W\n• T2 re
  hearsed properly\n• 11 min run @ 4:55–5:10/km\n\nNotes:\nThe most race
@@ -2745,14 +2745,14 @@ DESCRIPTION:Week 28 · Race specific\nBrick · 56 min · Race effort\n\nWor
 CATEGORIES:Brick,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270404-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:🏃 Long run or race pace (41 min)
+SUMMARY:Long run or race pace (41 min)
 DESCRIPTION:Week 28 · Race specific\nRun · 41 min · Z2 / race pace\n\nWo
  rkout:\n• 15 min warm-up\n• 5 × 1200 m @ 4:50/km · r 2:00\n• 10 mi
  n cool-down\n\nNotes:\nRace-pace running on already-tired legs. This is th
@@ -2761,14 +2761,14 @@ DESCRIPTION:Week 28 · Race specific\nRun · 41 min · Z2 / race pace\n\nWo
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270406-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
-SUMMARY:🚴 Bike — race specific (75 min)
+SUMMARY:Bike — race specific (75 min)
 DESCRIPTION:Week 29 · Race specific\nBike · 75 min · Race power / VO2\n\
  nWorkout:\n• 15 min warm-up\n• 2 × 20 min @ 178–188 W · r 5 min\n
  • 10 min cool-down\n\nNotes:\nAlternating VO2 work and sustained race po
@@ -2777,14 +2777,14 @@ DESCRIPTION:Week 29 · Race specific\nBike · 75 min · Race power / VO2\n\
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270407-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-SUMMARY:🏃 Easy run (40 min)
+SUMMARY:Easy run (40 min)
 DESCRIPTION:Week 29 · Race specific\nRun · 40 min · Z2\n\nWorkout:\n• 
  40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nProtect thi
  s as an easy day — there are two hard sessions either side of it.\n\nWee
@@ -2792,14 +2792,14 @@ DESCRIPTION:Week 29 · Race specific\nRun · 40 min · Z2\n\nWorkout:\n•
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270408-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
-SUMMARY:🏊 Swim — race specific (60 min)
+SUMMARY:Swim — race specific (60 min)
 DESCRIPTION:Week 29 · Race specific\nSwim · 60 min · Race pace\n\nWorkou
  t:\n• 400 m warm-up\n• 6 × 50 m build\n• 1500 m continuous at race 
  pace — time it\, compare with week 25\n• 200 m easy\n\nNotes:\nOnce th
@@ -2809,14 +2809,14 @@ DESCRIPTION:Week 29 · Race specific\nSwim · 60 min · Race pace\n\nWorkou
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270410-brick-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:🔁 Brick — race simulation (110 min)
+SUMMARY:Brick — race simulation (110 min)
 DESCRIPTION:Week 29 · Race specific\nBrick · 110 min · Race effort\n\nWo
  rkout:\n• 80 min bike: 15 min easy then race power 160–170 W\n• T2 r
  ehearsed properly\n• 30 min run @ 4:55–5:10/km\n\nNotes:\nThe most rac
@@ -2825,14 +2825,14 @@ DESCRIPTION:Week 29 · Race specific\nBrick · 110 min · Race effort\n\nWo
 CATEGORIES:Brick,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270411-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:🏃 Long run or race pace (80 min)
+SUMMARY:Long run or race pace (80 min)
 DESCRIPTION:Week 29 · Race specific\nRun · 80 min · Z2 / race pace\n\nWo
  rkout:\n• Easy long run\n• Final 20 min at 5:10/km\n\nNotes:\nRace-pac
  e running on already-tired legs. This is the specific adaptation that make
@@ -2841,14 +2841,14 @@ DESCRIPTION:Week 29 · Race specific\nRun · 80 min · Z2 / race pace\n\nWo
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270413-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
-SUMMARY:🚴 Bike — race specific (70 min)
+SUMMARY:Bike — race specific (70 min)
 DESCRIPTION:Week 30 · Race specific\nBike · 70 min · Race power / VO2\n\
  nWorkout:\n• 15 min warm-up\n• 4 × 6 min @ 200–210 W · r 3 min\n
  • 10 min cool-down\n\nNotes:\nAlternating VO2 work and sustained race po
@@ -2857,14 +2857,14 @@ DESCRIPTION:Week 30 · Race specific\nBike · 70 min · Race power / VO2\n\
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270414-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-SUMMARY:🏃 Easy run (40 min)
+SUMMARY:Easy run (40 min)
 DESCRIPTION:Week 30 · Race specific\nRun · 40 min · Z2\n\nWorkout:\n• 
  40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nProtect thi
  s as an easy day — there are two hard sessions either side of it.\n\nWee
@@ -2872,14 +2872,14 @@ DESCRIPTION:Week 30 · Race specific\nRun · 40 min · Z2\n\nWorkout:\n•
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270415-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-SUMMARY:🏊 Swim — race specific (55 min)
+SUMMARY:Swim — race specific (55 min)
 DESCRIPTION:Week 30 · Race specific\nSwim · 55 min · Race pace\n\nWorkou
  t:\n• 400 m warm-up\n• 6 × 50 m build\n• 6 × 200 m @ race pace · 
  r20″\n• 200 m easy\n\nNotes:\nOnce the water is warm enough\, move thi
@@ -2888,14 +2888,14 @@ DESCRIPTION:Week 30 · Race specific\nSwim · 55 min · Race pace\n\nWorkou
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270417-brick-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:🔁 Brick — race simulation (90 min)
+SUMMARY:Brick — race simulation (90 min)
 DESCRIPTION:Week 30 · Race specific\nBrick · 90 min · Race effort\n\nWor
  kout:\n• 65 min bike: 15 min easy then race power 160–170 W\n• T2 re
  hearsed properly\n• 20 min run @ 4:55–5:10/km\n\nNotes:\nThe most race
@@ -2904,14 +2904,14 @@ DESCRIPTION:Week 30 · Race specific\nBrick · 90 min · Race effort\n\nWor
 CATEGORIES:Brick,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270418-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:🏃 Long run or race pace (70 min)
+SUMMARY:Long run or race pace (70 min)
 DESCRIPTION:Week 30 · Race specific\nRun · 70 min · Z2 / race pace\n\nWo
  rkout:\n• 15 min warm-up\n• 5 × 1200 m @ 4:50/km · r 2:00\n• 10 mi
  n cool-down\n\nNotes:\nRace-pace running on already-tired legs. This is th
@@ -2920,14 +2920,14 @@ DESCRIPTION:Week 30 · Race specific\nRun · 70 min · Z2 / race pace\n\nWo
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270420-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
-SUMMARY:🚴 Short race-power blocks (45 min)
+SUMMARY:Short race-power blocks (45 min)
 DESCRIPTION:Week 31 · Taper\nBike · 45 min · Race power\n\nWorkout:\n•
   15 min warm-up\n• 3 × 8 min @ 165–175 W · r 4 min\n• 10 min cool-
  down\n\nNotes:\nEnough to keep the feel of race power\, far too little to 
@@ -2935,28 +2935,28 @@ DESCRIPTION:Week 31 · Taper\nBike · 45 min · Race power\n\nWorkout:\n•
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270421-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
-SUMMARY:🏃 Easy run (30 min)
+SUMMARY:Easy run (30 min)
 DESCRIPTION:Week 31 · Taper\nRun · 30 min · Z2\n\nWorkout:\n• 30 min e
  asy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nShort and easy.\n\n
  Week focus: Volume down 40%\, intensity kept
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270422-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
-SUMMARY:🏊 Race-pace touch (35 min)
+SUMMARY:Race-pace touch (35 min)
 DESCRIPTION:Week 31 · Taper\nSwim · 35 min · Race pace\n\nWorkout:\n• 
  300 m warm-up\n• 6 × 100 m @ race pace · r20″\n• 4 × 50 m fast\n
  • 200 m easy\n\nNotes:\nSharp\, short\, finished feeling good.\n\nWeek f
@@ -2964,14 +2964,14 @@ DESCRIPTION:Week 31 · Taper\nSwim · 35 min · Race pace\n\nWorkout:\n•
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270424-brick-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:🔁 Short brick (60 min)
+SUMMARY:Short brick (60 min)
 DESCRIPTION:Week 31 · Taper\nBrick · 60 min · Race effort\n\nWorkout:\n
  • 45 min bike: 15 min easy\, 20 min @ race power\, 10 min easy\n• T2\n
  • 15 min run @ race pace\n\nNotes:\nFinal full rehearsal. Everything you
@@ -2980,28 +2980,28 @@ DESCRIPTION:Week 31 · Taper\nBrick · 60 min · Race effort\n\nWorkout:\n
 CATEGORIES:Brick,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270425-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
-SUMMARY:🏃 Easy run (50 min)
+SUMMARY:Easy run (50 min)
 DESCRIPTION:Week 31 · Taper\nRun · 50 min · Z2\n\nWorkout:\n• 50 min e
  asy\n\nNotes:\nLast longer run. Purely aerobic.\n\nWeek focus: Volume down
   40%\, intensity kept
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270427-bike-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
-SUMMARY:🚴 Openers (30 min)
+SUMMARY:Openers (30 min)
 DESCRIPTION:Week 32 · Taper (Olympic distance · 2 May)\nBike · 30 min ·
   Short and sharp\n\nWorkout:\n• 15 min easy\n• 3 × 3 min @ race power
   · r 3 min\n• 10 min easy\n\nNotes:\nWakes the legs up without touching
@@ -3009,28 +3009,28 @@ DESCRIPTION:Week 32 · Taper (Olympic distance · 2 May)\nBike · 30 min ·
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270428-run-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
-SUMMARY:🏃 Easy run + strides (25 min)
+SUMMARY:Easy run + strides (25 min)
 DESCRIPTION:Week 32 · Taper (Olympic distance · 2 May)\nRun · 25 min · 
  Z2\n\nWorkout:\n• 20 min easy\n• 4 × 20″ strides @ 178–182 spm\n\
  nNotes:\nLast run before the race.\n\nWeek focus: Race week
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270429-swim-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
-SUMMARY:🏊 Feel for the water (25 min)
+SUMMARY:Feel for the water (25 min)
 DESCRIPTION:Week 32 · Taper (Olympic distance · 2 May)\nSwim · 25 min ·
   Easy\n\nWorkout:\n• 200 m easy\n• 6 × 50 m building to race pace\n
  • 100 m easy\n\nNotes:\nShort. This is about touch\, not fitness.\n\nWee
@@ -3038,14 +3038,14 @@ DESCRIPTION:Week 32 · Taper (Olympic distance · 2 May)\nSwim · 25 min ·
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270501-brick-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:🔁 Activation (30 min)
+SUMMARY:Activation (30 min)
 DESCRIPTION:Week 32 · Taper (Olympic distance · 2 May)\nBrick · 30 min 
  · Very light\n\nWorkout:\n• 15 min easy bike with 3 × 1 min at race po
  wer\n• 10 min easy jog with 3 strides\n\nNotes:\nTen minutes of this bea
@@ -3053,14 +3053,14 @@ DESCRIPTION:Week 32 · Taper (Olympic distance · 2 May)\nBrick · 30 min
 CATEGORIES:Brick,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20270502-race-1@augustincaby.github.io
-DTSTAMP:20261210T091349Z
+DTSTAMP:20261210T092110Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-SUMMARY:🏁 Olympic distance triathlon (180 min)
+SUMMARY:Olympic distance triathlon (180 min)
 DESCRIPTION:Week 32 · Taper (Olympic distance · 2 May)\nRace · 180 min 
  · Race\n\nWorkout:\n• Swim 1.5 km — target 28:00 @ 1:52/100m\n• T1 
  — 3:00\n• Bike 40 km — target 1:20:00 @ 165–178 W\, HR 155–170 (
@@ -3074,6 +3074,6 @@ DESCRIPTION:Week 32 · Taper (Olympic distance · 2 May)\nRace · 180 min
 CATEGORIES:Race,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 END:VCALENDAR
