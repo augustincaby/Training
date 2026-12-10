@@ -1,0 +1,3079 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//augustincaby//Olympic Tri 2027 Plan//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Olympic Tri 2027 — Training Plan
+X-WR-CALNAME:Olympic Tri 2027 — Training Plan
+X-WR-CALDESC:32-week Olympic triathlon and sub-40 10 km training plan (Sep 
+ 2026 – May 2027). Sessions only (no strength slots or rest days).
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tri2027-20260922-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:🚴 Easy spin (40 min)
+DESCRIPTION:Week 1 · Reset (Sprint tri · 27 Sep)\nBike · 40 min · Z2 ·
+  110–130 W\n\nWorkout:\n• 40 min continuous\, conversational\n\nNotes:
+ \nFlush the legs out. If it feels like work\, it's too hard.\n\nWeek focus
+ : Recovery\, then a sprint for fun on Sunday
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20260923-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:🏃 Easy run (30 min)
+DESCRIPTION:Week 1 · Reset (Sprint tri · 27 Sep)\nRun · 30 min · Z2 · 
+ 6:00–6:20/km\n\nWorkout:\n• 30 min easy\n\nNotes:\nKeep it genuinely s
+ low.\n\nWeek focus: Recovery\, then a sprint for fun on Sunday
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20260924-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:🏊 Technique swim (35 min)
+DESCRIPTION:Week 1 · Reset (Sprint tri · 27 Sep)\nSwim · 35 min · Aerob
+ ic\n\nWorkout:\n• 300 m warm-up\n• 6 × 50 m drill (25 drill / 25 swim
+ )\n• 200 m easy\n\nNotes:\nFirst quality swim of the season. Feel and ca
+ tch\, not speed.\n\nWeek focus: Recovery\, then a sprint for fun on Sunday
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20260926-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:🏃 Shakeout (25 min)
+DESCRIPTION:Week 1 · Reset (Sprint tri · 27 Sep)\nRun · 25 min · Z1–Z
+ 2 + strides\n\nWorkout:\n• 20 min very easy\n• 4 × 20″ strides @ 17
+ 8–182 spm\n\nNotes:\nShort and genuinely easy — you race tomorrow\, ev
+ en if it's for fun.\n\nWeek focus: Recovery\, then a sprint for fun on Sun
+ day
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20260927-race-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:🏁 Sprint triathlon with your cousin (90 min)
+DESCRIPTION:Week 1 · Reset (Sprint tri · 27 Sep)\nRace · 90 min · Fun 
+ — deliberately not raced\n\nWorkout:\n• Swim\, bike and run at a comfo
+ rtable\, social effort\n• No pacing targets\, no power targets\, no spli
+ ts to hit\n\nNotes:\nThe whole point is that this one isn't a race. Keep t
+ he bike well below the power you held on 20 September and the run conversa
+ tional — treated that way it's just a pleasant long aerobic day and cost
+ s you nothing. Treated as a race six days after the real one\, it would pu
+ t a genuine dent in the following fortnight.\n\nWeek focus: Recovery\, the
+ n a sprint for fun on Sunday
+CATEGORIES:Race,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20260929-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:🚴 Easy spin (60 min)
+DESCRIPTION:Week 2 · Reset (5 km · 4 Oct)\nBike · 60 min · Z2 · 110–
+ 130 W\n\nWorkout:\n• 60 min continuous\, conversational\n\nNotes:\nLonge
+ r than usual on purpose: this carries the aerobic ride that would normally
+  sit on Sunday\, since you're away from your bikes this weekend. Same rule
+  as ever — if it feels like work\, it's too hard.\n\nWeek focus: 5 km sh
+ arpener on Sunday · no bike this weekend
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20260930-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:🏃 Easy run (35 min)
+DESCRIPTION:Week 2 · Reset (5 km · 4 Oct)\nRun · 35 min · Z2 · 6:00–
+ 6:20/km\n\nWorkout:\n• 35 min easy\n\nNotes:\nKeep it genuinely slow.\n\
+ nWeek focus: 5 km sharpener on Sunday · no bike this weekend
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261001-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:🏊 Technique swim (45 min)
+DESCRIPTION:Week 2 · Reset (5 km · 4 Oct)\nSwim · 45 min · Aerobic\n\nW
+ orkout:\n• 300 m warm-up\n• 6 × 50 m drill (25 drill / 25 swim)\n• 
+ 6 × 100 m @ 1:55 · r20″\n• 200 m easy\n\nNotes:\nFirst quality swim 
+ of the season. Feel and catch\, not speed.\n\nWeek focus: 5 km sharpener o
+ n Sunday · no bike this weekend
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261003-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:🏃 Shakeout (25 min)
+DESCRIPTION:Week 2 · Reset (5 km · 4 Oct)\nRun · 25 min · Z1–Z2 + str
+ ides\n\nWorkout:\n• 20 min very easy\n• 4 × 20″ strides @ 178–182
+  spm\n\nNotes:\nShort and genuinely easy — you race tomorrow. Leave the 
+ legs fresh.\n\nWeek focus: 5 km sharpener on Sunday · no bike this weeken
+ d
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261004-race-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:🏁 5 km race (45 min)
+DESCRIPTION:Week 2 · Reset (5 km · 4 Oct)\nRace · 45 min · Hard — sha
+ rpener\n\nWorkout:\n• 15 min warm-up with 4 strides\n• 5 km hard\n• 
+ 10 min easy jog down\n\nNotes:\nRun it honestly but don't build a week aro
+ und it. This is a calibration effort — the time it gives us sets the pac
+ es for the whole 10 km block. You raced a sprint a week earlier\, so if th
+ e legs feel flat\, treat the time as a floor rather than a true reading.\n
+ \nWeek focus: 5 km sharpener on Sunday · no bike this weekend
+CATEGORIES:Race,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261005-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:🏃 Long run (70 min)
+DESCRIPTION:Week 3 · 10 km block\nRun · 70 min · Z2\n\nWorkout:\n• 70 
+ min easy\n• 6 × 20″ strides at the end\, aiming 178–182 spm\n\nNote
+ s:\nMoved from Sunday — you're away this weekend\, so the aerobic backbo
+ ne of the week comes first instead of last.\n\nWeek focus: Packed into the
+  week — long run Monday\, long ride Friday\, free weekend
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261006-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:🏃 Threshold intervals (60 min)
+DESCRIPTION:Week 3 · 10 km block\nRun · 60 min · 10 km pace − 5″/km\
+ n\nWorkout:\n• 15 min warm-up\n• 5 × 800 m @ 10 km pace − 5″ · r
+  2:00 jog\n• 10 min cool-down\n\nNotes:\nFirst hard session of the block
+ . Err on the controlled side — you should finish thinking you could have
+  done one more.\n\nWeek focus: Packed into the week — long run Monday\, 
+ long ride Friday\, free weekend
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261007-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:🚴 Easy spin (50 min)
+DESCRIPTION:Week 3 · 10 km block\nBike · 50 min · Z2 · 115–135 W\n\nW
+ orkout:\n• 50 min steady\n\nNotes:\nMaintenance only. The bike is not be
+ ing developed in this block — it's being kept alive.\n\nWeek focus: Pack
+ ed into the week — long run Monday\, long ride Friday\, free weekend
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261008-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:🏊 Quality swim (45 min)
+DESCRIPTION:Week 3 · 10 km block\nSwim · 45 min · Aerobic / threshold\n\
+ nWorkout:\n• 400 m warm-up\n• 8 × 100 m @ 1:50 · r15″\n• 4 × 50
+  m fast\n• 200 m easy\n\nNotes:\nYour one protected swim. Volume stays m
+ odest so it never eats into the running.\n\nWeek focus: Packed into the we
+ ek — long run Monday\, long ride Friday\, free weekend
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261009-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:🚴 Aerobic ride (75 min)
+DESCRIPTION:Week 3 · 10 km block\nBike · 75 min · Z2 · 120–145 W\n\nW
+ orkout:\n• 75 min steady\n\nNotes:\nMoved from Saturday for the same rea
+ son. Still meant to be easy relative to Tuesday's threshold session — do
+ n't let it creep up just because it's now a weekday session.\n\nWeek focus
+ : Packed into the week — long run Monday\, long ride Friday\, free weeke
+ nd
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261013-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:🏃 Threshold intervals (62 min)
+DESCRIPTION:Week 4 · 10 km block\nRun · 62 min · 10 km pace\n\nWorkout:\
+ n• 15 min warm-up\n• 4 × 1200 m @ 10 km pace · r 2:30 jog\n• 10 mi
+ n cool-down\n\nNotes:\nLonger reps\, same pace. The rep length is the prog
+ ression\, not the speed.\n\nWeek focus: Rep length builds
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261014-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:🚴 Easy spin (50 min)
+DESCRIPTION:Week 4 · 10 km block\nBike · 50 min · Z2 · 115–135 W\n\nW
+ orkout:\n• 50 min steady\n\nNotes:\nMaintenance only. The bike is not be
+ ing developed in this block — it's being kept alive.\n\nWeek focus: Rep 
+ length builds
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261015-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:🏊 Quality swim (45 min)
+DESCRIPTION:Week 4 · 10 km block\nSwim · 45 min · Aerobic / threshold\n\
+ nWorkout:\n• 400 m warm-up\n• 10 × 100 m @ 1:50 · r15″\n• 4 × 5
+ 0 m fast\n• 200 m easy\n\nNotes:\nYour one protected swim. Volume stays 
+ modest so it never eats into the running.\n\nWeek focus: Rep length builds
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261016-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:🏃 Easy run (35 min)
+DESCRIPTION:Week 4 · 10 km block\nRun · 35 min · Z2\n\nWorkout:\n• 35 
+ min easy\n\nNotes:\nRecovery pace\, no exceptions.\n\nWeek focus: Rep leng
+ th builds
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261017-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:🚴 Aerobic ride (75 min)
+DESCRIPTION:Week 4 · 10 km block\nBike · 75 min · Z2 · 120–145 W\n\nW
+ orkout:\n• 75 min steady\n\nNotes:\nLongest ride of the block. Keep it a
+ erobic — it's active recovery for the legs between run sessions.\n\nWeek
+  focus: Rep length builds
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261018-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:🏃 Long run (75 min)
+DESCRIPTION:Week 4 · 10 km block\nRun · 75 min · Z2 + strides\n\nWorkout
+ :\n• 75 min easy\n• 6 × 20″ strides at the end\, aiming 178–182 s
+ pm\n\nNotes:\nAerobic backbone of the block. Easy enough to hold a convers
+ ation throughout.\n\nWeek focus: Rep length builds
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261020-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:🏃 Threshold intervals (65 min)
+DESCRIPTION:Week 5 · 10 km block\nRun · 65 min · 10 km pace\n\nWorkout:\
+ n• 15 min warm-up\n• 6 × 1000 m @ 10 km pace · r 2:00 jog\n• 10 mi
+ n cool-down\n\nNotes:\nThe signature session of this block. If the last tw
+ o reps drift more than 5″\, the pace target was too ambitious.\n\nWeek f
+ ocus: Key session week
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261021-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:🚴 Easy spin (50 min)
+DESCRIPTION:Week 5 · 10 km block\nBike · 50 min · Z2 · 115–135 W\n\nW
+ orkout:\n• 50 min steady\n\nNotes:\nMaintenance only. The bike is not be
+ ing developed in this block — it's being kept alive.\n\nWeek focus: Key 
+ session week
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261022-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:🏊 Quality swim (45 min)
+DESCRIPTION:Week 5 · 10 km block\nSwim · 45 min · Aerobic / threshold\n\
+ nWorkout:\n• 400 m warm-up\n• 12 × 100 m @ 1:50 · r15″\n• 4 × 5
+ 0 m fast\n• 200 m easy\n\nNotes:\nYour one protected swim. Volume stays 
+ modest so it never eats into the running.\n\nWeek focus: Key session week
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261023-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:🏃 Easy run (35 min)
+DESCRIPTION:Week 5 · 10 km block\nRun · 35 min · Z2\n\nWorkout:\n• 35 
+ min easy\n\nNotes:\nRecovery pace\, no exceptions.\n\nWeek focus: Key sess
+ ion week
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261024-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:🚴 Aerobic ride (75 min)
+DESCRIPTION:Week 5 · 10 km block\nBike · 75 min · Z2 · 120–145 W\n\nW
+ orkout:\n• 75 min steady\n\nNotes:\nLongest ride of the block. Keep it a
+ erobic — it's active recovery for the legs between run sessions.\n\nWeek
+  focus: Key session week
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261025-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:🏃 Long run (80 min)
+DESCRIPTION:Week 5 · 10 km block\nRun · 80 min · Z2 + strides\n\nWorkout
+ :\n• 80 min easy\n• Final 10 min at marathon effort\n\nNotes:\nAerobic
+  backbone of the block. Easy enough to hold a conversation throughout.\n\n
+ Week focus: Key session week
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261027-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:🚴 Easy spin (45 min)
+DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nBike · 45 
+ min · Z2 · 115–135 W · cap HR 125\n\nWorkout:\n• 45 min steady on t
+ he trainer\n\nNotes:\nMaintenance only. Keep it easy so Wednesday's sessio
+ n starts fresh.\n\nWeek focus: Last hard session Wed 28 Oct\, then the tap
+ er begins
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261028-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:🏃 3 × 3000 m (70 min)
+DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nRun · 70 m
+ in · 10 km pace + 0–4″/km\n\nWorkout:\n• 20 min warm-up with 4 stri
+ des\n• 3 × 3000 m @ 4:20–4:24/km · r 3:00 jog\n• 10 min cool-down\
+ n• Cap: no rep faster than 4:20/km. Take manual laps on the reps only\, 
+ since the watch's auto laps swallow the recovery jogs.\n• Stop rule: if 
+ rep 1 averages above 188 bpm\, drop to 2 × 3000 m.\n\nNotes:\nPurpose: re
+ hearse goal pace for 9 km in total\, not a fitness test. Expect HR of roug
+ hly 182–187 at 4:22.\n\nWeek focus: Last hard session Wed 28 Oct\, then 
+ the taper begins
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261029-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:🏊 Quality swim (45 min)
+DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nSwim · 45 
+ min · Aerobic / threshold\n\nWorkout:\n• 400 m warm-up\n• 14 × 100 m
+  @ 1:50 · r15″\n• 4 × 50 m fast\n• 200 m easy\n\nNotes:\nYour one 
+ protected swim. Volume stays modest so it never eats into the running.\n\n
+ Week focus: Last hard session Wed 28 Oct\, then the taper begins
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261030-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:🏃 Easy run (30 min)
+DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nRun · 30 m
+ in · Z2 · cap HR 150\n\nWorkout:\n• 30 min easy\, about 5:50–6:15/km
+ \n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nEasy means HR 150 or b
+ elow. If the pace looks slow\, that is correct.\n\nWeek focus: Last hard s
+ ession Wed 28 Oct\, then the taper begins
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261031-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:🚴 Aerobic ride (60 min)
+DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nBike · 60 
+ min · Z2 · 115–135 W · cap HR 125\n\nWorkout:\n• 60 min steady on t
+ he trainer\, no longer\n\nNotes:\nCapped at 60 min so the legs arrive fres
+ h next week.\n\nWeek focus: Last hard session Wed 28 Oct\, then the taper 
+ begins
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261101-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:🏃 Easy long run (60 min)
+DESCRIPTION:Week 6 · 10 km block (3 × 3000 · last hard run)\nRun · 60 m
+ in · Z2 · cap HR 150\n\nWorkout:\n• 60 min easy\n• 6 × 20″ stride
+ s at the end @ 178–182 spm\n\nNotes:\nReplaces the 80-min run with a mar
+ athon-effort finish. Seven days before the race\, easy volume only.\n\nWee
+ k focus: Last hard session Wed 28 Oct\, then the taper begins
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261103-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:🏊 Quality swim (40 min)
+DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nSwim · 40 min · Easy-
+ steady · 1:48–1:52/100 m\n\nWorkout:\n• 300 m easy\n• 4 × 50 m dri
+ ll\n• 8 × 100 m @ 1:48–1:52 · r 15″\, never faster than 1:46\n• 
+ 200 m easy\n• Log strokes per length for the stroke-count baseline\n\nNo
+ tes:\nPurpose: the quality swim missed last week (pool closed). Keep it sm
+ ooth\; it should not tire you.\n\nWeek focus: Taper and race
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261103-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:🚴 Easy spin (40 min)
+DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nBike · 40 min · Z2 ·
+  135 W max · cap HR 125\n\nWorkout:\n• 40 min steady on the trainer\n
+ • Hold 135 W or less\n\nNotes:\nPurpose: keep the legs turning before We
+ dnesday.\n\nWeek focus: Taper and race
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261104-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:🏃 Sharpener (50 min)
+DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nRun · 50 min · 4:15/k
+ m · floor 4:12\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 
+ 4 strides\n• 4 × 1000 m @ 4:15/km · r 2:30–3:00 jog\n• 10 min cool
+ -down (do the full 10)\n• Cap: no rep faster than 4:12. Hold back the fi
+ rst 200 m of each rep.\n• Stop rule: if rep 1 averages above 186 bpm\, s
+ top after rep 3. If the 7-day HRV average is below 80 that morning\, do 3 
+ reps.\n\nNotes:\nPurpose: keep the legs sharp four days out\, not to prove
+  anything. Expect HR of 178–184.\n\nWeek focus: Taper and race
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261106-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:🏊 Easy swim (35 min)
+DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nSwim · 35 min · Aerob
+ ic · 1:48–1:52/100 m\, never faster than 1:46\n\nWorkout:\n• 300 m ea
+ sy\n• 4 × 50 m drill\n• 6 × 100 m @ 1:48–1:52 · r 20″\n• 200 
+ m easy\n• About 1.5 km in total\n\nNotes:\nPurpose: keep the feel of the
+  water\, and the quality swim missed on Tuesday. Nothing here should tire 
+ you.\n\nWeek focus: Taper and race
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261107-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:🏃 Shakeout run (20 min)
+DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nRun · 20 min · Z2 · 
+ cap HR 150\n\nWorkout:\n• 20 min easy\, slower than 5:50/km (about 3.3 k
+ m)\n• 4 × 20″ strides at 4:15–4:20/km pace\, not faster\n• Stop a
+ t 20 min\n\nNotes:\nPurpose: loosen the legs before the race. Stop at 20 m
+ in even if you feel great.\n\nWeek focus: Taper and race
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261108-race-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:🏁 10 km · Plateau de Saclay (70 min)
+DESCRIPTION:Week 7 · 10 km block (10 km · 8 Nov)\nRace · 70 min · Race\
+ n\nWorkout:\n• 20 min warm-up with 4 strides\n• 10 km race\n• 10 min
+  easy jog down\n\nNotes:\nGo out at goal pace\, not faster. The first kilo
+ metre being 10 seconds quick is the single most common way this race goes 
+ wrong.\n\nWeek focus: Taper and race
+CATEGORIES:Race,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261111-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:🏃 Easy run (30 min)
+DESCRIPTION:Week 8 · Break\nRun · 30 min · Z1–Z2\n\nWorkout:\n• 30 m
+ in very easy\n\nNotes:\nOnly if the legs want it. Skipping this costs noth
+ ing.\n\nWeek focus: Absorb the 10 km
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261112-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:🏊 Easy swim (30 min)
+DESCRIPTION:Week 8 · Break\nSwim · 30 min · Aerobic\n\nWorkout:\n• Con
+ tinuous easy swimming\, technique focus\n\nNotes:\nNo sets\, no clock.\n\n
+ Week focus: Absorb the 10 km
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261114-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:🚴 Easy spin (50 min)
+DESCRIPTION:Week 8 · Break\nBike · 50 min · Z1–Z2\n\nWorkout:\n• 50 
+ min easy\n\nNotes:\nSpin\, don't push.\n\nWeek focus: Absorb the 10 km
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261115-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:🏃 Easy run (40 min)
+DESCRIPTION:Week 8 · Break\nRun · 40 min · Z2\n\nWorkout:\n• 40 min ea
+ sy\n\nNotes:\nFinish the week feeling like you could do much more. That's 
+ the point.\n\nWeek focus: Absorb the 10 km
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261117-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:🚴 Cadence and torque (60 min)
+DESCRIPTION:Week 9 · Aerobic base\nBike · 60 min · Z2 with neuromuscular
+  work\n\nWorkout:\n• 15 min easy warm-up\n• 6 × 1 min high cadence (1
+ 00–110 rpm) @ Z2 power · r 1 min\n• 4 × 3 min low cadence (55–60 r
+ pm) @ 150–165 W · r 2 min\n• Remainder steady\, deliberately at 88–
+ 92 rpm rather than your usual 78–84\n\nNotes:\nTorque reps build the for
+ ce side of cycling without raising systemic fatigue. Stay seated\, keep th
+ e upper body quiet — if you're rocking\, the gear is too big. Outside th
+ is set\, your recorded cadence has been sitting around 78–84 rpm\; most 
+ cyclists find 85–95 rpm lighter on the legs and easier to run off\, so l
+ et the higher-cadence reps recalibrate what your steady pedalling feels li
+ ke.\n\nWeek focus: Rebuild structure
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261118-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:🏃 Easy run + cadence drills (40 min)
+DESCRIPTION:Week 9 · Aerobic base\nRun · 40 min · Z2\n\nWorkout:\n• St
+ eady easy running\n• 6 × 20″ quick\, light-footed strides @ 178–182
+  spm · r 40″ walk\n• Try running the easy portion at 172–176 spm ra
+ ther than your usual — shorter\, quicker steps\, not a faster pace\n\nNo
+ tes:\nYour cadence sits around 156–163 spm\, below the 170–185 range m
+ ost runners find reduces impact per stride. Don't force the target pace up
+  to compensate — same speed\, quicker turnover. A cadence alert on the F
+ enix set to your target range makes this far easier to hold than counting 
+ yourself.\n\nWeek focus: Rebuild structure
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261119-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:🏊 Quality swim (50 min)
+DESCRIPTION:Week 9 · Aerobic base\nSwim · 50 min · Aerobic\n\nWorkout:\n
+ • 400 m warm-up\n• 8 × 50 m drill / technique\n• 4 × 100 m countin
+ g strokes per length — note the number\, this is your stroke-rate baseli
+ ne\n• 8 × 100 m @ 1:50–1:55 · r15″\n• 200 m easy\n\nNotes:\nAero
+ bic swim volume is the cheapest fitness you'll buy all winter — it costs
+  almost nothing in leg fatigue. We don't have a swim cadence baseline for 
+ you yet\, so the stroke-count set is how we get one: fewer strokes per len
+ gth at the same pace generally means a longer\, more efficient stroke. Onc
+ e we have a few weeks of numbers we can tell whether you're actually strok
+ ing too slowly or just fine.\n\nWeek focus: Rebuild structure
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261120-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:🏊 Optional easy swim (25 min)
+DESCRIPTION:Week 9 · Aerobic base\nSwim · 25 min · Recovery\n\nWorkout:\
+ n• Continuous easy\, technique only\n\nNotes:\nGenuinely optional. Skip 
+ it whenever the week has been heavy.\n\nWeek focus: Rebuild structure
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261121-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:🚴 Long aerobic ride (90 min)
+DESCRIPTION:Week 9 · Aerobic base\nBike · 90 min · Z2 · 125–145 W\n\n
+ Workout:\n• 90 min steady\n• Hold 85–90 rpm rather than your usual 7
+ 8–84 — spin it\, don't mash it\n• Entirely steady\n\nNotes:\nThe sin
+ gle most valuable session of the base phase. Indoors this is long — spli
+ t it with a film if that's what keeps it happening. Use the time to make t
+ he higher cadence a habit\, not just something you do in the Tuesday drill
+  set.\n\nWeek focus: Rebuild structure
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261122-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:🏃 Long run (60 min)
+DESCRIPTION:Week 9 · Aerobic base\nRun · 60 min · Z2\n\nWorkout:\n• 60
+  min easy\n• 6 × 20″ strides at the end\, aiming 178–182 spm\n\nNot
+ es:\nBuild by feel. If you're forcing the pace to stay in Z2\, you're not 
+ in Z2.\n\nWeek focus: Rebuild structure
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261124-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:🚴 Cadence and torque (65 min)
+DESCRIPTION:Week 10 · Aerobic base\nBike · 65 min · Z2 with neuromuscula
+ r work\n\nWorkout:\n• 15 min easy warm-up\n• 6 × 1 min high cadence (
+ 100–110 rpm) @ Z2 power · r 1 min\n• 4 × 3 min low cadence (55–60 
+ rpm) @ 150–165 W · r 2 min\n• Remainder steady\, deliberately at 88
+ –92 rpm rather than your usual 78–84\n\nNotes:\nTorque reps build the 
+ force side of cycling without raising systemic fatigue. Stay seated\, keep
+  the upper body quiet — if you're rocking\, the gear is too big. Outside
+  this set\, your recorded cadence has been sitting around 78–84 rpm\; mo
+ st cyclists find 85–95 rpm lighter on the legs and easier to run off\, s
+ o let the higher-cadence reps recalibrate what your steady pedalling feels
+  like.\n\nWeek focus: Volume climbs
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261125-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:🏃 Easy run + cadence drills (40 min)
+DESCRIPTION:Week 10 · Aerobic base\nRun · 40 min · Z2\n\nWorkout:\n• S
+ teady easy running\n• 6 × 20″ quick\, light-footed strides @ 178–18
+ 2 spm · r 40″ walk\n• Try running the easy portion at 172–176 spm r
+ ather than your usual — shorter\, quicker steps\, not a faster pace\n\nN
+ otes:\nYour cadence sits around 156–163 spm\, below the 170–185 range 
+ most runners find reduces impact per stride. Don't force the target pace u
+ p to compensate — same speed\, quicker turnover. A cadence alert on the 
+ Fenix set to your target range makes this far easier to hold than counting
+  yourself.\n\nWeek focus: Volume climbs
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261126-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:🏊 Quality swim (50 min)
+DESCRIPTION:Week 10 · Aerobic base\nSwim · 50 min · Aerobic\n\nWorkout:\
+ n• 400 m warm-up\n• 8 × 50 m drill / technique\n• 4 × 100 m counti
+ ng strokes per length — note the number\, this is your stroke-rate basel
+ ine\n• 10 × 100 m @ 1:50–1:55 · r15″\n• 200 m easy\n\nNotes:\nAe
+ robic swim volume is the cheapest fitness you'll buy all winter — it cos
+ ts almost nothing in leg fatigue. We don't have a swim cadence baseline fo
+ r you yet\, so the stroke-count set is how we get one: fewer strokes per l
+ ength at the same pace generally means a longer\, more efficient stroke. O
+ nce we have a few weeks of numbers we can tell whether you're actually str
+ oking too slowly or just fine.\n\nWeek focus: Volume climbs
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261127-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:🏊 Optional easy swim (25 min)
+DESCRIPTION:Week 10 · Aerobic base\nSwim · 25 min · Recovery\n\nWorkout:
+ \n• Continuous easy\, technique only\n\nNotes:\nGenuinely optional. Skip
+  it whenever the week has been heavy.\n\nWeek focus: Volume climbs
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261128-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:🚴 Long aerobic ride (95 min)
+DESCRIPTION:Week 10 · Aerobic base\nBike · 95 min · Z2 · 125–145 W\n\
+ nWorkout:\n• 95 min steady\n• Hold 85–90 rpm rather than your usual 
+ 78–84 — spin it\, don't mash it\n• Entirely steady\n\nNotes:\nThe si
+ ngle most valuable session of the base phase. Indoors this is long — spl
+ it it with a film if that's what keeps it happening. Use the time to make 
+ the higher cadence a habit\, not just something you do in the Tuesday dril
+ l set.\n\nWeek focus: Volume climbs
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261129-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:🏃 Long run (65 min)
+DESCRIPTION:Week 10 · Aerobic base\nRun · 65 min · Z2\n\nWorkout:\n• 6
+ 5 min easy\n• 6 × 20″ strides at the end\, aiming 178–182 spm\n\nNo
+ tes:\nBuild by feel. If you're forcing the pace to stay in Z2\, you're not
+  in Z2.\n\nWeek focus: Volume climbs
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261201-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:🚴 Cadence and torque (70 min)
+DESCRIPTION:Week 11 · Aerobic base (FTP test)\nBike · 70 min · Z2 with n
+ euromuscular work\n\nWorkout:\n• 15 min easy warm-up\n• 6 × 1 min hig
+ h cadence (100–110 rpm) @ Z2 power · r 1 min\n• 5 × 3 min low cadenc
+ e (55–60 rpm) @ 150–165 W · r 2 min\n• Remainder steady\, deliberat
+ ely at 88–92 rpm rather than your usual 78–84\n\nNotes:\nTorque reps b
+ uild the force side of cycling without raising systemic fatigue. Stay seat
+ ed\, keep the upper body quiet — if you're rocking\, the gear is too big
+ . Outside this set\, your recorded cadence has been sitting around 78–84
+  rpm\; most cyclists find 85–95 rpm lighter on the legs and easier to ru
+ n off\, so let the higher-cadence reps recalibrate what your steady pedall
+ ing feels like.\n\nWeek focus: Consistency · 10 km run quality
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261202-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:🏃 Threshold re-entry (60 min)
+DESCRIPTION:Week 11 · Aerobic base (FTP test)\nRun · 60 min · 10 km pace
+  work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strides\
+ n• 4 × 1000 m @ 4:15/km · r 90″\n• 10 min cool-down (do the full 1
+ 0)\n• Cap: no rep faster than 4:12/km. Hold back the first 200 m of each
+  rep. On the track use lap pace\, not instant pace.\n\nNotes:\nPurpose: re
+ open threshold running after a heavy\, tired week. Expect HR of 180–185.
+  If the 7-day HRV average is below 80 that morning\, do 3 reps.\n\nWeek fo
+ cus: Consistency · 10 km run quality
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261203-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:🏊 Quality swim (55 min)
+DESCRIPTION:Week 11 · Aerobic base (FTP test)\nSwim · 55 min · Aerobic\n
+ \nWorkout:\n• 400 m warm-up\n• 8 × 50 m drill / technique\n• 4 × 1
+ 00 m counting strokes per length — note the number\, this is your stroke
+ -rate baseline\n• 10 × 100 m @ 1:50–1:55 · r15″\n• 200 m easy\n\
+ nNotes:\nAerobic swim volume is the cheapest fitness you'll buy all winter
+  — it costs almost nothing in leg fatigue. We don't have a swim cadence 
+ baseline for you yet\, so the stroke-count set is how we get one: fewer st
+ rokes per length at the same pace generally means a longer\, more efficien
+ t stroke. Once we have a few weeks of numbers we can tell whether you're a
+ ctually stroking too slowly or just fine.\n\nWeek focus: Consistency · 10
+  km run quality
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261204-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:🏊 Optional easy swim (25 min)
+DESCRIPTION:Week 11 · Aerobic base (FTP test)\nSwim · 25 min · Recovery\
+ n\nWorkout:\n• Continuous easy\, technique only\n\nNotes:\nGenuinely opt
+ ional. Skip it whenever the week has been heavy.\n\nWeek focus: Consistenc
+ y · 10 km run quality
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261205-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:🚴 FTP test (60 min)
+DESCRIPTION:Week 11 · Aerobic base (FTP test)\nBike · 60 min · Max susta
+ inable effort\n\nWorkout:\n• Go/no-go: test only if the 7-day HRV averag
+ e is 80 or above and you slept 7.5 h or more the night before. Otherwise m
+ ove it by a day\n• 20 min progressive warm-up\, finishing with 3 × 1 mi
+ n hard\n• 5 min all-out to clear the legs (optional\, feeds into pacing 
+ the 20 min)\n• 20 min all-out in free-ride mode (not ERG)\, as steady as
+  you can hold it. First 3 min about 10 W under your target\, then settle\n
+ • 10–15 min easy cool-down\n\nNotes:\nBaseline test — moved from wee
+ k 9 after a heavy run week. First proper number of this block\, taken fres
+ h. Take 95% of your 20-minute average power as the new FTP. Pace it evenly
+  — starting 10 W too hot is the single most common way to invalidate the
+  number. Same trainer\, similar time of day and fatigue level as the last 
+ test\, so the comparison is honest.\n\nWeek focus: Consistency · 10 km ru
+ n quality
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261206-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🏃 Long run (70 min)
+DESCRIPTION:Week 11 · Aerobic base (FTP test)\nRun · 70 min · Z2\n\nWork
+ out:\n• 70 min easy\n• Final 12 min at steady effort\n\nNotes:\nBuild 
+ by feel. If you're forcing the pace to stay in Z2\, you're not in Z2.\n\nW
+ eek focus: Consistency · 10 km run quality
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261208-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:🚴 Cadence and torque (49 min)
+DESCRIPTION:Week 12 · Aerobic base (FTP test)\nBike · 49 min · Z2 with n
+ euromuscular work\n\nWorkout:\n• 15 min easy warm-up\n• 6 × 1 min hig
+ h cadence (100–110 rpm) @ Z2 power · r 1 min\n• 5 × 3 min low cadenc
+ e (55–60 rpm) @ 150–165 W · r 2 min\n• Remainder steady\, deliberat
+ ely at 88–92 rpm rather than your usual 78–84\n\nNotes:\nTorque reps b
+ uild the force side of cycling without raising systemic fatigue. Stay seat
+ ed\, keep the upper body quiet — if you're rocking\, the gear is too big
+ . Outside this set\, your recorded cadence has been sitting around 78–84
+  rpm\; most cyclists find 85–95 rpm lighter on the legs and easier to ru
+ n off\, so let the higher-cadence reps recalibrate what your steady pedall
+ ing feels like.\n\nWeek focus: Down week · 400s Wednesday · FTP test Sat
+ urday
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261209-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:🏃 Leg speed (down week) (45 min)
+DESCRIPTION:Week 12 · Aerobic base (FTP test)\nRun · 45 min · 10 km pace
+  work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strides\
+ n• 8 × 400 m @ 3:45/km (89–91″ per lap) · r 90″ jog\n• 10 min 
+ cool-down (do the full 10)\n• Cap: no rep faster than 3:40/km. Hold back
+  the first 200 m of each rep. On the track use lap pace\, not instant pace
+ .\n\nNotes:\nPurpose: leg speed in a down week. Slightly quicker than your
+  recent 600s and 1000s (3:51–3:57)\, which suits the shorter reps. Recov
+ eries are 90″\, not 60″\, because Tuesday's ride was hard. Stop at 6 r
+ eps if a lap drifts past 93″ or HR goes above 190 before rep 6.\n\nWeek 
+ focus: Down week · 400s Wednesday · FTP test Saturday
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261210-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:🏊 Quality swim (31 min)
+DESCRIPTION:Week 12 · Aerobic base (FTP test)\nSwim · 31 min · Aerobic\n
+ \nWorkout:\n• 400 m warm-up\n• 8 × 50 m drill / technique\n• 4 × 1
+ 00 m counting strokes per length — note the number\, this is your stroke
+ -rate baseline\n• 8 × 100 m @ 1:50–1:55 · r15″\n• 200 m easy\n\n
+ Notes:\nAerobic swim volume is the cheapest fitness you'll buy all winter 
+ — it costs almost nothing in leg fatigue. We don't have a swim cadence b
+ aseline for you yet\, so the stroke-count set is how we get one: fewer str
+ okes per length at the same pace generally means a longer\, more efficient
+  stroke. Once we have a few weeks of numbers we can tell whether you're ac
+ tually stroking too slowly or just fine.\n\nWeek focus: Down week · 400s 
+ Wednesday · FTP test Saturday
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261211-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:🏃 Easy run (30 min)
+DESCRIPTION:Week 12 · Aerobic base (FTP test)\nRun · 30 min · Z2 · cap 
+ HR 150\n\nWorkout:\n• 30 min easy\, HR 150 or lower\n• 4 × 20″ stri
+ des @ 178–182 spm\n\nNotes:\nExtra easy run: this down week had no runni
+ ng before Wednesday.\n\nWeek focus: Down week · 400s Wednesday · FTP tes
+ t Saturday
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261212-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:🚴 FTP test (60 min)
+DESCRIPTION:Week 12 · Aerobic base (FTP test)\nBike · 60 min · Max susta
+ inable effort\n\nWorkout:\n• Go/no-go: test only if the 7-day HRV averag
+ e is 80 or above and you slept 7.5 h or more the night before. Otherwise m
+ ove it by a day\n• 20 min progressive warm-up\, finishing with 3 × 1 mi
+ n hard\n• 5 min all-out to clear the legs (optional\, feeds into pacing 
+ the 20 min)\n• 20 min all-out in free-ride mode (not ERG)\, as steady as
+  you can hold it. First 3 min about 10 W under your target\, then settle\n
+ • 10–15 min easy cool-down\n\nNotes:\nRescheduled from Sat 5 Dec (not 
+ done). Last bike session before three weeks of skiing\, and a down week so
+  you test fresh. It replaces the September number behind January's thresho
+ ld targets. Take 95% of your 20-minute average power as the new FTP. Pace 
+ it evenly — starting 10 W too hot is the single most common way to inval
+ idate the number. Same trainer\, similar time of day and fatigue level as 
+ the last test\, so the comparison is honest.\n\nWeek focus: Down week · 4
+ 00s Wednesday · FTP test Saturday
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261213-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:🏃 Long run (60 min)
+DESCRIPTION:Week 12 · Aerobic base (FTP test)\nRun · 60 min · Z2 · cap 
+ HR 150\n\nWorkout:\n• 60 min easy\, HR 150 or lower\n• 6 × 20″ stri
+ des at the end @ 178–182 spm\n\nNotes:\nThe aerobic backbone of the 10 k
+ m build. Running volume is the biggest lever you have left for sub-40.\n\n
+ Week focus: Down week · 400s Wednesday · FTP test Saturday
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261214-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:🏊 Quality swim (45 min)
+DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSwim · 45 min · Aerobi
+ c · 1:45–1:50/100 m\n\nWorkout:\n• 400 m warm-up\n• 4 × 250 m @ 1:
+ 45–1:48 · r 30″\n• 6 × 100 m @ 1:42–1:45 · r 15″\n• 200 m e
+ asy\n\nNotes:\nLast swim for three weeks. Your 250s on 8 Dec were 1:45–1
+ :48 with steady strokes\; repeat that.\n\nWeek focus: Race-pace 1000s Tues
+ day\, then ski holiday from Wednesday · running only
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261215-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🏃 Race-pace rehearsal (60 min)
+DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 60 min · 10 km p
+ ace work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strid
+ es\n• 5 × 1000 m @ 4:02–4:05/km · r 90″\n• 10 min cool-down (do 
+ the full 10)\n• Cap: no rep faster than 3:58/km. Hold back the first 200
+  m of each rep. On the track use lap pace\, not instant pace.\n\nNotes:\nP
+ urpose: the last structured session at home before the holiday\, and the f
+ irst time the reps sit close to goal pace. Controlled\, not heroic. Expect
+  HR 182–187.\n\nWeek focus: Race-pace 1000s Tuesday\, then ski holiday f
+ rom Wednesday · running only
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261216-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nTravel / first ski day. No run today.\n\nW
+ eek focus: Race-pace 1000s Tuesday\, then ski holiday from Wednesday · ru
+ nning only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261217-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:🏃 Easy run (40 min)
+DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 40 min · Z2 · c
+ ap HR 150\n\nWorkout:\n• 40 min easy\, HR 150 or lower\n• 4 × 20″ s
+ trides @ 178–182 spm\n\nNotes:\nFirst run at the resort. Easy\, by HR\; 
+ at altitude the same pace costs more.\n\nWeek focus: Race-pace 1000s Tuesd
+ ay\, then ski holiday from Wednesday · running only
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261217-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
+ y for the quads. If tomorrow is a key run\, finish early and skip the last
+  hard runs.\n\nWeek focus: Race-pace 1000s Tuesday\, then ski holiday from
+  Wednesday · running only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261218-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
+ y for the quads. If tomorrow is a key run\, finish early and skip the last
+  hard runs.\n\nWeek focus: Race-pace 1000s Tuesday\, then ski holiday from
+  Wednesday · running only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261219-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
+ y for the quads. If tomorrow is a key run\, finish early and skip the last
+  hard runs.\n\nWeek focus: Race-pace 1000s Tuesday\, then ski holiday from
+  Wednesday · running only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261219-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:🏃 Optional easy run (30 min)
+DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 30 min · Z2 · c
+ ap HR 150\n\nWorkout:\n• 30 min easy\n\nNotes:\nOnly if legs and HRV are
+  fine (7-day average 80 or above). Skip it after a big ski day.\n\nWeek fo
+ cus: Race-pace 1000s Tuesday\, then ski holiday from Wednesday · running 
+ only
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261220-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🏃 Long run (70 min)
+DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 70 min · Z2 · c
+ ap HR 150\n\nWorkout:\n• 70 min easy\, HR 150 or lower\n• 6 × 20″ s
+ trides at the end @ 178–182 spm\n\nNotes:\nMake it a light ski day\, or 
+ run first and ski after.\n\nWeek focus: Race-pace 1000s Tuesday\, then ski
+  holiday from Wednesday · running only
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261220-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nLight ski day after the long run\, if any.
+ \n\nWeek focus: Race-pace 1000s Tuesday\, then ski holiday from Wednesday 
+ · running only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261221-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
+ y for the quads. If tomorrow is a key run\, finish early and skip the last
+  hard runs.\n\nWeek focus: Ski holiday · running and skiing only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261222-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:🏃 Race-pace endurance (holiday) (65 min)
+DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nRun · 65 min · 10 km p
+ ace work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strid
+ es\n• 3 × 2000 m @ 4:03–4:05/km · r 2:00\n• 10 min cool-down (do t
+ he full 10)\n• Cap: no rep faster than 4:00/km. Hold back the first 200 
+ m of each rep. On the track use lap pace\, not instant pace.\n\nNotes:\nPu
+ rpose: longer reps at close to goal pace. If you're staying above about 1\
+ ,500 m\, add 5–10″/km to the rep pace and run by effort (HR 180–187 
+ on the reps). If the roads are icy\, use a treadmill at 1% incline or move
+  the session to a clear road\; don't run reps on snow. Do it in the mornin
+ g before skiing\, or on a light ski day. Legs heavy from the day before? D
+ o one rep fewer rather than slowing every rep.\n\nWeek focus: Ski holiday 
+ · running and skiing only
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261222-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nLight afternoon on the slopes at most.\n\n
+ Week focus: Ski holiday · running and skiing only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261223-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
+ y for the quads. If tomorrow is a key run\, finish early and skip the last
+  hard runs.\n\nWeek focus: Ski holiday · running and skiing only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261224-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:🏃 Easy run (40 min)
+DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nRun · 40 min · Z2 · c
+ ap HR 150\n\nWorkout:\n• 40 min easy\, HR 150 or lower\n• 4 × 20″ s
+ trides @ 178–182 spm\n\nNotes:\nEasy means HR 150 or lower\, even if the
+  pace looks slow. On 6 Dec several km went to 5:31–5:33 at HR 156–171\
+ ; that's steady\, not easy.\n\nWeek focus: Ski holiday · running and skii
+ ng only
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261224-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
+ y for the quads. If tomorrow is a key run\, finish early and skip the last
+  hard runs.\n\nWeek focus: Ski holiday · running and skiing only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261226-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
+ y for the quads. If tomorrow is a key run\, finish early and skip the last
+  hard runs.\n\nWeek focus: Ski holiday · running and skiing only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261226-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:🏃 Optional easy run (35 min)
+DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nRun · 35 min · Z2 · c
+ ap HR 150\n\nWorkout:\n• 35 min easy\n• 4 × 20″ strides\n\nNotes:\n
+ Skip it if HRV is below 80 or your legs are sore from skiing.\n\nWeek focu
+ s: Ski holiday · running and skiing only
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261227-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🏃 Long run (80 min)
+DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nRun · 80 min · Z2 · c
+ ap HR 150\n\nWorkout:\n• 80 min easy\, HR 150 or lower\n• Final 10 min
+  at steady effort (about 4:30/km\, or by feel at altitude)\n\nNotes:\nThe 
+ aerobic backbone of the 10 km build. Running volume is the biggest lever y
+ ou have left for sub-40.\n\nWeek focus: Ski holiday · running and skiing 
+ only
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261227-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 14 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nLight ski day\, if any.\n\nWeek focus: Ski
+  holiday · running and skiing only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261228-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
+ y for the quads. If tomorrow is a key run\, finish early and skip the last
+  hard runs.\n\nWeek focus: Ski holiday · running and skiing only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261229-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:🏃 Goal-pace intervals (holiday) (65 min)
+DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nRun · 65 min · 10 km p
+ ace work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strid
+ es\n• 6 × 1000 m @ 4:00–4:03/km · r 90″\n• 10 min cool-down (do 
+ the full 10)\n• Cap: no rep faster than 3:57/km. Hold back the first 200
+  m of each rep. On the track use lap pace\, not instant pace.\n\nNotes:\nP
+ urpose: 6 km at goal pace. If you're staying above about 1\,500 m\, add 5
+ –10″/km to the rep pace and run by effort (HR 180–187 on the reps). 
+ If the roads are icy\, use a treadmill at 1% incline or move the session t
+ o a clear road\; don't run reps on snow. Do it in the morning before skiin
+ g\, or on a light ski day. Legs heavy from the day before? Do one rep fewe
+ r rather than slowing every rep.\n\nWeek focus: Ski holiday · running and
+  skiing only
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261229-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nLight afternoon on the slopes at most.\n\n
+ Week focus: Ski holiday · running and skiing only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261230-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
+ y for the quads. If tomorrow is a key run\, finish early and skip the last
+  hard runs.\n\nWeek focus: Ski holiday · running and skiing only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261231-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:🏃 Easy run (40 min)
+DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nRun · 40 min · Z2 · c
+ ap HR 150\n\nWorkout:\n• 40 min easy\, HR 150 or lower\n• 4 × 20″ s
+ trides @ 178–182 spm\n\nNotes:\nEasy means HR 150 or lower\, even if the
+  pace looks slow. On 6 Dec several km went to 5:31–5:33 at HR 156–171\
+ ; that's steady\, not easy.\n\nWeek focus: Ski holiday · running and skii
+ ng only
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261231-ski-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:⛷️ Ski
+DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
+ y for the quads. If tomorrow is a key run\, finish early and skip the last
+  hard runs.\n\nWeek focus: Ski holiday · running and skiing only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270102-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🏃 Easy run (travel day) (30 min)
+DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nRun · 30 min · Z2 · c
+ ap HR 150\n\nWorkout:\n• 30 min easy\n\nNotes:\nSkip it if travel gets i
+ n the way.\n\nWeek focus: Ski holiday · running and skiing only
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270103-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:🏃 Long run (80 min)
+DESCRIPTION:Week 15 · Aerobic base (Ski holiday)\nRun · 80 min · Z2 · c
+ ap HR 150\n\nWorkout:\n• 80 min easy\, HR 150 or lower\n• Final 12 min
+  at steady effort (4:20–4:30/km)\n\nNotes:\nBack home: flat roads\, the 
+ steady finish can sit at true pace.\n\nWeek focus: Ski holiday · running 
+ and skiing only
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270105-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🚴 Easy spin (back on the bike) (50 min)
+DESCRIPTION:Week 16 · Aerobic base\nBike · 50 min · Z2 · 120–140 W ·
+  cadence 88–92\n\nWorkout:\n• 50 min steady on the trainer\n\nNotes:\n
+ First ride after three weeks off the bike. Easy\, no efforts.\n\nWeek focu
+ s: Down week · back on the bike and in the pool
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270106-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:🏃 Leg speed (down week) (50 min)
+DESCRIPTION:Week 16 · Aerobic base\nRun · 50 min · 10 km pace work\n\nWo
+ rkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strides\n• 6 × 6
+ 00 m @ 3:50–3:52/km · r 90″\n• 10 min cool-down (do the full 10)\n
+ • Cap: no rep faster than 3:47/km. Hold back the first 200 m of each rep
+ . On the track use lap pace\, not instant pace.\n\nNotes:\nPurpose: leg sp
+ eed at low volume while you get back on the bike and in the pool.\n\nWeek 
+ focus: Down week · back on the bike and in the pool
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270107-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🏊 Quality swim (35 min)
+DESCRIPTION:Week 16 · Aerobic base\nSwim · 35 min · Aerobic\n\nWorkout:\
+ n• 400 m warm-up\n• 8 × 50 m drill / technique\n• 4 × 100 m counti
+ ng strokes per length — note the number\, this is your stroke-rate basel
+ ine\n• 10 × 100 m @ 1:50–1:55 · r15″\n• 200 m easy\n\nNotes:\nAe
+ robic swim volume is the cheapest fitness you'll buy all winter — it cos
+ ts almost nothing in leg fatigue. We don't have a swim cadence baseline fo
+ r you yet\, so the stroke-count set is how we get one: fewer strokes per l
+ ength at the same pace generally means a longer\, more efficient stroke. O
+ nce we have a few weeks of numbers we can tell whether you're actually str
+ oking too slowly or just fine.\n\nWeek focus: Down week · back on the bik
+ e and in the pool
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270108-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:🏃 Easy run (30 min)
+DESCRIPTION:Week 16 · Aerobic base\nRun · 30 min · Z2 · cap HR 150\n\nW
+ orkout:\n• 30 min easy\, HR 150 or lower\n• 4 × 20″ strides @ 178
+ –182 spm\n\nNotes:\nEasy means HR 150 or lower\, even if the pace looks 
+ slow. On 6 Dec several km went to 5:31–5:33 at HR 156–171\; that's ste
+ ady\, not easy.\n\nWeek focus: Down week · back on the bike and in the po
+ ol
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270109-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🚴 Long aerobic ride (77 min)
+DESCRIPTION:Week 16 · Aerobic base\nBike · 77 min · Z2 · 125–145 W\n\
+ nWorkout:\n• 77 min steady\n• Hold 85–90 rpm rather than your usual 
+ 78–84 — spin it\, don't mash it\n• Include 2 × 10 min at 155–165 
+ W\n\nNotes:\nThe single most valuable session of the base phase. Indoors t
+ his is long — split it with a film if that's what keeps it happening. Us
+ e the time to make the higher cadence a habit\, not just something you do 
+ in the Tuesday drill set.\n\nWeek focus: Down week · back on the bike and
+  in the pool
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270110-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:🏃 Long run (60 min)
+DESCRIPTION:Week 16 · Aerobic base\nRun · 60 min · Z2 · cap HR 150\n\nW
+ orkout:\n• 60 min easy\, HR 150 or lower\n• 6 × 20″ strides at the 
+ end @ 178–182 spm\n\nNotes:\nThe aerobic backbone of the 10 km build. Ru
+ nning volume is the biggest lever you have left for sub-40.\n\nWeek focus:
+  Down week · back on the bike and in the pool
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270112-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:🚴 Aerobic ride + cadence (60 min)
+DESCRIPTION:Week 17 · Threshold build (FTP test)\nBike · 60 min · Z2 · 
+ 125–145 W · cap HR 135\n\nWorkout:\n• 15 min easy\n• 6 × 1 min hig
+ h cadence (100–110 rpm) · r 1 min\n• Remainder steady at 88–92 rpm\
+ n\nNotes:\nHeld at Z2 until the 10 km: the key run is tomorrow. Bike thres
+ hold work comes back in week 21–22.\n\nWeek focus: Goal-pace 2000s Wedne
+ sday · FTP test Saturday
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270113-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🏃 Goal-pace endurance (65 min)
+DESCRIPTION:Week 17 · Threshold build (FTP test)\nRun · 65 min · 10 km p
+ ace work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strid
+ es\n• 3 × 2000 m @ 4:00–4:03/km · r 2:00\n• 10 min cool-down (do t
+ he full 10)\n• Cap: no rep faster than 3:57/km. Hold back the first 200 
+ m of each rep. On the track use lap pace\, not instant pace.\n\nNotes:\nPu
+ rpose: 6 km at goal pace in long reps. Now on Wednesday\, so it no longer 
+ follows the long ride.\n\nWeek focus: Goal-pace 2000s Wednesday · FTP tes
+ t Saturday
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270114-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:🏊 Swim threshold (50 min)
+DESCRIPTION:Week 17 · Threshold build (FTP test)\nSwim · 50 min · CSS pa
+ ce\n\nWorkout:\n• 400 m warm-up\n• 6 × 50 m build\n• 10 × 100 m @ 
+ 1:48 · r15″\n• 200 m easy\n\nNotes:\nThe set lengths climb from 100s 
+ toward continuous 1500 across this phase. Hold the pace on the last rep 
+ — fading means the target was wrong\, not that you were weak.\n\nWeek fo
+ cus: Goal-pace 2000s Wednesday · FTP test Saturday
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270115-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🏃 Easy run (30 min)
+DESCRIPTION:Week 17 · Threshold build (FTP test)\nRun · 30 min · Z2 · c
+ ap HR 150\n\nWorkout:\n• 30 min easy\, HR 150 or lower\n• 4 × 20″ s
+ trides @ 178–182 spm\n\nNotes:\nEasy means HR 150 or lower\, even if the
+  pace looks slow. On 6 Dec several km went to 5:31–5:33 at HR 156–171\
+ ; that's steady\, not easy.\n\nWeek focus: Goal-pace 2000s Wednesday · FT
+ P test Saturday
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270116-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:🚴 FTP test (60 min)
+DESCRIPTION:Week 17 · Threshold build (FTP test)\nBike · 60 min · Max su
+ stainable effort\n\nWorkout:\n• Go/no-go: test only if the 7-day HRV ave
+ rage is 80 or above and you slept 7.5 h or more the night before. Otherwis
+ e move it by a day\n• 20 min progressive warm-up\, finishing with 3 × 1
+  min hard\n• 5 min all-out to clear the legs (optional\, feeds into paci
+ ng the 20 min)\n• 20 min all-out in free-ride mode (not ERG)\, as steady
+  as you can hold it. First 3 min about 10 W under your target\, then settl
+ e\n• 10–15 min easy cool-down\n\nNotes:\nPost-holiday test\, on Saturd
+ ay so it doesn't collide with Wednesday's key run. After three weeks off t
+ he bike\, expect a few watts lost\; this number sets the bike targets for 
+ February onwards. Take 95% of your 20-minute average power as the new FTP.
+  Pace it evenly — starting 10 W too hot is the single most common way to
+  invalidate the number. Same trainer\, similar time of day and fatigue lev
+ el as the last test\, so the comparison is honest.\n\nWeek focus: Goal-pac
+ e 2000s Wednesday · FTP test Saturday
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270117-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:🏃 Long run (75 min)
+DESCRIPTION:Week 17 · Threshold build (FTP test)\nRun · 75 min · Z2 · c
+ ap HR 150\n\nWorkout:\n• 75 min easy\, HR 150 or lower\n• Final 10 min
+  at steady effort\n\nNotes:\nThe aerobic backbone of the 10 km build. Runn
+ ing volume is the biggest lever you have left for sub-40.\n\nWeek focus: G
+ oal-pace 2000s Wednesday · FTP test Saturday
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270119-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:🚴 Aerobic ride + cadence (60 min)
+DESCRIPTION:Week 18 · Threshold build\nBike · 60 min · Z2 · 125–145 W
+  · cap HR 135\n\nWorkout:\n• 15 min easy\n• 6 × 1 min high cadence (
+ 100–110 rpm) · r 1 min\n• Remainder steady at 88–92 rpm\n\nNotes:\n
+ Held at Z2 until the 10 km: the key run is tomorrow. Bike threshold work c
+ omes back in week 21–22.\n\nWeek focus: Big session Wednesday: 3 × 3000
+  at goal pace
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270120-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🏃 Big session (75 min)
+DESCRIPTION:Week 18 · Threshold build\nRun · 75 min · 10 km pace work\n\
+ nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strides\n• 3 
+ × 3000 m @ 4:00–4:03/km · r 2:30\n• 10 min cool-down (do the full 10
+ )\n• Cap: no rep faster than 3:57/km. Hold back the first 200 m of each 
+ rep. On the track use lap pace\, not instant pace.\n\nNotes:\nPurpose: the
+  key test\, 2.5 weeks out. If all three reps hold 4:03 or faster with HR 1
+ 88 or lower\, start the race at 4:00. If they fade to 4:05–4:08\, start 
+ at 4:03–4:05 and aim for about 40:20. Stop rule: if rep 1 averages above
+  189 bpm\, do 2 reps.\n\nWeek focus: Big session Wednesday: 3 × 3000 at g
+ oal pace
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270121-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🏊 Swim threshold (55 min)
+DESCRIPTION:Week 18 · Threshold build\nSwim · 55 min · CSS pace\n\nWorko
+ ut:\n• 400 m warm-up\n• 6 × 50 m build\n• 12 × 100 m @ 1:48 · r15
+ ″\n• 200 m easy\n\nNotes:\nThe set lengths climb from 100s toward cont
+ inuous 1500 across this phase. Hold the pace on the last rep — fading me
+ ans the target was wrong\, not that you were weak.\n\nWeek focus: Big sess
+ ion Wednesday: 3 × 3000 at goal pace
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270122-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:🏃 Easy run (30 min)
+DESCRIPTION:Week 18 · Threshold build\nRun · 30 min · Z2 · cap HR 150\n
+ \nWorkout:\n• 30 min easy\, HR 150 or lower\n• 4 × 20″ strides @ 17
+ 8–182 spm\n\nNotes:\nEasy means HR 150 or lower\, even if the pace looks
+  slow. On 6 Dec several km went to 5:31–5:33 at HR 156–171\; that's st
+ eady\, not easy.\n\nWeek focus: Big session Wednesday: 3 × 3000 at goal p
+ ace
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270123-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:🚴 Long ride with race blocks (95 min)
+DESCRIPTION:Week 18 · Threshold build\nBike · 95 min · Z2 + race power\n
+ \nWorkout:\n• 95 min total\n• Steady portions at 85–90 rpm\n• Incl
+ ude 2 × 20 min @ 158–168 W\n• Rest steady Z2\n\nNotes:\nRace-power bl
+ ocks inside an aerobic ride. This is what 40 km at goal pace will actually
+  feel like. Cadence habit from the base phase carries over here — don't 
+ let it slide back down once the power target shows up.\n\nWeek focus: Big 
+ session Wednesday: 3 × 3000 at goal pace
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270124-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:🏃 Long run (75 min)
+DESCRIPTION:Week 18 · Threshold build\nRun · 75 min · Z2 · cap HR 150\n
+ \nWorkout:\n• 75 min easy\, HR 150 or lower\n• Final 10 min at steady 
+ effort\n\nNotes:\nThe aerobic backbone of the 10 km build. Running volume 
+ is the biggest lever you have left for sub-40.\n\nWeek focus: Big session 
+ Wednesday: 3 × 3000 at goal pace
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270126-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:🚴 Aerobic ride + cadence (60 min)
+DESCRIPTION:Week 19 · Threshold build\nBike · 60 min · Z2 · 125–145 W
+  · cap HR 135\n\nWorkout:\n• 15 min easy\n• 6 × 1 min high cadence (
+ 100–110 rpm) · r 1 min\n• Remainder steady at 88–92 rpm\n\nNotes:\n
+ Held at Z2 until the 10 km: the key run is tomorrow. Bike threshold work c
+ omes back in week 21–22.\n\nWeek focus: Last week before the 10 km · vo
+ lume down\, goal-pace touch Wednesday
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270127-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:🏃 Goal-pace touch (55 min)
+DESCRIPTION:Week 19 · Threshold build\nRun · 55 min · 10 km pace work\n\
+ nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strides\n• 4 
+ × 1000 m @ 3:57–4:00/km · r 2:00\n• 10 min cool-down (do the full 10
+ )\n• Cap: no rep faster than 3:54/km. Hold back the first 200 m of each 
+ rep. On the track use lap pace\, not instant pace.\n\nNotes:\nPurpose: fee
+ l goal pace one week out without tiring yourself. Stop at 4 reps even if y
+ ou feel great.\n\nWeek focus: Last week before the 10 km · volume down\, 
+ goal-pace touch Wednesday
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270128-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:🏊 Swim threshold (55 min)
+DESCRIPTION:Week 19 · Threshold build\nSwim · 55 min · CSS pace\n\nWorko
+ ut:\n• 400 m warm-up\n• 6 × 50 m build\n• 6 × 200 m @ 1:50 · r20
+ ″\n• 200 m easy\n\nNotes:\nThe set lengths climb from 100s toward cont
+ inuous 1500 across this phase. Hold the pace on the last rep — fading me
+ ans the target was wrong\, not that you were weak.\n\nWeek focus: Last wee
+ k before the 10 km · volume down\, goal-pace touch Wednesday
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270129-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:🏃 Easy run (30 min)
+DESCRIPTION:Week 19 · Threshold build\nRun · 30 min · Z2 · cap HR 150\n
+ \nWorkout:\n• 30 min easy\, HR 150 or lower\n• 4 × 20″ strides @ 17
+ 8–182 spm\n\nNotes:\nEasy means HR 150 or lower\, even if the pace looks
+  slow. On 6 Dec several km went to 5:31–5:33 at HR 156–171\; that's st
+ eady\, not easy.\n\nWeek focus: Last week before the 10 km · volume down\
+ , goal-pace touch Wednesday
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270130-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:🚴 Aerobic ride (75 min)
+DESCRIPTION:Week 19 · Threshold build\nBike · 75 min · Z2 · 125–145 W
+ \n\nWorkout:\n• 75 min steady\, no race blocks\n\nNotes:\nThe brick plan
+ ned here moves out: a week before the 10 km\, the legs need to stay fresh.
+ \n\nWeek focus: Last week before the 10 km · volume down\, goal-pace touc
+ h Wednesday
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270131-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:🏃 Long run (60 min)
+DESCRIPTION:Week 19 · Threshold build\nRun · 60 min · Z2 · cap HR 150\n
+ \nWorkout:\n• 60 min easy\, HR 150 or lower\n• 4 × 20″ strides at 4
+ :00/km pace\n\nNotes:\nThe aerobic backbone of the 10 km build. Running vo
+ lume is the biggest lever you have left for sub-40.\n\nWeek focus: Last we
+ ek before the 10 km · volume down\, goal-pace touch Wednesday
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270202-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:🚴 Easy spin (40 min)
+DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nBike · 40 min · 
+ Z2 · 135 W max · cap HR 125\n\nWorkout:\n• 40 min steady on the traine
+ r\n\nNotes:\nPurpose: keep the legs turning. Not a fitness session.\n\nWee
+ k focus: Race week
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270203-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:🏃 Sharpener (45 min)
+DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nRun · 45 min · 1
+ 0 km pace work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4
+  strides\n• 5 × 400 m @ 3:50/km (92″ per lap) · r 75″\n• 10 min 
+ cool-down (do the full 10)\n• Cap: no rep faster than 3:45/km. Hold back
+  the first 200 m of each rep. On the track use lap pace\, not instant pace
+ .\n\nNotes:\nPurpose: stay sharp four days out\, nothing more. About 2 km 
+ of quality in total.\n\nWeek focus: Race week
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270204-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:🏊 Swim threshold (31 min)
+DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nSwim · 31 min · 
+ CSS pace\n\nWorkout:\n• 400 m warm-up\n• 6 × 50 m build\n• 8 × 100
+  m @ 1:48 · r15″\n• 200 m easy\n\nNotes:\nThe set lengths climb from 
+ 100s toward continuous 1500 across this phase. Hold the pace on the last r
+ ep — fading means the target was wrong\, not that you were weak.\n\nWeek
+  focus: Race week
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270205-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:🏃 Shakeout run (20 min)
+DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nRun · 20 min · Z
+ 2 · cap HR 150\n\nWorkout:\n• 20 min easy\, slower than 5:50/km\n• 4 
+ × 20″ strides @ 4:00–4:05/km pace\, not faster\n• Stop at 20 min\n\
+ nNotes:\nPurpose: loosen the legs. Stop at 20 min even if you feel great.\
+ n\nWeek focus: Race week
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270207-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:🏃 10 km race — Champs-Élysées (60 min)
+DESCRIPTION:Week 20 · Threshold build (10 km · 7 Feb)\nRun · 60 min · G
+ oal: under 40:00 (4:00/km)\n\nWorkout:\n• 12 min warm-up\, slower than 5
+ :45/km\, then 4 strides\n• Km 1: 4:03–4:05\, never faster than 4:00\n
+ • Km 2–7: 4:00–4:02\n• At 5 km: if HR is 190 or lower and you are 
+ in control\, go to 3:57–4:00 from km 7. If HR is above 192\, hold 4:02\n
+ • Set the watch to lap pace and HR\, not instant pace\n\nNotes:\nPurpose
+ : race it. Under 40:00 is a stretch\, not a requirement: a 40:30 would sti
+ ll be a clear step up from November. Use this result to recalibrate every 
+ run pace in the plan.\n\nWeek focus: Race week
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270209-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:🚴 Easy spin (45 min)
+DESCRIPTION:Week 21 · Threshold build\nBike · 45 min · Z2 · 135 W max 
+ · cap HR 125\n\nWorkout:\n• 45 min steady on the trainer\n\nNotes:\nRec
+ overing from the 10 km. No threshold work this week.\n\nWeek focus: 20 min
+  blocks
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270210-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:🏃 Easy run (40 min)
+DESCRIPTION:Week 21 · Threshold build\nRun · 40 min · Z2\n\nWorkout:\n
+ • 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nStrictl
+ y recovery between the two hard days.\n\nWeek focus: 20 min blocks
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270211-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:🏊 Swim threshold (60 min)
+DESCRIPTION:Week 21 · Threshold build\nSwim · 60 min · CSS pace\n\nWorko
+ ut:\n• 400 m warm-up\n• 6 × 50 m build\n• 4 × 400 m @ 1:52 · r30
+ ″\n• 200 m easy\n\nNotes:\nThe set lengths climb from 100s toward cont
+ inuous 1500 across this phase. Hold the pace on the last rep — fading me
+ ans the target was wrong\, not that you were weak.\n\nWeek focus: 20 min b
+ locks
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270213-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:🚴 Long ride with race blocks (100 min)
+DESCRIPTION:Week 21 · Threshold build\nBike · 100 min · Z2 + race power\
+ n\nWorkout:\n• 100 min total\n• Steady portions at 85–90 rpm\n• In
+ clude 2 × 20 min @ 158–168 W\n• Rest steady Z2\n\nNotes:\nRace-power 
+ blocks inside an aerobic ride. This is what 40 km at goal pace will actual
+ ly feel like. Cadence habit from the base phase carries over here — don'
+ t let it slide back down once the power target shows up.\n\nWeek focus: 20
+  min blocks
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270214-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:🏃 Easy long run (60 min)
+DESCRIPTION:Week 21 · Threshold build\nRun · 60 min · Z2 · cap HR 150\n
+ \nWorkout:\n• 60 min easy\, HR 150 or lower\n\nNotes:\nRecovery from the
+  10 km. Easy only.\n\nWeek focus: 20 min blocks
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270216-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:🚴 Bike threshold (70 min)
+DESCRIPTION:Week 22 · Threshold build\nBike · 70 min · 88–97% FTP\n\nW
+ orkout:\n• 15 min progressive warm-up\n• 4 × 12 min @ 175–185 W · 
+ r 4 min\n• 10 min cool-down\n\nNotes:\nThis is the highest-leverage sess
+ ion in the whole plan. To ride 40 km in 1:20 you need to hold roughly 175 
+ W for 80 minutes — which means an FTP nearer 210–220 W than your curre
+ nt 185 W. These sessions are how that happens.\n\nWeek focus: Brick week
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270217-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:🏃 Easy run (40 min)
+DESCRIPTION:Week 22 · Threshold build\nRun · 40 min · Z2\n\nWorkout:\n
+ • 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nStrictl
+ y recovery between the two hard days.\n\nWeek focus: Brick week
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270218-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:🏊 Swim threshold (60 min)
+DESCRIPTION:Week 22 · Threshold build\nSwim · 60 min · CSS pace\n\nWorko
+ ut:\n• 400 m warm-up\n• 6 × 50 m build\n• 3 × 500 m @ 1:52 · r30
+ ″\n• 200 m easy\n\nNotes:\nThe set lengths climb from 100s toward cont
+ inuous 1500 across this phase. Hold the pace on the last rep — fading me
+ ans the target was wrong\, not that you were weak.\n\nWeek focus: Brick we
+ ek
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270220-brick-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:🔁 Brick — bike into run (100 min)
+DESCRIPTION:Week 22 · Threshold build\nBrick · 100 min · Race effort\n\n
+ Workout:\n• 70 min bike: 20 min easy\, then 2 × 20 min @ 160–170 W\n
+ • T2 as fast as you can manage\n• 20 min run @ 5:15–5:25/km\n\nNotes
+ :\nRehearse the transition properly — shoes\, belt\, the lot. The first 
+ kilometre off the bike always feels wrong\; the point of doing this is tha
+ t it stops surprising you.\n\nWeek focus: Brick week
+CATEGORIES:Brick,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270221-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:🏃 Run threshold (60 min)
+DESCRIPTION:Week 22 · Threshold build\nRun · 60 min · 10 km pace\n\nWork
+ out:\n• 15 min warm-up\n• 6 × 1000 m @ 10 km pace · r 2:00\n• 10 m
+ in cool-down\n\nNotes:\nYour run fitness is already your strongest asset. 
+ This maintains it — it doesn't need to be pushed further.\n\nWeek focus:
+  Brick week
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270223-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:🚴 Bike threshold (80 min)
+DESCRIPTION:Week 23 · Threshold build\nBike · 80 min · 88–97% FTP\n\nW
+ orkout:\n• 15 min progressive warm-up\n• 2 × 25 min @ 172–182 W · 
+ r 6 min\n• 10 min cool-down\n\nNotes:\nThis is the highest-leverage sess
+ ion in the whole plan. To ride 40 km in 1:20 you need to hold roughly 175 
+ W for 80 minutes — which means an FTP nearer 210–220 W than your curre
+ nt 185 W. These sessions are how that happens.\n\nWeek focus: Build peak
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270224-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🏃 Easy run (40 min)
+DESCRIPTION:Week 23 · Threshold build\nRun · 40 min · Z2\n\nWorkout:\n
+ • 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nStrictl
+ y recovery between the two hard days.\n\nWeek focus: Build peak
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270225-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:🏊 Swim threshold (60 min)
+DESCRIPTION:Week 23 · Threshold build\nSwim · 60 min · CSS pace\n\nWorko
+ ut:\n• 400 m warm-up\n• 6 × 50 m build\n• 1200 m continuous @ 1:53\
+ , then 4 × 50 m fast\n• 200 m easy\n\nNotes:\nThe set lengths climb fro
+ m 100s toward continuous 1500 across this phase. Hold the pace on the last
+  rep — fading means the target was wrong\, not that you were weak.\n\nWe
+ ek focus: Build peak
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270227-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:🚴 Long ride with race blocks (110 min)
+DESCRIPTION:Week 23 · Threshold build\nBike · 110 min · Z2 + race power\
+ n\nWorkout:\n• 110 min total\n• Steady portions at 85–90 rpm\n• In
+ clude 2 × 20 min @ 158–168 W\n• Rest steady Z2\n\nNotes:\nRace-power 
+ blocks inside an aerobic ride. This is what 40 km at goal pace will actual
+ ly feel like. Cadence habit from the base phase carries over here — don'
+ t let it slide back down once the power target shows up.\n\nWeek focus: Bu
+ ild peak
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270228-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:🏃 Long run (85 min)
+DESCRIPTION:Week 23 · Threshold build\nRun · 85 min · Z2\n\nWorkout:\n
+ • 85 min easy\n• Final 15 min at steady effort\n\nNotes:\nKeep the lon
+ g run genuinely easy — the hard running is on Sunday of alternate weeks.
+ \n\nWeek focus: Build peak
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270302-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:🚴 Bike threshold (42 min)
+DESCRIPTION:Week 24 · Threshold build\nBike · 42 min · 88–97% FTP\n\nW
+ orkout:\n• 15 min progressive warm-up\n• 3 × 10 min @ 170–180 W · 
+ r 5 min\n• 10 min cool-down\n\nNotes:\nThis is the highest-leverage sess
+ ion in the whole plan. To ride 40 km in 1:20 you need to hold roughly 175 
+ W for 80 minutes — which means an FTP nearer 210–220 W than your curre
+ nt 185 W. These sessions are how that happens.\n\nWeek focus: Recovery wee
+ k — volume down 30%
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270303-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:🏃 Easy run (28 min)
+DESCRIPTION:Week 24 · Threshold build\nRun · 28 min · Z2\n\nWorkout:\n
+ • 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nStrictl
+ y recovery between the two hard days.\n\nWeek focus: Recovery week — vol
+ ume down 30%
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270304-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:🏊 Swim threshold (35 min)
+DESCRIPTION:Week 24 · Threshold build\nSwim · 35 min · CSS pace\n\nWorko
+ ut:\n• 400 m warm-up\n• 6 × 50 m build\n• 8 × 100 m @ 1:48 · r15
+ ″\n• 200 m easy\n\nNotes:\nThe set lengths climb from 100s toward cont
+ inuous 1500 across this phase. Hold the pace on the last rep — fading me
+ ans the target was wrong\, not that you were weak.\n\nWeek focus: Recovery
+  week — volume down 30%
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270306-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:🚴 Long ride with race blocks (56 min)
+DESCRIPTION:Week 24 · Threshold build\nBike · 56 min · Z2 + race power\n
+ \nWorkout:\n• 56 min total\n• Steady portions at 85–90 rpm\n• Incl
+ ude 2 × 20 min @ 158–168 W\n• Rest steady Z2\n\nNotes:\nRace-power bl
+ ocks inside an aerobic ride. This is what 40 km at goal pace will actually
+  feel like. Cadence habit from the base phase carries over here — don't 
+ let it slide back down once the power target shows up.\n\nWeek focus: Reco
+ very week — volume down 30%
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270307-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:🏃 Run threshold (42 min)
+DESCRIPTION:Week 24 · Threshold build\nRun · 42 min · 10 km pace\n\nWork
+ out:\n• 15 min warm-up\n• 7 × 1000 m @ 10 km pace · r 2:00\n• 10 m
+ in cool-down\n\nNotes:\nYour run fitness is already your strongest asset. 
+ This maintains it — it doesn't need to be pushed further.\n\nWeek focus:
+  Recovery week — volume down 30%
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270309-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:🚴 FTP test (60 min)
+DESCRIPTION:Week 25 · Race specific (FTP test)\nBike · 60 min · Max sust
+ ainable effort\n\nWorkout:\n• Go/no-go: test only if the 7-day HRV avera
+ ge is 80 or above and you slept 7.5 h or more the night before. Otherwise 
+ move it by a day\n• 20 min progressive warm-up\, finishing with 3 × 1 m
+ in hard\n• 5 min all-out to clear the legs (optional\, feeds into pacing
+  the 20 min)\n• 20 min all-out in free-ride mode (not ERG)\, as steady a
+ s you can hold it. First 3 min about 10 W under your target\, then settle\
+ n• 10–15 min easy cool-down\n\nNotes:\nPost-threshold test — the num
+ ber that tells you whether the 40 km bike split is on track. Take 95% of y
+ our 20-minute average power as the new FTP. Pace it evenly — starting 10
+  W too hot is the single most common way to invalidate the number. Same tr
+ ainer\, similar time of day and fatigue level as the last test\, so the co
+ mparison is honest.\n\nWeek focus: 1500 m benchmark
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270310-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🏃 Easy run (40 min)
+DESCRIPTION:Week 25 · Race specific (FTP test)\nRun · 40 min · Z2\n\nWor
+ kout:\n• 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\n
+ Protect this as an easy day — there are two hard sessions either side of
+  it.\n\nWeek focus: 1500 m benchmark
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270311-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:🏊 Swim — race specific (55 min)
+DESCRIPTION:Week 25 · Race specific (FTP test)\nSwim · 55 min · Race pac
+ e\n\nWorkout:\n• 400 m warm-up\n• 6 × 50 m build\n• 1500 m continuo
+ us\, steady — time it\n• 200 m easy\n\nNotes:\nContinuous 1500 is now 
+ the benchmark. Get comfortable with the distance well before race day.\n\n
+ Week focus: 1500 m benchmark
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270313-brick-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:🔁 Brick — race simulation (95 min)
+DESCRIPTION:Week 25 · Race specific (FTP test)\nBrick · 95 min · Race ef
+ fort\n\nWorkout:\n• 70 min bike: 15 min easy then race power 160–170 W
+ \n• T2 rehearsed properly\n• 20 min run @ 4:55–5:10/km\n\nNotes:\nTh
+ e most race-specific session you'll do. By the last of these\, running off
+  the bike should feel unremarkable.\n\nWeek focus: 1500 m benchmark
+CATEGORIES:Brick,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270314-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:🏃 Long run or race pace (75 min)
+DESCRIPTION:Week 25 · Race specific (FTP test)\nRun · 75 min · Z2 / race
+  pace\n\nWorkout:\n• Easy long run\n• Final 20 min at 5:10/km\n\nNotes
+ :\nRace-pace running on already-tired legs. This is the specific adaptatio
+ n that makes the last 3 km of the 10 km hold together.\n\nWeek focus: 1500
+  m benchmark
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270316-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:🚴 Bike — race specific (70 min)
+DESCRIPTION:Week 26 · Race specific\nBike · 70 min · Race power / VO2\n\
+ nWorkout:\n• 15 min warm-up\n• 3 × 12 min @ 175–185 W · r 4 min\n
+ • 10 min cool-down\n\nNotes:\nAlternating VO2 work and sustained race po
+ wer. The VO2 sessions raise the ceiling\; the race-power sessions make 1:2
+ 0 of riding feel ordinary.\n\nWeek focus: Race power blocks
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270317-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:🏃 Easy run (40 min)
+DESCRIPTION:Week 26 · Race specific\nRun · 40 min · Z2\n\nWorkout:\n• 
+ 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nProtect thi
+ s as an easy day — there are two hard sessions either side of it.\n\nWee
+ k focus: Race power blocks
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270318-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:🏊 Swim — race specific (55 min)
+DESCRIPTION:Week 26 · Race specific\nSwim · 55 min · Race pace\n\nWorkou
+ t:\n• 400 m warm-up\n• 6 × 50 m build\n• 3 × 500 m @ race pace · 
+ r30″\n• 200 m easy\n\nNotes:\nContinuous 1500 is now the benchmark. Ge
+ t comfortable with the distance well before race day.\n\nWeek focus: Race 
+ power blocks
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270320-brick-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:🔁 Brick — race simulation (100 min)
+DESCRIPTION:Week 26 · Race specific\nBrick · 100 min · Race effort\n\nWo
+ rkout:\n• 75 min bike: 15 min easy then race power 160–170 W\n• T2 r
+ ehearsed properly\n• 25 min run @ 4:55–5:10/km\n\nNotes:\nThe most rac
+ e-specific session you'll do. By the last of these\, running off the bike 
+ should feel unremarkable.\n\nWeek focus: Race power blocks
+CATEGORIES:Brick,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270321-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:🏃 Long run or race pace (70 min)
+DESCRIPTION:Week 26 · Race specific\nRun · 70 min · Z2 / race pace\n\nWo
+ rkout:\n• 15 min warm-up\n• 5 × 1200 m @ 4:50/km · r 2:00\n• 10 mi
+ n cool-down\n\nNotes:\nRace-pace running on already-tired legs. This is th
+ e specific adaptation that makes the last 3 km of the 10 km hold together.
+ \n\nWeek focus: Race power blocks
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270323-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:🚴 Bike — race specific (70 min)
+DESCRIPTION:Week 27 · Race specific\nBike · 70 min · Race power / VO2\n\
+ nWorkout:\n• 15 min warm-up\n• 6 × 4 min @ 205–215 W · r 3 min\n
+ • 10 min cool-down\n\nNotes:\nAlternating VO2 work and sustained race po
+ wer. The VO2 sessions raise the ceiling\; the race-power sessions make 1:2
+ 0 of riding feel ordinary.\n\nWeek focus: Open water starts
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270324-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:🏃 Easy run (40 min)
+DESCRIPTION:Week 27 · Race specific\nRun · 40 min · Z2\n\nWorkout:\n• 
+ 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nProtect thi
+ s as an easy day — there are two hard sessions either side of it.\n\nWee
+ k focus: Open water starts
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270325-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:🏊 Swim — race specific (60 min)
+DESCRIPTION:Week 27 · Race specific\nSwim · 60 min · Race pace\n\nWorkou
+ t:\n• 400 m warm-up\n• 6 × 50 m build\n• 1500 m continuous\, negati
+ ve split\n• 200 m easy\n\nNotes:\nOnce the water is warm enough\, move t
+ his session to open water: practise sighting every 6–8 strokes\, and sta
+ rt from a standing entry rather than a push-off.\n\nWeek focus: Open water
+  starts
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270327-brick-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:🔁 Brick — race simulation (105 min)
+DESCRIPTION:Week 27 · Race specific\nBrick · 105 min · Race effort\n\nWo
+ rkout:\n• 75 min bike: 15 min easy then race power 160–170 W\n• T2 r
+ ehearsed properly\n• 25 min run @ 4:55–5:10/km\n\nNotes:\nThe most rac
+ e-specific session you'll do. By the last of these\, running off the bike 
+ should feel unremarkable.\n\nWeek focus: Open water starts
+CATEGORIES:Brick,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270328-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:🏃 Long run or race pace (80 min)
+DESCRIPTION:Week 27 · Race specific\nRun · 80 min · Z2 / race pace\n\nWo
+ rkout:\n• Easy long run\n• Final 20 min at 5:10/km\n\nNotes:\nRace-pac
+ e running on already-tired legs. This is the specific adaptation that make
+ s the last 3 km of the 10 km hold together.\n\nWeek focus: Open water star
+ ts
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270330-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:🚴 Bike — race specific (41 min)
+DESCRIPTION:Week 28 · Race specific\nBike · 41 min · Race power / VO2\n\
+ nWorkout:\n• 15 min warm-up\n• 3 × 8 min @ 175–185 W · r 4 min\n
+ • 10 min cool-down\n\nNotes:\nAlternating VO2 work and sustained race po
+ wer. The VO2 sessions raise the ceiling\; the race-power sessions make 1:2
+ 0 of riding feel ordinary.\n\nWeek focus: Recovery week — volume down 25
+ %
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270331-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:🏃 Easy run (30 min)
+DESCRIPTION:Week 28 · Race specific\nRun · 30 min · Z2\n\nWorkout:\n• 
+ 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nProtect thi
+ s as an easy day — there are two hard sessions either side of it.\n\nWee
+ k focus: Recovery week — volume down 25%
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270401-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:🏊 Swim — race specific (34 min)
+DESCRIPTION:Week 28 · Race specific\nSwim · 34 min · Race pace\n\nWorkou
+ t:\n• 400 m warm-up\n• 6 × 50 m build\n• 10 × 100 m @ 1:45 · r15
+ ″\n• 200 m easy\n\nNotes:\nOnce the water is warm enough\, move this s
+ ession to open water: practise sighting every 6–8 strokes\, and start fr
+ om a standing entry rather than a push-off.\n\nWeek focus: Recovery week 
+ — volume down 25%
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270403-brick-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:🔁 Brick — race simulation (56 min)
+DESCRIPTION:Week 28 · Race specific\nBrick · 56 min · Race effort\n\nWor
+ kout:\n• 41 min bike: 15 min easy then race power 160–170 W\n• T2 re
+ hearsed properly\n• 11 min run @ 4:55–5:10/km\n\nNotes:\nThe most race
+ -specific session you'll do. By the last of these\, running off the bike s
+ hould feel unremarkable.\n\nWeek focus: Recovery week — volume down 25%
+CATEGORIES:Brick,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270404-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:🏃 Long run or race pace (41 min)
+DESCRIPTION:Week 28 · Race specific\nRun · 41 min · Z2 / race pace\n\nWo
+ rkout:\n• 15 min warm-up\n• 5 × 1200 m @ 4:50/km · r 2:00\n• 10 mi
+ n cool-down\n\nNotes:\nRace-pace running on already-tired legs. This is th
+ e specific adaptation that makes the last 3 km of the 10 km hold together.
+ \n\nWeek focus: Recovery week — volume down 25%
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270406-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:🚴 Bike — race specific (75 min)
+DESCRIPTION:Week 29 · Race specific\nBike · 75 min · Race power / VO2\n\
+ nWorkout:\n• 15 min warm-up\n• 2 × 20 min @ 178–188 W · r 5 min\n
+ • 10 min cool-down\n\nNotes:\nAlternating VO2 work and sustained race po
+ wer. The VO2 sessions raise the ceiling\; the race-power sessions make 1:2
+ 0 of riding feel ordinary.\n\nWeek focus: Peak specific week
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270407-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:🏃 Easy run (40 min)
+DESCRIPTION:Week 29 · Race specific\nRun · 40 min · Z2\n\nWorkout:\n• 
+ 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nProtect thi
+ s as an easy day — there are two hard sessions either side of it.\n\nWee
+ k focus: Peak specific week
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270408-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:🏊 Swim — race specific (60 min)
+DESCRIPTION:Week 29 · Race specific\nSwim · 60 min · Race pace\n\nWorkou
+ t:\n• 400 m warm-up\n• 6 × 50 m build\n• 1500 m continuous at race 
+ pace — time it\, compare with week 25\n• 200 m easy\n\nNotes:\nOnce th
+ e water is warm enough\, move this session to open water: practise sightin
+ g every 6–8 strokes\, and start from a standing entry rather than a push
+ -off.\n\nWeek focus: Peak specific week
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270410-brick-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:🔁 Brick — race simulation (110 min)
+DESCRIPTION:Week 29 · Race specific\nBrick · 110 min · Race effort\n\nWo
+ rkout:\n• 80 min bike: 15 min easy then race power 160–170 W\n• T2 r
+ ehearsed properly\n• 30 min run @ 4:55–5:10/km\n\nNotes:\nThe most rac
+ e-specific session you'll do. By the last of these\, running off the bike 
+ should feel unremarkable.\n\nWeek focus: Peak specific week
+CATEGORIES:Brick,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270411-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:🏃 Long run or race pace (80 min)
+DESCRIPTION:Week 29 · Race specific\nRun · 80 min · Z2 / race pace\n\nWo
+ rkout:\n• Easy long run\n• Final 20 min at 5:10/km\n\nNotes:\nRace-pac
+ e running on already-tired legs. This is the specific adaptation that make
+ s the last 3 km of the 10 km hold together.\n\nWeek focus: Peak specific w
+ eek
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270413-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:🚴 Bike — race specific (70 min)
+DESCRIPTION:Week 30 · Race specific\nBike · 70 min · Race power / VO2\n\
+ nWorkout:\n• 15 min warm-up\n• 4 × 6 min @ 200–210 W · r 3 min\n
+ • 10 min cool-down\n\nNotes:\nAlternating VO2 work and sustained race po
+ wer. The VO2 sessions raise the ceiling\; the race-power sessions make 1:2
+ 0 of riding feel ordinary.\n\nWeek focus: Sharpening
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270414-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:🏃 Easy run (40 min)
+DESCRIPTION:Week 30 · Race specific\nRun · 40 min · Z2\n\nWorkout:\n• 
+ 40 min easy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nProtect thi
+ s as an easy day — there are two hard sessions either side of it.\n\nWee
+ k focus: Sharpening
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270415-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:🏊 Swim — race specific (55 min)
+DESCRIPTION:Week 30 · Race specific\nSwim · 55 min · Race pace\n\nWorkou
+ t:\n• 400 m warm-up\n• 6 × 50 m build\n• 6 × 200 m @ race pace · 
+ r20″\n• 200 m easy\n\nNotes:\nOnce the water is warm enough\, move thi
+ s session to open water: practise sighting every 6–8 strokes\, and start
+  from a standing entry rather than a push-off.\n\nWeek focus: Sharpening
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270417-brick-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:🔁 Brick — race simulation (90 min)
+DESCRIPTION:Week 30 · Race specific\nBrick · 90 min · Race effort\n\nWor
+ kout:\n• 65 min bike: 15 min easy then race power 160–170 W\n• T2 re
+ hearsed properly\n• 20 min run @ 4:55–5:10/km\n\nNotes:\nThe most race
+ -specific session you'll do. By the last of these\, running off the bike s
+ hould feel unremarkable.\n\nWeek focus: Sharpening
+CATEGORIES:Brick,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270418-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:🏃 Long run or race pace (70 min)
+DESCRIPTION:Week 30 · Race specific\nRun · 70 min · Z2 / race pace\n\nWo
+ rkout:\n• 15 min warm-up\n• 5 × 1200 m @ 4:50/km · r 2:00\n• 10 mi
+ n cool-down\n\nNotes:\nRace-pace running on already-tired legs. This is th
+ e specific adaptation that makes the last 3 km of the 10 km hold together.
+ \n\nWeek focus: Sharpening
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270420-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:🚴 Short race-power blocks (45 min)
+DESCRIPTION:Week 31 · Taper\nBike · 45 min · Race power\n\nWorkout:\n•
+  15 min warm-up\n• 3 × 8 min @ 165–175 W · r 4 min\n• 10 min cool-
+ down\n\nNotes:\nEnough to keep the feel of race power\, far too little to 
+ accumulate fatigue.\n\nWeek focus: Volume down 40%\, intensity kept
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270421-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:🏃 Easy run (30 min)
+DESCRIPTION:Week 31 · Taper\nRun · 30 min · Z2\n\nWorkout:\n• 30 min e
+ asy\n• 4 × 20″ strides @ 178–182 spm\n\nNotes:\nShort and easy.\n\n
+ Week focus: Volume down 40%\, intensity kept
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270422-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:🏊 Race-pace touch (35 min)
+DESCRIPTION:Week 31 · Taper\nSwim · 35 min · Race pace\n\nWorkout:\n• 
+ 300 m warm-up\n• 6 × 100 m @ race pace · r20″\n• 4 × 50 m fast\n
+ • 200 m easy\n\nNotes:\nSharp\, short\, finished feeling good.\n\nWeek f
+ ocus: Volume down 40%\, intensity kept
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270424-brick-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:🔁 Short brick (60 min)
+DESCRIPTION:Week 31 · Taper\nBrick · 60 min · Race effort\n\nWorkout:\n
+ • 45 min bike: 15 min easy\, 20 min @ race power\, 10 min easy\n• T2\n
+ • 15 min run @ race pace\n\nNotes:\nFinal full rehearsal. Everything you
+ 'll wear and eat on race day gets tested here.\n\nWeek focus: Volume down 
+ 40%\, intensity kept
+CATEGORIES:Brick,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270425-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:🏃 Easy run (50 min)
+DESCRIPTION:Week 31 · Taper\nRun · 50 min · Z2\n\nWorkout:\n• 50 min e
+ asy\n\nNotes:\nLast longer run. Purely aerobic.\n\nWeek focus: Volume down
+  40%\, intensity kept
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270427-bike-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:🚴 Openers (30 min)
+DESCRIPTION:Week 32 · Taper (Olympic distance · 2 May)\nBike · 30 min ·
+  Short and sharp\n\nWorkout:\n• 15 min easy\n• 3 × 3 min @ race power
+  · r 3 min\n• 10 min easy\n\nNotes:\nWakes the legs up without touching
+  your reserves.\n\nWeek focus: Race week
+CATEGORIES:Bike,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270428-run-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:🏃 Easy run + strides (25 min)
+DESCRIPTION:Week 32 · Taper (Olympic distance · 2 May)\nRun · 25 min · 
+ Z2\n\nWorkout:\n• 20 min easy\n• 4 × 20″ strides @ 178–182 spm\n\
+ nNotes:\nLast run before the race.\n\nWeek focus: Race week
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270429-swim-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:🏊 Feel for the water (25 min)
+DESCRIPTION:Week 32 · Taper (Olympic distance · 2 May)\nSwim · 25 min ·
+  Easy\n\nWorkout:\n• 200 m easy\n• 6 × 50 m building to race pace\n
+ • 100 m easy\n\nNotes:\nShort. This is about touch\, not fitness.\n\nWee
+ k focus: Race week
+CATEGORIES:Swim,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270501-brick-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:🔁 Activation (30 min)
+DESCRIPTION:Week 32 · Taper (Olympic distance · 2 May)\nBrick · 30 min 
+ · Very light\n\nWorkout:\n• 15 min easy bike with 3 × 1 min at race po
+ wer\n• 10 min easy jog with 3 strides\n\nNotes:\nTen minutes of this bea
+ ts an hour of worrying.\n\nWeek focus: Race week
+CATEGORIES:Brick,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20270502-race-1@augustincaby.github.io
+DTSTAMP:20261210T091349Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:🏁 Olympic distance triathlon (180 min)
+DESCRIPTION:Week 32 · Taper (Olympic distance · 2 May)\nRace · 180 min 
+ · Race\n\nWorkout:\n• Swim 1.5 km — target 28:00 @ 1:52/100m\n• T1 
+ — 3:00\n• Bike 40 km — target 1:20:00 @ 165–178 W\, HR 155–170 (
+ ~30 km/h)\n• T2 — 2:00\n• Run 10 km — target 48:20 @ 4:50/km\n\nNo
+ tes:\nRecalibrated after the September sprint result: your swim had a lot 
+ in reserve (HR only reached 147)\, so 1:52/100m over 1500 m is very achiev
+ able. The run pace is deliberately well short of the 4:25/km you held for 
+ 5 km off a shorter bike — that was a near-max effort (HR 202) that can't
+  be sustained for twice the distance. These splits total 2:41 — the buff
+ er to three hours is there on purpose.\n\nWeek focus: Race week
+CATEGORIES:Race,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
