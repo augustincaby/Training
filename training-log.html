@@ -52,7 +52,7 @@ td i{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:4p
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <script>
-const ASOF="10 Dec 2026, evening";
+const ASOF="12 Dec 2026, morning";
 /* Row: date, run, bike, swim, hike (each [km, minutes, load] or 0), sleep score, HRV last night, HRV 7-day avg, resting HR, Body Battery peak, note.
    Sleep and HRV belong to the night ending on that date. null = not recorded. */
 const RAW=[
@@ -136,7 +136,9 @@ const RAW=[
 ["2026-12-07",0,[20.25,36.8,70.6],0,0,81,95,81,43,93,"37 min on the trainer at 167 W, HR 135 (back to your normal for these watts), cadence 89; HRV back in the balanced range"],
 ["2026-12-08",0,[23.66,64.2,204.5],[2.55,56.7,26.8],0,90,93,82,43,100,"Hilly 20.5 km ride at 22 km/h, HR 155 avg (176 max), training effect 3.5, load 203, in about 0 to -1 °C. Evening pool 2.55 km: 4 × 250 m at 1:45–1:48 with steady strokes (45–48 per 100 m), 4 × 150 m pull buoy at 1:40–1:45, then 3 hard 100s at 1:39–1:41 on 5–8 s rest (a 4th stopped at 50 m, too tired) and 2 × 50 m at 1:22–1:25"],
 ["2026-12-09",[6.07,31.1,295.7],0,0,0,83,88,84,46,79,"Track: 8 × 400 m in 88.9 / 84.8 / 88.6 / 84.4 (410 m) / 83.3 / 85.8 / 83.8 / 87.9 s (3:26–3:42/km), HR 177–185 avg (186–194 max), cadence 180–185 spm, 61–90 s walk rests. Preceded by a 2.0 km warm-up in 10:01 (5:00/km, HR 163 avg, no strides); 39 s walk logged after. Load 296 (TE 3.8 aerobic / 3.5 anaerobic). Morning HRV 88, 7-day avg 84 (balanced)"],
-["2026-12-10",0,0,[2.15,55.8,70.5],0,76,83,83,47,69,"Pool 2.15 km recorded (2 × 50 m drills missed; extra 100 m at 1:48.1 after pull buoy): 600 m warm-up at 1:54/100 m (45 strokes/100 m); 4 × 100 m pull buoy on 2:00 at 1:44–1:46 (33–37 strokes/100 m, HR 134–146 avg); drills + 100 m easy; 2 × (4 × [25 m fly + 25 m free] on 1:00) in 52.5–56.7 s then 54.0–57.3 s (fly 30.9–36.7 s, free 19.7–24.0 s); 100 m easy; 6 × 50 m sprint on 1:15 in 42.5 / 42.3 / 41.8 / 43.2 / 44.5 / 46.4 s (22–26 strokes/50 m, HR up to 172). Load 71 (TE 2.6 aerobic / 0.6 anaerobic). Morning: 6.4 h sleep (score 76), HRV 83 (7-day avg 83), RHR 47, Body Battery peak 69"]
+["2026-12-10",0,0,[2.15,55.8,70.5],0,76,83,83,47,69,"Pool 2.15 km recorded (2 × 50 m drills missed; extra 100 m at 1:48.1 after pull buoy): 600 m warm-up at 1:54/100 m (45 strokes/100 m); 4 × 100 m pull buoy on 2:00 at 1:44–1:46 (33–37 strokes/100 m, HR 134–146 avg); drills + 100 m easy; 2 × (4 × [25 m fly + 25 m free] on 1:00) in 52.5–56.7 s then 54.0–57.3 s (fly 30.9–36.7 s, free 19.7–24.0 s); 100 m easy; 6 × 50 m sprint on 1:15 in 42.5 / 42.3 / 41.8 / 43.2 / 44.5 / 46.4 s (22–26 strokes/50 m, HR up to 172). Load 71 (TE 2.6 aerobic / 0.6 anaerobic). Morning: 6.4 h sleep (score 76), HRV 83 (7-day avg 83), RHR 47, Body Battery peak 69"],
+["2026-12-11",0,0,0,0,77,74,84,46,83,""],
+["2026-12-12",0,0,0,0,null,null,null,null,null,""]
 ];
 const SP={run:["Run","#c0392b"],bike:["Bike","#d98a1d"],swim:["Swim","#1e88a0"],hike:["Hike","#6f9a4f"]};
 const KS=Object.keys(SP);
