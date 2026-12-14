@@ -1025,7 +1025,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261208-bike-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
+DTSTAMP:20261214T085323Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Cadence and torque (49 min)
@@ -1039,16 +1039,16 @@ DESCRIPTION:Week 12 · Aerobic base (FTP test)\nBike · 49 min · Z2 with n
  . Outside this set\, your recorded cadence has been sitting around 78–84
   rpm\; most cyclists find 85–95 rpm lighter on the legs and easier to ru
  n off\, so let the higher-cadence reps recalibrate what your steady pedall
- ing feels like.\n\nWeek focus: Down week · 400s Wednesday · FTP test Sat
- urday
+ ing feels like.\n\nWeek focus: Down week · 400s Wednesday · ski weekend 
+ (FTP test moved to week 17)
 CATEGORIES:Bike,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261209-run-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
+DTSTAMP:20261214T085323Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Leg speed (down week) (45 min)
@@ -1061,15 +1061,16 @@ DESCRIPTION:Week 12 · Aerobic base (FTP test)\nRun · 45 min · 10 km pace
   recent 600s and 1000s (3:51–3:57)\, which suits the shorter reps. Recov
  eries are 90″\, not 60″\, because Tuesday's ride was hard. Stop at 6 r
  eps if a lap drifts past 93″ or HR goes above 190 before rep 6.\n\nWeek 
- focus: Down week · 400s Wednesday · FTP test Saturday
+ focus: Down week · 400s Wednesday · ski weekend (FTP test moved to week 
+ 17)
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261210-swim-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
+DTSTAMP:20261214T085323Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Quality swim (31 min)
@@ -1083,232 +1084,211 @@ DESCRIPTION:Week 12 · Aerobic base (FTP test)\nSwim · 31 min · Aerobic\n
  okes per length at the same pace generally means a longer\, more efficient
   stroke. Once we have a few weeks of numbers we can tell whether you're ac
  tually stroking too slowly or just fine.\n\nWeek focus: Down week · 400s 
- Wednesday · FTP test Saturday
+ Wednesday · ski weekend (FTP test moved to week 17)
 CATEGORIES:Swim,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
-UID:tri2027-20261211-run-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Easy run (30 min)
-DESCRIPTION:Week 12 · Aerobic base (FTP test)\nRun · 30 min · Z2 · cap 
- HR 150\n\nWorkout:\n• 30 min easy\, HR 150 or lower\n• 4 × 20″ stri
- des @ 178–182 spm\n\nNotes:\nExtra easy run: this down week had no runni
- ng before Wednesday.\n\nWeek focus: Down week · 400s Wednesday · FTP tes
- t Saturday
-CATEGORIES:Run,Training
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:1
-END:VEVENT
-BEGIN:VEVENT
-UID:tri2027-20261212-bike-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
+UID:tri2027-20261212-ski-1@augustincaby.github.io
+DTSTAMP:20261214T085323Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:FTP test (60 min)
-DESCRIPTION:Week 12 · Aerobic base (FTP test)\nBike · 60 min · Max susta
- inable effort\n\nWorkout:\n• Go/no-go: test only if the 7-day HRV averag
- e is 80 or above and you slept 7.5 h or more the night before. Otherwise m
- ove it by a day\n• 20 min progressive warm-up\, finishing with 3 × 1 mi
- n hard\n• 5 min all-out to clear the legs (optional\, feeds into pacing 
- the 20 min)\n• 20 min all-out in free-ride mode (not ERG)\, as steady as
-  you can hold it. First 3 min about 10 W under your target\, then settle\n
- • 10–15 min easy cool-down\n\nNotes:\nRescheduled from Sat 5 Dec (not 
- done). Last bike session before three weeks of skiing\, and a down week so
-  you test fresh. It replaces the September number behind January's thresho
- ld targets. Take 95% of your 20-minute average power as the new FTP. Pace 
- it evenly — starting 10 W too hot is the single most common way to inval
- idate the number. Same trainer\, similar time of day and fatigue level as 
- the last test\, so the comparison is honest.\n\nWeek focus: Down week · 4
- 00s Wednesday · FTP test Saturday
-CATEGORIES:Bike,Training
+SUMMARY:Ski
+DESCRIPTION:Week 12 · Aerobic base (FTP test)\nSki · Free\n\nWorkout:\n
+ • Ski as you like\n\nNotes:\nDone: Tignes–Val d'Isère\, 6.5 h\, 97 km
+ \, 10\,800 m of descent\, load 26. The FTP test moves to week 17 Saturday\
+ , so the first bike threshold numbers come after the holiday.\n\nWeek focu
+ s: Down week · 400s Wednesday · ski weekend (FTP test moved to week 17)
+CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:tri2027-20261213-run-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
+UID:tri2027-20261213-ski-1@augustincaby.github.io
+DTSTAMP:20261214T085323Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Long run (60 min)
-DESCRIPTION:Week 12 · Aerobic base (FTP test)\nRun · 60 min · Z2 · cap 
- HR 150\n\nWorkout:\n• 60 min easy\, HR 150 or lower\n• 6 × 20″ stri
- des at the end @ 178–182 spm\n\nNotes:\nThe aerobic backbone of the 10 k
- m build. Running volume is the biggest lever you have left for sub-40.\n\n
- Week focus: Down week · 400s Wednesday · FTP test Saturday
-CATEGORIES:Run,Training
+SUMMARY:Ski
+DESCRIPTION:Week 12 · Aerobic base (FTP test)\nSki · Free\n\nWorkout:\n
+ • Ski as you like\n\nNotes:\nDone: Tignes–Val d'Isère\, 4.9 h\, 72 km
+ \, 7\,550 m of descent\, very light load (avg HR 79). The 60 min long run 
+ was not done.\n\nWeek focus: Down week · 400s Wednesday · ski weekend (F
+ TP test moved to week 17)
+CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
-END:VEVENT
-BEGIN:VEVENT
-UID:tri2027-20261214-swim-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Quality swim (45 min)
-DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSwim · 45 min · Aerobi
- c · 1:45–1:50/100 m\n\nWorkout:\n• 400 m warm-up\n• 4 × 250 m @ 1:
- 45–1:48 · r 30″\n• 6 × 100 m @ 1:42–1:45 · r 15″\n• 200 m e
- asy\n\nNotes:\nLast swim for three weeks. Your 250s on 8 Dec were 1:45–1
- :48 with steady strokes\; repeat that.\n\nWeek focus: Race-pace 1000s Tues
- day\, then ski holiday from Wednesday · running only
-CATEGORIES:Swim,Training
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261215-run-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
+DTSTAMP:20261214T085323Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Race-pace rehearsal (60 min)
+SUMMARY:Optional easy run (30 min)
+DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 30 min · Z2 · c
+ ap HR 150\n\nWorkout:\n• 30 min easy\, HR 150 or lower\n• No strides\,
+  no watch-staring\n\nNotes:\nOnly if 30 min turns up for free. Otherwise r
+ est: two days off after the ski weekend costs nothing.\n\nWeek focus: Busy
+  Mon–Tue\, restart Wednesday · race-pace 1000s Thursday · ski holiday 
+ · running only
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:2
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261216-run-1@augustincaby.github.io
+DTSTAMP:20261214T085323Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Easy run (40 min)
+DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 40 min · Z2 · c
+ ap HR 150\n\nWorkout:\n• 40 min easy\, HR 150 or lower\n• 4 × 20″ s
+ trides @ 178–182 spm\n\nNotes:\nTraining restarts. Travel day: run befor
+ e you leave or when you arrive. At altitude\, run by HR (150 or lower)\, n
+ ot by pace.\n\nWeek focus: Busy Mon–Tue\, restart Wednesday · race-pace
+  1000s Thursday · ski holiday · running only
+CATEGORIES:Run,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261216-ski-1@augustincaby.github.io
+DTSTAMP:20261214T085323Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Ski
+DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
+ n• Ski as you like\n\nNotes:\nTravel / first ski day\, if any.\n\nWeek f
+ ocus: Busy Mon–Tue\, restart Wednesday · race-pace 1000s Thursday · sk
+ i holiday · running only
+CATEGORIES:Ski,Training
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:2
+END:VEVENT
+BEGIN:VEVENT
+UID:tri2027-20261217-run-1@augustincaby.github.io
+DTSTAMP:20261214T085323Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Race-pace rehearsal (moved from Tuesday) (60 min)
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 60 min · 10 km p
  ace work\n\nWorkout:\n• 15 min warm-up at HR 150 or lower\, then 4 strid
  es\n• 5 × 1000 m @ 4:02–4:05/km · r 90″\n• 10 min cool-down (do 
  the full 10)\n• Cap: no rep faster than 3:58/km. Hold back the first 200
   m of each rep. On the track use lap pace\, not instant pace.\n\nNotes:\nP
- urpose: the last structured session at home before the holiday\, and the f
- irst time the reps sit close to goal pace. Controlled\, not heroic. Expect
-  HR 182–187.\n\nWeek focus: Race-pace 1000s Tuesday\, then ski holiday f
- rom Wednesday · running only
+ urpose: the first time the reps sit close to goal pace. Controlled\, not h
+ eroic. Expect HR 182–187. If you're staying above about 1\,500 m\, add 5
+ –10″/km to the rep pace and run by effort (HR 180–187 on the reps). 
+ If the roads are icy\, use a treadmill at 1% incline or move the session t
+ o a clear road\; don't run reps on snow. Do it in the morning before skiin
+ g\, or on a light ski day. Legs heavy from the day before? Do one rep fewe
+ r rather than slowing every rep.\n\nWeek focus: Busy Mon–Tue\, restart W
+ ednesday · race-pace 1000s Thursday · ski holiday · running only
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
-END:VEVENT
-BEGIN:VEVENT
-UID:tri2027-20261216-ski-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Ski
-DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
- n• Ski as you like\n\nNotes:\nTravel / first ski day. No run today.\n\nW
- eek focus: Race-pace 1000s Tuesday\, then ski holiday from Wednesday · ru
- nning only
-CATEGORIES:Ski,Training
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:1
-END:VEVENT
-BEGIN:VEVENT
-UID:tri2027-20261217-run-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Easy run (40 min)
-DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 40 min · Z2 · c
- ap HR 150\n\nWorkout:\n• 40 min easy\, HR 150 or lower\n• 4 × 20″ s
- trides @ 178–182 spm\n\nNotes:\nFirst run at the resort. Easy\, by HR\; 
- at altitude the same pace costs more.\n\nWeek focus: Race-pace 1000s Tuesd
- ay\, then ski holiday from Wednesday · running only
-CATEGORIES:Run,Training
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261217-ski-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
+DTSTAMP:20261214T085323Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Ski
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
- n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
- y for the quads. If tomorrow is a key run\, finish early and skip the last
-  hard runs.\n\nWeek focus: Race-pace 1000s Tuesday\, then ski holiday from
-  Wednesday · running only
+ n• Ski as you like\n\nNotes:\nSki after the run\, not before. Keep it to
+  a half day.\n\nWeek focus: Busy Mon–Tue\, restart Wednesday · race-pac
+ e 1000s Thursday · ski holiday · running only
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261218-ski-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
+DTSTAMP:20261214T085323Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Ski
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
  y for the quads. If tomorrow is a key run\, finish early and skip the last
-  hard runs.\n\nWeek focus: Race-pace 1000s Tuesday\, then ski holiday from
-  Wednesday · running only
+  hard runs.\n\nWeek focus: Busy Mon–Tue\, restart Wednesday · race-pace
+  1000s Thursday · ski holiday · running only
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261219-ski-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
+DTSTAMP:20261214T085323Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Ski
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nSkiing counts as training load\, especiall
  y for the quads. If tomorrow is a key run\, finish early and skip the last
-  hard runs.\n\nWeek focus: Race-pace 1000s Tuesday\, then ski holiday from
-  Wednesday · running only
+  hard runs.\n\nWeek focus: Busy Mon–Tue\, restart Wednesday · race-pace
+  1000s Thursday · ski holiday · running only
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261219-run-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
+DTSTAMP:20261214T085323Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:Optional easy run (30 min)
+SUMMARY:Easy run (30 min)
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 30 min · Z2 · c
- ap HR 150\n\nWorkout:\n• 30 min easy\n\nNotes:\nOnly if legs and HRV are
-  fine (7-day average 80 or above). Skip it after a big ski day.\n\nWeek fo
- cus: Race-pace 1000s Tuesday\, then ski holiday from Wednesday · running 
- only
+ ap HR 150\n\nWorkout:\n• 30 min easy\n• 4 × 20″ strides\n\nNotes:\n
+ No longer optional: you've only run twice in 12 days. Skip it only if the 
+ 7-day HRV average is below 78 or your legs are sore from skiing.\n\nWeek f
+ ocus: Busy Mon–Tue\, restart Wednesday · race-pace 1000s Thursday · sk
+ i holiday · running only
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261220-run-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
+DTSTAMP:20261214T085323Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Long run (70 min)
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nRun · 70 min · Z2 · c
  ap HR 150\n\nWorkout:\n• 70 min easy\, HR 150 or lower\n• 6 × 20″ s
  trides at the end @ 178–182 spm\n\nNotes:\nMake it a light ski day\, or 
- run first and ski after.\n\nWeek focus: Race-pace 1000s Tuesday\, then ski
-  holiday from Wednesday · running only
+ run first and ski after.\n\nWeek focus: Busy Mon–Tue\, restart Wednesday
+  · race-pace 1000s Thursday · ski holiday · running only
 CATEGORIES:Run,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261220-ski-1@augustincaby.github.io
-DTSTAMP:20261210T092110Z
+DTSTAMP:20261214T085323Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Ski
 DESCRIPTION:Week 13 · Aerobic base (Ski holiday)\nSki · Free\n\nWorkout:\
  n• Ski as you like\n\nNotes:\nLight ski day after the long run\, if any.
- \n\nWeek focus: Race-pace 1000s Tuesday\, then ski holiday from Wednesday 
- · running only
+ \n\nWeek focus: Busy Mon–Tue\, restart Wednesday · race-pace 1000s Thur
+ sday · ski holiday · running only
 CATEGORIES:Ski,Training
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:tri2027-20261221-ski-1@augustincaby.github.io

@@ -129,7 +129,7 @@ const FTP_SATURDAY = [11, 12, 17];
 const BIKE_FOCUS_WEEKS = {};
 
 /* Ski holiday: Wed 16 Dec 2026 – Sun 3 Jan 2027 (weeks 13 from Wednesday, 14 and 15). */
-const HOLIDAY_FROM = { 13: 2, 14: 0, 15: 0 };
+const HOLIDAY_FROM = { 13: 0, 14: 0, 15: 0 };
 
 const RUN_Q = (title, set, floor, purpose, dur) =>
   S("run", title, dur, "10 km pace work",
@@ -548,19 +548,27 @@ function buildWeek(w) {
     ["Ski as you like"], txt || "Skiing counts as training load, especially for the quads. If tomorrow is a key run, finish early and skip the last hard runs.");
 
   if (w === 12) {
-    days[4] = [EASY(30, "Extra easy run: this down week had no running before Wednesday."), LIFT("C")];
-    days[6] = [LONG(60)];
-    focus = "Down week · 400s Wednesday · FTP test Saturday";
+    /* Revised 14 Dec: the weekend went to skiing in Tignes–Val d'Isère; the easy run, FTP test and long run were not done. */
+    days[4] = [REST("Not done: no activity recorded. (The easy run and Lift C planned here were skipped.)")];
+    days[5] = [SKIDAY("Done: Tignes–Val d'Isère, 6.5 h, 97 km, 10,800 m of descent, load 26. The FTP test moves to week 17 Saturday, so the first bike threshold numbers come after the holiday.")];
+    days[6] = [SKIDAY("Done: Tignes–Val d'Isère, 4.9 h, 72 km, 7,550 m of descent, very light load (avg HR 79). The 60 min long run was not done.")];
+    focus = "Down week · 400s Wednesday · ski weekend (FTP test moved to week 17)";
   }
 
   if (HOLIDAY_FROM[w] !== undefined) {
     const holiday = {
+      /* Revised 14 Dec: Mon–Tue are too busy for a real session; training restarts Wednesday.
+         The 5 × 1000 moves from Tuesday to Thursday, after one easy run to reopen the legs (last run: 8 × 400 on 9 Dec). */
       13: [
-        null, null,
-        [SKIDAY("Travel / first ski day. No run today.")],
-        [EASY(40, "First run at the resort. Easy, by HR; at altitude the same pace costs more."), SKIDAY()],
+        [REST("Busy day: no session. 10 min of mobility (hips, calves, ankles) if you can fit it in.")],
+        [S("run", "Optional easy run", 30, "Z2 · cap HR 150", ["30 min easy, HR 150 or lower", "No strides, no watch-staring"],
+          "Only if 30 min turns up for free. Otherwise rest: two days off after the ski weekend costs nothing.")],
+        [EASY(40, "Training restarts. Travel day: run before you leave or when you arrive. At altitude, run by HR (150 or lower), not by pace."), SKIDAY("Travel / first ski day, if any.")],
+        [RUN_Q("Race-pace rehearsal (moved from Tuesday)", "5 × 1000 m @ 4:02–4:05/km · r 90″", "3:58",
+          `Purpose: the first time the reps sit close to goal pace. Controlled, not heroic. Expect HR 182–187. ${ALT} ${SKI}`, 60),
+          SKIDAY("Ski after the run, not before. Keep it to a half day.")],
         [SKIDAY()],
-        [SKIDAY(), S("run", "Optional easy run", 30, "Z2 · cap HR 150", ["30 min easy"], "Only if legs and HRV are fine (7-day average 80 or above). Skip it after a big ski day.")],
+        [SKIDAY(), S("run", "Easy run", 30, "Z2 · cap HR 150", ["30 min easy", "4 × 20″ strides"], "No longer optional: you've only run twice in 12 days. Skip it only if the 7-day HRV average is below 78 or your legs are sore from skiing.")],
         [LONG(70, null, "Make it a light ski day, or run first and ski after."), SKIDAY("Light ski day after the long run, if any.")],
       ],
       14: [
@@ -583,12 +591,7 @@ function buildWeek(w) {
       ],
     }[w];
     for (let d = HOLIDAY_FROM[w]; d < 7; d++) days[d] = holiday[d];
-    if (w === 13) {
-      days[0] = [LIFT("A"), S("swim", "Quality swim", 45, "Aerobic · 1:45–1:50/100 m",
-        ["400 m warm-up", "4 × 250 m @ 1:45–1:48 · r 30″", "6 × 100 m @ 1:42–1:45 · r 15″", "200 m easy"],
-        "Last swim for three weeks. Your 250s on 8 Dec were 1:45–1:48 with steady strokes; repeat that.")];
-    }
-    focus = w === 13 ? "Race-pace 1000s Tuesday, then ski holiday from Wednesday · running only"
+    focus = w === 13 ? "Busy Mon–Tue, restart Wednesday · race-pace 1000s Thursday · ski holiday · running only"
                      : "Ski holiday · running and skiing only";
     flag = "Ski holiday";
   }
@@ -960,6 +963,7 @@ function TriPlan() {
     </div>
   );
 }
+
 
     ReactDOM.createRoot(document.getElementById("root")).render(<TriPlan />);
   </script>
