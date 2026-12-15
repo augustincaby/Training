@@ -52,7 +52,7 @@ td i{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:4p
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <script>
-const ASOF="14 Dec 2026, morning";
+const ASOF="15 Dec 2026, morning";
 /* Row: date, run, bike, swim, hike (each [km, minutes, load] or 0), sleep score, HRV last night, HRV 7-day avg, resting HR, Body Battery peak, note.
    Sleep and HRV belong to the night ending on that date. null = not recorded. */
 const RAW=[
@@ -140,7 +140,8 @@ const RAW=[
 ["2026-12-11",0,0,0,0,77,74,84,46,83,""],
 ["2026-12-12",0,0,0,0,79,69,83,46,74,"Ski, Tignes–Val d'Isère: 6.5 h (4.5 h moving), 97 km, 10,800 m of descent, avg HR 96 / max 157, load 26 (TE 1.7). Planned FTP test not done. Morning: sleep score 79, HRV 69 (7-day avg 83), RHR 46, Body Battery peak 74"],
 ["2026-12-13",0,0,0,0,78,74,82,49,76,"Ski, Tignes–Val d'Isère: 4.9 h (3.6 h moving), 72 km, 7,550 m of descent, avg HR 79 / max 123, load 4 (TE 0.2). Planned 60 min long run not done. Morning: sleep score 78 (8.8 h), HRV 74 (7-day avg 82), RHR 49, Body Battery peak 76"],
-["2026-12-14",0,0,0,0,87,81,80,45,91,""]
+["2026-12-14",0,0,0,0,87,81,80,45,91,""],
+["2026-12-15",0,0,0,0,null,null,null,null,null,""]
 ];
 const SP={run:["Run","#c0392b"],bike:["Bike","#d98a1d"],swim:["Swim","#1e88a0"],hike:["Hike","#6f9a4f"]};
 const KS=Object.keys(SP);
