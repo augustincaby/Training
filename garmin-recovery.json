@@ -2013,6 +2013,141 @@
     "dailyHeartRate": {
       "userProfilePK": 106550011,
       "calendarDate": "2026-12-15",
+      "startTimestampGMT": "2026-12-14T23:00:00.0",
+      "endTimestampGMT": "2026-12-15T23:00:00.0",
+      "startTimestampLocal": "2026-12-15T00:00:00.0",
+      "endTimestampLocal": "2026-12-16T00:00:00.0",
+      "maxHeartRate": 150,
+      "minHeartRate": 48,
+      "restingHeartRate": 51,
+      "lastSevenDaysAvgRestingHeartRate": 47
+    },
+    "bodyBattery": {
+      "date": "2026-12-15",
+      "charged": 0,
+      "drained": 14,
+      "startTimestampGMT": "2026-12-14T23:00:00.0",
+      "endTimestampGMT": "2026-12-15T23:00:00.0",
+      "startTimestampLocal": "2026-12-15T00:00:00.0",
+      "endTimestampLocal": "2026-12-16T00:00:00.0",
+      "bodyBatteryValueDescriptorDTOList": [
+        {
+          "bodyBatteryValueDescriptorIndex": 0,
+          "bodyBatteryValueDescriptorKey": "timestamp"
+        },
+        {
+          "bodyBatteryValueDescriptorIndex": 1,
+          "bodyBatteryValueDescriptorKey": "bodyBatteryLevel"
+        }
+      ],
+      "peakComputed": 33
+    },
+    "hrv": {
+      "calendarDate": "2026-12-15",
+      "weeklyAvg": 78,
+      "lastNightAvg": null,
+      "lastNight5MinHigh": null,
+      "baseline": {
+        "lowUpper": 75,
+        "balancedLow": 79,
+        "balancedUpper": 99,
+        "markerValue": 0.20478821
+      },
+      "status": "UNBALANCED",
+      "feedbackPhrase": "HRV_UNBALANCED_12",
+      "createTimeStamp": "2026-12-15T17:40:59.53"
+    },
+    "dailySummary": {
+      "uuid": "74f2a3ad-4cc2-4b53-8346-934b0759dc67",
+      "userProfilePk": 106550011,
+      "calendarDate": "2026-12-15",
+      "source": "garmin",
+      "includesWellnessData": true,
+      "includesActivityData": false,
+      "wellnessChronology": {
+        "startTimestampGmt": "2026-12-14T23:00:00.0",
+        "startTimestampLocal": "2026-12-15T00:00:00.0",
+        "endTimestampGmt": "2026-12-15T23:00:00.0",
+        "endTimestampLocal": "2026-12-16T00:00:00.0",
+        "totalDurationInMillis": 86400000
+      },
+      "movement": {
+        "steps": {
+          "goal": 8670,
+          "value": 949,
+          "distanceInMeters": 764.0
+        },
+        "pushes": {},
+        "floorsAscended": {
+          "goal": 10,
+          "value": 6,
+          "distanceInMeters": 18.29
+        },
+        "floorsDescended": {
+          "value": 2,
+          "distanceInMeters": 7.45
+        }
+      },
+      "calories": {
+        "burnedResting": 2056,
+        "burnedActive": 187,
+        "burnedTotal": 2243
+      },
+      "heartRate": {
+        "minValue": 48,
+        "maxValue": 150,
+        "restingValue": 51
+      },
+      "intensityMinutes": {
+        "goal": 150,
+        "moderate": 2,
+        "vigorous": 11
+      },
+      "stress": {
+        "avgLevel": 40,
+        "maxLevel": 100,
+        "restProportion": 0.09,
+        "activityProportion": 0.03,
+        "uncategorizedProportion": 0.79,
+        "lowStressProportion": 0.04,
+        "mediumStressProportion": 0.03,
+        "highStressProportion": 0.03,
+        "qualifier": "unknown",
+        "totalDurationInMillis": 86400000,
+        "restDurationInMillis": 7440000,
+        "activityDurationInMillis": 2340000,
+        "uncategorizedDurationInMillis": 68340000,
+        "lowStressDurationInMillis": 3600000,
+        "mediumStressDurationInMillis": 2220000,
+        "highStressDurationInMillis": 2460000
+      },
+      "bodyBattery": {
+        "minValue": 19,
+        "maxValue": 33,
+        "chargedValue": 0,
+        "drainedValue": 14,
+        "latestValue": 19,
+        "featureVersion": "2.0"
+      },
+      "hydration": {},
+      "respiration": {
+        "avgValue": 13,
+        "maxValue": 15,
+        "minValue": 11,
+        "latestValue": 14,
+        "latestTimestampGmt": "2026-12-15T23:00:00.0",
+        "algorithmVersion": 100
+      },
+      "pulseOx": {
+        "avgAltitudeInMeters": 56.0
+      },
+      "jetLag": {}
+    }
+  },
+  "2026-12-16": {
+    "dailyHeartRate": {
+      "userProfilePK": 106550011,
+      "calendarDate": "2026-12-16",
       "startTimestampGMT": null,
       "endTimestampGMT": null,
       "startTimestampLocal": null,
@@ -2023,7 +2158,7 @@
       "lastSevenDaysAvgRestingHeartRate": null
     },
     "bodyBattery": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "charged": null,
       "drained": null,
       "startTimestampGMT": null,
