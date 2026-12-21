@@ -52,7 +52,7 @@ td i{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:4p
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <script>
-const ASOF="20 Dec 2026, afternoon";
+const ASOF="21 Dec 2026, afternoon";
 /* Row: date, run, bike, swim, hike (each [km, minutes, load] or 0), sleep score, HRV last night, HRV 7-day avg, resting HR, Body Battery peak, note.
    Sleep and HRV belong to the night ending on that date. null = not recorded. */
 const RAW=[
@@ -146,7 +146,8 @@ const RAW=[
 ["2026-12-17",[7.44,42.4,118.3],0,0,0,94,93,78,44,100,""],
 ["2026-12-18",[8.91,48.2,344.7],0,0,0,82,84,80,44,99,""],
 ["2026-12-19",[7.19,43.6,120.7],0,0,0,82,89,83,44,93,""],
-["2026-12-20",0,0,0,0,83,86,85,47,89,""]
+["2026-12-20",0,0,0,0,83,86,85,47,89,""],
+["2026-12-21",0,0,0,0,85,85,86,46,94,""]
 ];
 const SP={run:["Run","#c0392b"],bike:["Bike","#d98a1d"],swim:["Swim","#1e88a0"],hike:["Hike","#6f9a4f"]};
 const KS=Object.keys(SP);
